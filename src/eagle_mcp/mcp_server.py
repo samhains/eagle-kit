@@ -12,6 +12,7 @@ from .eagle_api import EagleAPI
 import anyio
 from mcp.server import InitializationOptions
 from mcp.types import ServerCapabilities, ToolsCapability
+import logging
 
 # MCP server imports (support older mcp versions without JsonContent)
 try:
@@ -183,6 +184,8 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
 
 
 async def _amain() -> None:
+    logging.basicConfig(level=logging.INFO)
+    log = logging.getLogger("eagle-mcp")
     async with stdio_server() as (read_stream, write_stream):
         caps = ServerCapabilities(tools=ToolsCapability(listChanged=False))
         init = InitializationOptions(
@@ -191,7 +194,8 @@ async def _amain() -> None:
             capabilities=caps,
             instructions=None,
         )
-        await server.run(read_stream, write_stream, init)
+        log.info("Server starting with capabilities: %s", caps)
+        await server.run(read_stream, write_stream, init, True)
 
 
 if __name__ == "__main__":
