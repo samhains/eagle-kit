@@ -9,12 +9,13 @@ from typing import Any, Dict, List, Optional
 
 from .config import CFG
 from .eagle_api import EagleAPI
+import anyio
 
-# MCP server imports
+# MCP server imports (support older mcp versions without JsonContent)
 try:
     from mcp.server import Server
     from mcp.server.stdio import stdio_server
-    from mcp.types import Tool, TextContent, JsonContent, CallToolResult
+    from mcp.types import Tool, TextContent, CallToolResult
 except Exception as e:
     raise RuntimeError("mcp package is required to run eagle-mcp server") from e
 
@@ -72,7 +73,7 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
 
     if name == "eagle.list_folders":
         folders = api.list_folders()
-        return CallToolResult(content=[JsonContent(type="json", json=folders)])
+        return CallToolResult(content=[TextContent(type="text", text=json.dumps(folders))])
 
     if name == "eagle.list_items":
         folders = args.get("folders") or []
@@ -120,7 +121,7 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
                 "raw": it,
             }
             out.append(mapped)
-        return CallToolResult(content=[JsonContent(type="json", json=out)])
+        return CallToolResult(content=[TextContent(type="text", text=json.dumps(out))])
 
     if name == "eagle.get_thumbnail_path":
         eid = args.get("eagle_id")
@@ -174,11 +175,15 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
             "base_url": CFG.eagle_base_url,
             "timestamp": _now_iso(),
         }
-        return CallToolResult(content=[JsonContent(type="json", json=info)])
+        return CallToolResult(content=[TextContent(type="text", text=json.dumps(info))])
 
     return CallToolResult(content=[TextContent(type="text", text=f"Unknown tool: {name}")])
 
 
+async def _amain() -> None:
+    async with stdio_server() as (read_stream, write_stream):
+        await server.run(read_stream, write_stream)
+
+
 if __name__ == "__main__":
-    with stdio_server() as (read_stream, write_stream):
-        server.run(read_stream, write_stream)
+    anyio.run(_amain)
