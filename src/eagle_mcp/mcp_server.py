@@ -10,6 +10,8 @@ from typing import Any, Dict, List, Optional
 from .config import CFG
 from .eagle_api import EagleAPI
 import anyio
+from mcp.server import InitializationOptions
+from mcp.types import ServerCapabilities, ToolsCapability
 
 # MCP server imports (support older mcp versions without JsonContent)
 try:
@@ -182,7 +184,14 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
 
 async def _amain() -> None:
     async with stdio_server() as (read_stream, write_stream):
-        await server.run(read_stream, write_stream, {})
+        caps = ServerCapabilities(tools=ToolsCapability(listChanged=False))
+        init = InitializationOptions(
+            server_name="eagle-mcp",
+            server_version="0.1.0",
+            capabilities=caps,
+            instructions=None,
+        )
+        await server.run(read_stream, write_stream, init)
 
 
 if __name__ == "__main__":
