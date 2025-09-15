@@ -14,10 +14,6 @@ from mcp.server import InitializationOptions
 from mcp.types import (
     ServerCapabilities,
     ToolsCapability,
-    InitializeRequest,
-    InitializeResult,
-    Implementation,
-    DEFAULT_NEGOTIATED_VERSION,
 )
 import logging
 
@@ -189,17 +185,6 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
 
     return CallToolResult(content=[TextContent(type="text", text=f"Unknown tool: {name}")])
 
-
-@server.initialize()
-def initialize(params: InitializeRequest) -> InitializeResult:
-    caps = ServerCapabilities(tools=ToolsCapability(listChanged=False))
-    info = Implementation(name="eagle-mcp", version="0.1.0")
-    return InitializeResult(
-        protocolVersion=DEFAULT_NEGOTIATED_VERSION,
-        capabilities=caps,
-        serverInfo=info,
-        instructions=None,
-    )
 
 async def _amain() -> None:
     logging.basicConfig(level=logging.INFO)
