@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eagle-kit"
+version = "0.1.0"
+description = "Reusable Eagle HTTP API client with optional MCP adapter"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name" }
+]
+dependencies = [
+  "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+mcp = [
+  "mcp>=1.1.0",
+  "anyio>=4.0.0",
+]
+env = [
+  "python-dotenv>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://example.com"
+Repository = "https://example.com/repo"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

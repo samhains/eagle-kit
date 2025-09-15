@@ -7,8 +7,12 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from .config import CFG
-from .eagle_api import EagleAPI
+try:
+    from eagle_kit.config import CFG
+    from eagle_kit.client import EagleClient
+except Exception:
+    from src.eagle_kit.config import CFG
+    from src.eagle_kit.client import EagleClient
 import anyio
 from mcp.server import InitializationOptions
 from mcp.types import (
@@ -27,7 +31,7 @@ except Exception as e:
 
 
 server = Server("eagle-mcp")
-api = EagleAPI()
+api = EagleClient()
 
 
 def _now_iso() -> str:

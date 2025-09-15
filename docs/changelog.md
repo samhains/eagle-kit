@@ -1,28 +1,20 @@
-# Changelog
+Changelog
+=========
 
-All notable changes to this project will be documented in this file.
+All notable changes to this project will be documented here. The format follows Keep a Changelog, and we aim to follow Semantic Versioning.
 
-## [Unreleased]
+Unreleased
+----------
+- TBD
 
-### Added
-- Comprehensive MCP server testing and validation
-- Verified MCP protocol handshake functionality
-- Confirmed Eagle API connectivity and tool functionality
-- Tested all 5 available MCP tools:
-  - `eagle.list_folders` - List Eagle folders (regular and smart)
-  - `eagle.list_items` - List Eagle items with filters
-  - `eagle.get_file_path` - Resolve local absolute file path for an item
-  - `eagle.get_thumbnail_path` - Get local thumbnail path for an Eagle item
-  - `eagle.get_stats` - Basic stats about local Eagle library
-
-### Tested
-- MCP protocol initialization and handshake
-- Connection to Eagle server at http://localhost:41595
-- Tool listing and execution
-- Sample data retrieval from Eagle library
-
-## [Previous]
-- Initial MCP server implementation with Eagle API integration
-- Support for MCP protocol version 2024-11-05
-- Basic logging and error handling
-- Cross-platform compatibility fixes
+0.1.0 - 2025-09-15
+------------------
+- Introduce `eagle_kit` core library (reusable Eagle HTTP API client):
+  - `EagleClient` with folders, items, item info, thumbnails, and stats
+  - Typed models: `EagleFolder`, `EagleItem`, `EagleStats`
+  - Env-based config via `EAGLE_BASE_URL` and `EAGLE_TOKEN`
+- Refactor MCP server to use the core library (`eagle_mcp.mcp_server` depends on `eagle_kit`)
+- Add `mcp_stdio_client.py` example implementing correct MCP stdio framing (Content-Length)
+- Add `pyproject.toml` for packaging with optional extras: `[mcp]`, `[env]`
+- Update README to emphasize modular usage and optional MCP adapter
+- Update MCP client bug report with root-cause (framing mismatch) and guidance
