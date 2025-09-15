@@ -17,7 +17,7 @@ def _expand(p: str) -> str:
 class Config:
     eagle_base_url: str = os.getenv("EAGLE_BASE_URL", "http://localhost:41595")
     eagle_token: str | None = os.getenv("EAGLE_TOKEN")
-    eagle_library_path: str = _expand(os.getenv("EAGLE_LIBRARY_PATH", "~/Library/Application Support/Eagle/Eagle.app"))
+    # No library path required; server talks to Eagle via HTTP API only
 
 
 CFG = Config()

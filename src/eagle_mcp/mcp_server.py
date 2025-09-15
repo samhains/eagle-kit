@@ -52,16 +52,10 @@ def list_tools() -> List[Tool]:
                 "offset": {"type": "integer"},
             },
         }),
-        Tool(name="eagle.get_file_path", description="Resolve local absolute file path for an item", inputSchema={
+        Tool(name="eagle.get_file_path", description="Resolve local absolute file path for an item (by eagle_id)", inputSchema={
             "type": "object",
-            "properties": {
-                "eagle_id": {"type": "string"},
-                "storage_path": {"type": "string"},
-            },
-            "anyOf": [
-                {"required": ["eagle_id"]},
-                {"required": ["storage_path"]}
-            ]
+            "properties": {"eagle_id": {"type": "string"}},
+            "required": ["eagle_id"]
         }),
         Tool(name="eagle.get_thumbnail_path", description="Get local thumbnail path for an Eagle item", inputSchema={
             "type": "object",
@@ -134,48 +128,34 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
         return CallToolResult(content=[TextContent(type="text", text=path or "")])
 
     if name == "eagle.get_file_path":
-        storage_path = args.get("storage_path")
         eid = args.get("eagle_id")
-
-        # 1) If storage_path provided, compose with library path
-        if storage_path:
-            full_path = str(Path(CFG.eagle_library_path) / storage_path)
-            return CallToolResult(content=[TextContent(type="text", text=full_path)])
-
-        # 2) Attempt info, then thumbnail heuristics
         resolved: Optional[str] = None
-        if eid:
-            info = api.get_item_info(eid)
-            if info:
-                # Common fields that may contain local path/url
-                for key in ("path", "filePath", "file", "url"):
-                    v = info.get(key)
-                    if isinstance(v, str) and v:
-                        if v.startswith("file://"):
-                            v = v[7:]
-                        resolved = v
-                        break
-            if not resolved:
-                thumb = api.get_thumbnail_path(eid)
-                if thumb:
-                    # Try to infer original from thumbnail by removing "_thumbnail"
-                    base = thumb.replace("_thumbnail", "")
-                    candidate_exts = [".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff"]
+        info = api.get_item_info(eid)
+        if info:
+            for key in ("path", "filePath", "file", "url"):
+                v = info.get(key)
+                if isinstance(v, str) and v:
+                    if v.startswith("file://"):
+                        v = v[7:]
+                    resolved = v
+                    break
+        if not resolved:
+            thumb = api.get_thumbnail_path(eid)
+            if thumb:
+                base = thumb.replace("_thumbnail", "")
+                candidate_exts = [".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff"]
+                p = Path(base)
+                # Use base if it already looks like a full image and exists
+                if Path(str(p)).exists() and any(str(p).lower().endswith(ext) for ext in candidate_exts):
+                    resolved = str(p)
+                else:
                     for ext in candidate_exts:
-                        p = Path(base)
-                        # If base already endswith ext, use it
-                        if str(p).lower().endswith(ext):
-                            if Path(str(p)).exists():
-                                resolved = str(p)
-                                break
                         cand = str(p.with_suffix(ext))
                         if Path(cand).exists():
                             resolved = cand
                             break
-                    if not resolved and Path(thumb).exists():
-                        # Fallback: return thumbnail path
-                        resolved = thumb
-
+                if not resolved and Path(thumb).exists():
+                    resolved = thumb
         return CallToolResult(content=[TextContent(type="text", text=resolved or "")])
 
     if name == "eagle.get_stats":
@@ -191,7 +171,6 @@ def call_tool(name: str, arguments: Dict[str, Any] | None = None) -> CallToolRes
             "provider": "eagle-api",
             "reachable": reachable,
             "sample_item_present": bool(sample),
-            "library_path": CFG.eagle_library_path,
             "base_url": CFG.eagle_base_url,
             "timestamp": _now_iso(),
         }
