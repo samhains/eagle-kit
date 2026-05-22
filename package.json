@@ -10,6 +10,7 @@
   "scripts": {
     "check": "node bin/eagle-kit.js check",
     "skills": "node bin/eagle-kit.js skills",
+    "sync:local": "scripts/sync-local-eagle.sh",
     "search": "node bin/eagle-kit.js search",
     "enrich": "node bin/eagle-kit.js enrich",
     "test": "node --test"

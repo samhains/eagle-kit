@@ -101,14 +101,30 @@ Return JSON with this exact shape:
 {
   "description": "one short visual description under 24 words",
   "tags": ["8 to 18 short lowercase search tags"],
+  "facets": {
+    "subject": ["interior"],
+    "form": ["photo"],
+    "domain": ["architecture"],
+    "interior": ["living room"],
+    "environment": [],
+    "character_creature": [],
+    "texture_material": ["wood"],
+    "style_aesthetic": ["modern"],
+    "lighting": ["natural light"],
+    "color": ["warm palette"],
+    "composition": ["wide shot"]
+  },
   "interior": true,
-  "confidence": 0.0
+  "confidence": 0.0,
+  "review_needed": false
 }
 
 Tagging rules:
 - If the image shows an indoor space, include "interior" and relevant room/function tags like "living room", "kitchen", "bedroom", "bathroom", "office", "lobby", "restaurant", "retail", "gallery", "studio", "hallway", "staircase".
 - Include visible style/material/mood tags when useful: "modern", "minimal", "cozy", "industrial", "wood", "concrete", "marble", "tile", "warm lighting", "natural light".
+- Keep every facet value short and search-like. Empty facet arrays are fine.
 - If it is not an interior, still describe it accurately and set interior to false.
+- Set review_needed to true when the image is abstract, ambiguous, text-heavy, or too unclear to tag confidently.
 - Do not invent brand names, locations, artists, or copyrighted character names.
 - Prefer search terms a human would type in Eagle.`;
 }

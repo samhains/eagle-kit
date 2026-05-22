@@ -73,6 +73,26 @@ export class EagleClient {
     return normalizePage(data);
   }
 
+  async listItems({ limit = 50, offset = 0, orderBy = '-CREATEDATE' } = {}) {
+    try {
+      return await this.getItems({ limit, offset });
+    } catch {
+      const url = new URL(`${this.baseUrl}/api/item/list`);
+      url.searchParams.set('limit', String(limit));
+      url.searchParams.set('offset', String(offset));
+      url.searchParams.set('orderBy', orderBy);
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error(`Eagle item list failed: ${response.status} ${response.statusText}`);
+      }
+      const json = await response.json();
+      if (json.status !== 'success') {
+        throw new Error(json.message || JSON.stringify(json));
+      }
+      return normalizePage(json.data);
+    }
+  }
+
   async getItem(id) {
     const data = await this.request(`/item/get?id=${encodeURIComponent(id)}`);
     const page = normalizePage(data);

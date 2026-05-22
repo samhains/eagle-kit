@@ -23,6 +23,8 @@ node /Users/owl/Code/eagle-kit/bin/eagle-kit.js check
 
 ```sh
 node /Users/owl/Code/eagle-kit/bin/eagle-kit.js check
+scripts/sync-local-eagle.sh --check-only
+scripts/sync-local-eagle.sh --limit 1000000 --page-size 200
 node /Users/owl/Code/eagle-kit/bin/eagle-kit.js search --query "interior" --limit 20
 node /Users/owl/Code/eagle-kit/bin/eagle-kit.js selected --limit 50
 ```

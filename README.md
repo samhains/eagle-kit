@@ -35,6 +35,21 @@ node bin/eagle-kit.js search --query interior --limit 10
 node bin/eagle-kit.js selected
 ```
 
+## Sync From The Mac Running Eagle
+
+Run this on the MacBook Air where your current Eagle library lives:
+
+```sh
+cd /path/to/eagle-kit
+cp .env.example .env
+# add SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY
+scripts/sync-local-eagle.sh --check-only
+scripts/sync-local-eagle.sh --schema
+scripts/sync-local-eagle.sh --limit 1000000 --page-size 200
+```
+
+Before the first real sync, paste the SQL from `scripts/sync-local-eagle.sh --schema` into the Supabase SQL editor and run it. The sync mirrors Eagle metadata into Supabase; it does not change your Eagle library.
+
 ## Enrich Interiors
 
 Dry run against items that already match a rough interiors query:

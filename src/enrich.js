@@ -1,7 +1,15 @@
 const MARKER_TAG = 'ai:eagle-kit';
 const AI_BLOCK_PREFIX = 'AI description:';
 
-export async function enrichItems({ eagle, vision, items, apply = false, log = console.log }) {
+export async function enrichItems({
+  eagle,
+  vision,
+  items,
+  apply = false,
+  minApplyConfidence = 0,
+  forceApply = false,
+  log = console.log,
+}) {
   const results = [];
 
   for (const item of items) {
@@ -18,8 +26,9 @@ export async function enrichItems({ eagle, vision, items, apply = false, log = c
       const analysis = normalizeAnalysis(await vision.describeImage({ imagePath: thumbnailPath, item }));
       const mergedTags = mergeTags(item.tags || [], analysis.tags);
       const annotation = mergeAnnotation(item.annotation || '', analysis.description);
+      const canApply = apply && (forceApply || shouldApplyAnalysis(analysis, minApplyConfidence));
 
-      if (apply) {
+      if (canApply) {
         await eagle.updateItem({ id: item.id, tags: mergedTags, annotation });
       }
 
@@ -27,11 +36,18 @@ export async function enrichItems({ eagle, vision, items, apply = false, log = c
         id: item.id,
         name,
         ok: true,
-        applied: apply,
+        applied: canApply,
         addedTags: mergedTags.filter((tag) => !(item.tags || []).includes(tag)),
+        proposedTags: analysis.tags,
+        finalTags: mergedTags,
+        finalAnnotation: annotation,
         description: analysis.description,
+        facets: analysis.facets,
         interior: analysis.interior,
         confidence: analysis.confidence,
+        reviewNeeded: analysis.reviewNeeded,
+        skippedApplyReason: apply && !canApply ? applySkipReason(analysis, minApplyConfidence) : null,
+        rawAnalysis: analysis.raw,
       });
     } catch (error) {
       results.push({ id: item.id, name, ok: false, error: error.message });
@@ -43,10 +59,12 @@ export async function enrichItems({ eagle, vision, items, apply = false, log = c
 
 export function normalizeAnalysis(analysis) {
   const rawTags = Array.isArray(analysis.tags) ? analysis.tags : [];
-  const tags = rawTags
+  const facets = normalizeFacets(analysis.facets || {});
+  const facetTags = Object.values(facets).flat();
+  const tags = dedupeTags([...rawTags, ...facetTags]
     .map((tag) => String(tag).trim().toLowerCase())
     .filter(Boolean)
-    .filter((tag) => tag.length <= 40);
+    .filter((tag) => tag.length <= 40));
 
   if (analysis.interior === true && !tags.includes('interior')) {
     tags.unshift('interior');
@@ -55,9 +73,48 @@ export function normalizeAnalysis(analysis) {
   return {
     description: String(analysis.description || '').trim().slice(0, 240),
     tags,
+    facets,
     interior: analysis.interior === true,
     confidence: Number.isFinite(Number(analysis.confidence)) ? Number(analysis.confidence) : null,
+    reviewNeeded: analysis.review_needed === true || analysis.reviewNeeded === true,
+    raw: analysis,
   };
+}
+
+function dedupeTags(tags) {
+  const seen = new Set();
+  const deduped = [];
+  for (const tag of tags) {
+    if (seen.has(tag)) continue;
+    seen.add(tag);
+    deduped.push(tag);
+  }
+  return deduped;
+}
+
+function normalizeFacets(facets) {
+  const normalized = {};
+  for (const [key, value] of Object.entries(facets)) {
+    const cleanKey = key.replace(/[^a-zA-Z0-9_]/g, '_').toLowerCase();
+    normalized[cleanKey] = Array.isArray(value)
+      ? value.map((tag) => String(tag).trim().toLowerCase()).filter(Boolean)
+      : [];
+  }
+  return normalized;
+}
+
+function shouldApplyAnalysis(analysis, minConfidence) {
+  if (analysis.reviewNeeded) return false;
+  if (analysis.confidence === null) return minConfidence <= 0;
+  return analysis.confidence >= minConfidence;
+}
+
+function applySkipReason(analysis, minConfidence) {
+  if (analysis.reviewNeeded) return 'review_needed';
+  if (analysis.confidence !== null && analysis.confidence < minConfidence) {
+    return `confidence_below_${minConfidence}`;
+  }
+  return 'not_applied';
 }
 
 export function mergeTags(existing, generated) {
