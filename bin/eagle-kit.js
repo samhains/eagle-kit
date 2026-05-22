@@ -21,6 +21,9 @@ try {
     case 'selected':
       await selected();
       break;
+    case 'skills':
+      skills();
+      break;
     case 'enrich':
       await enrich();
       break;
@@ -120,6 +123,7 @@ function help(unknownCommand) {
 
 Commands:
   check                         Check the local Eagle API
+  skills                        List included agent skills
   search --query interior       Search Eagle full text
   selected                      List currently selected Eagle items
   enrich [options]              Generate AI tags/annotations
@@ -130,5 +134,18 @@ Enrich options:
   --limit 25                    Max items, defaults to 20
   --model <openrouter-slug>     Override model
   --apply                       Write metadata to Eagle
+`);
+}
+
+function skills() {
+  console.log(`Included Eagle skills:
+
+- eagle-library
+  General interaction with a local Eagle library: check connection, search, inspect selected items, and make cautious metadata updates.
+  /Users/owl/Code/eagle-kit/skills/eagle-library/SKILL.md
+
+- eagle-metadata
+  Improve Eagle searchability with tags, annotations, and optional OpenRouter vision enrichment.
+  /Users/owl/Code/eagle-kit/skills/eagle-metadata/SKILL.md
 `);
 }

@@ -2,13 +2,14 @@
   "name": "@samhains/eagle-kit",
   "version": "0.1.0",
   "private": true,
-  "description": "CLI tools for enriching and searching a local Eagle asset library.",
+  "description": "Agent skills and CLI workflows for interacting with a local Eagle asset library.",
   "type": "module",
   "bin": {
     "eagle-kit": "./bin/eagle-kit.js"
   },
   "scripts": {
     "check": "node bin/eagle-kit.js check",
+    "skills": "node bin/eagle-kit.js skills",
     "search": "node bin/eagle-kit.js search",
     "enrich": "node bin/eagle-kit.js enrich",
     "test": "node --test"

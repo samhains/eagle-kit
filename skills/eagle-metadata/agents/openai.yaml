@@ -1,0 +1,7 @@
+interface:
+  display_name: "Eagle Metadata"
+  short_description: "Improve Eagle tags and searchable notes"
+  default_prompt: "Use $eagle-metadata to improve searchability for my selected Eagle assets."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Eagle Library"
+  short_description: "Interact with a local Eagle asset library"
+  default_prompt: "Use $eagle-library to search my local Eagle library and inspect the selected items."
+
+policy:
+  allow_implicit_invocation: true

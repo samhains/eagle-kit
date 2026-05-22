@@ -1,8 +1,13 @@
 # eagle-kit
 
-Focused tools for making a local Eagle library easier to search.
+Agent skills and CLI workflows for interacting with a local Eagle asset library.
 
-The first workflow enriches image metadata with vision tags and a compact annotation using OpenRouter. It is built to be cautious: enrichment is a dry run unless you pass `--apply`.
+The repo is organized around practical Eagle skills: find assets, inspect the current selection, preserve and improve metadata, and enrich searchability with vision models when useful. The CLI is the reliable execution layer under those skills.
+
+## Included Skills
+
+- [eagle-library](/Users/owl/Code/eagle-kit/skills/eagle-library/SKILL.md): general Eagle interaction through the local API and CLI.
+- [eagle-metadata](/Users/owl/Code/eagle-kit/skills/eagle-metadata/SKILL.md): searchability and AI metadata enrichment workflows.
 
 ## Requirements
 
@@ -21,10 +26,11 @@ cp .env.example .env
 # add OPENROUTER_API_KEY to .env
 ```
 
-## Quick Checks
+## Core Interactions
 
 ```sh
 node bin/eagle-kit.js check
+node bin/eagle-kit.js skills
 node bin/eagle-kit.js search --query interior --limit 10
 node bin/eagle-kit.js selected
 ```
@@ -56,3 +62,9 @@ node bin/eagle-kit.js enrich --selected --limit 25 --apply
 - A short annotation block beginning with `AI description:` so Eagle full-text search has richer text to match.
 
 Existing tags are preserved. Existing annotations are preserved, with the AI block appended once.
+
+## Design Notes
+
+- Read and inspect first; write only when explicitly applying a workflow.
+- Prefer acting on selected Eagle items for high-confidence curation.
+- Keep raw Eagle API access in `src/`, human/agent workflows in `skills/`, and runnable commands in `bin/`.
