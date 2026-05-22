@@ -11,6 +11,8 @@
     "check": "node bin/eagle-kit.js check",
     "skills": "node bin/eagle-kit.js skills",
     "sync:local": "scripts/sync-local-eagle.sh",
+    "metadata:first-pass": "scripts/first-pass-metadata.sh",
+    "audit": "node bin/eagle-kit.js audit",
     "search": "node bin/eagle-kit.js search",
     "enrich": "node bin/eagle-kit.js enrich",
     "test": "node --test"

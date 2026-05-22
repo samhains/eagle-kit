@@ -10,6 +10,8 @@ import { loadDotEnv } from '../src/env.js';
 import { SupabaseRestClient } from '../src/supabase-client.js';
 import { syncEagleToSupabase } from '../src/sync.js';
 import { collectEagleItems, eagleItemToAssetRow, eagleLibraryToRow } from '../src/catalog.js';
+import { auditSupabaseAssets, writeAuditToSupabase, writeTaxonomyToSupabase } from '../src/metadata-store.js';
+import { loadTaxonomy } from '../src/taxonomy.js';
 
 loadDotEnv(new URL('..', import.meta.url).pathname);
 
@@ -33,6 +35,12 @@ try {
       break;
     case 'schema':
       schema();
+      break;
+    case 'taxonomy':
+      await taxonomyCommand();
+      break;
+    case 'audit':
+      await audit();
       break;
     case 'sync':
       await sync();
@@ -130,6 +138,7 @@ async function enrich() {
     apply,
     minApplyConfidence,
     forceApply,
+    concurrency: numberFlag(flags, 'concurrency', 4),
   });
   printResults(results);
   if (writeSupabase) {
@@ -159,13 +168,51 @@ async function sync() {
   console.log(`Supabase sync complete: ${result.synced} item(s).`);
 }
 
+async function audit() {
+  const supabase = new SupabaseRestClient();
+  const taxonomy = loadTaxonomy();
+  const result = await auditSupabaseAssets(supabase, {
+    taxonomy,
+    limit: numberFlag(flags, 'limit', 5000),
+    pageSize: numberFlag(flags, 'pageSize', 500),
+    sampleLimit: numberFlag(flags, 'sample', 25),
+  });
+
+  printAudit(result);
+  const reportPath = writeReport('audit', result);
+  console.log(`\nReport: ${reportPath}`);
+
+  if (flags.supabase === true || flags.writeSupabase === true) {
+    await writeTaxonomyToSupabase(supabase, taxonomy);
+    const row = await writeAuditToSupabase(supabase, result);
+    console.log(`Supabase audit saved${row?.id ? `: ${row.id}` : '.'}`);
+  }
+}
+
+async function taxonomyCommand() {
+  const taxonomy = loadTaxonomy();
+  if (flags.supabase === true || flags.writeSupabase === true) {
+    const supabase = new SupabaseRestClient();
+    await writeTaxonomyToSupabase(supabase, taxonomy);
+    console.log(`Published taxonomy ${taxonomy.version} to Supabase.`);
+    return;
+  }
+  console.log(JSON.stringify(taxonomy, null, 2));
+}
+
 function schema() {
   const schemaPath = `${repoRoot}/supabase/schema.sql`;
+  const compatPath = `${repoRoot}/supabase/ai-sandbox-compat.sql`;
   if (flags.print === true) {
     console.log(readFileSync(schemaPath, 'utf8'));
+    if (flags.compat === true) {
+      console.log('\n');
+      console.log(readFileSync(compatPath, 'utf8'));
+    }
     return;
   }
   console.log(`Supabase schema: ${schemaPath}`);
+  console.log(`ai-sandbox compatibility SQL: ${compatPath}`);
   console.log('Run it in the Supabase SQL editor before using `eagle-kit sync` or `eagle-kit enrich --supabase`.');
 }
 
@@ -190,6 +237,34 @@ function printResults(results) {
   }
 }
 
+function printAudit(result) {
+  const { summary } = result;
+  console.log(`Audit: ${summary.total} asset(s), average findability score ${summary.averageScore}/100`);
+  console.log('\nIssue counts:');
+  for (const [issue, count] of Object.entries(summary.issueCounts)) {
+    console.log(`- ${issue}: ${count}`);
+  }
+
+  console.log('\nFacet coverage:');
+  for (const [facet, count] of Object.entries(summary.facetCounts)) {
+    console.log(`- ${facet}: ${count}`);
+  }
+
+  if (summary.topUnmatchedTags.length) {
+    console.log('\nTop unmatched tags to consider adding/synonymizing:');
+    for (const { value, count } of summary.topUnmatchedTags.slice(0, 12)) {
+      console.log(`- ${value}: ${count}`);
+    }
+  }
+
+  if (summary.needsReview.length) {
+    console.log('\nLowest-scoring review candidates:');
+    for (const item of summary.needsReview.slice(0, 10)) {
+      console.log(`- ${item.name || item.eagle_id}: ${item.score}/100 (${item.issues.join(', ')})`);
+    }
+  }
+}
+
 function help(unknownCommand) {
   if (unknownCommand) console.error(`Unknown command: ${unknownCommand}\n`);
   console.log(`eagle-kit
@@ -198,6 +273,8 @@ Commands:
   check                         Check the local Eagle API
   skills                        List included agent skills
   schema                        Show the Supabase schema file
+  taxonomy                      Print or publish the metadata taxonomy
+  audit                         Audit synced Supabase metadata
   sync                          Mirror Eagle item metadata to Supabase
   search --query interior       Search Eagle full text
   selected                      List currently selected Eagle items
@@ -210,6 +287,7 @@ Enrich options:
   --limit 25                    Max items, defaults to 20
   --page-size 100               Page size for --all/sync
   --model <openrouter-slug>     Override model
+  --concurrency 4               Parallel OpenRouter requests
   --supabase                    Store generated metadata/proposals in Supabase
   --min-confidence 0.85         Gate writes to Eagle unless --force is used
   --apply                       Write metadata to Eagle

@@ -12,7 +12,7 @@ const MIME_BY_EXT = new Map([
 export class OpenRouterVisionClient {
   constructor({
     apiKey = process.env.OPENROUTER_API_KEY,
-    model = process.env.OPENROUTER_MODEL || 'google/gemini-2.5-flash',
+    model = process.env.OPENROUTER_MODEL || 'google/gemini-3.5-flash',
     siteUrl = process.env.OPENROUTER_SITE_URL || 'http://localhost',
     appName = process.env.OPENROUTER_APP_NAME || 'eagle-kit',
   } = {}) {

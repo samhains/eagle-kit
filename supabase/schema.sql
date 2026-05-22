@@ -3,6 +3,7 @@
 
 create extension if not exists pg_trgm;
 create extension if not exists pgcrypto;
+create extension if not exists vector;
 
 create table if not exists public.eagle_libraries (
   library_id text primary key,
@@ -81,6 +82,34 @@ create table if not exists public.eagle_metadata_proposals (
   created_at timestamptz not null default now()
 );
 
+create table if not exists public.eagle_metadata_taxonomies (
+  version text primary key,
+  taxonomy jsonb not null,
+  active boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.eagle_metadata_audits (
+  id uuid primary key default gen_random_uuid(),
+  taxonomy_version text references public.eagle_metadata_taxonomies(version) on delete set null,
+  total_assets integer not null default 0,
+  average_score integer not null default 0,
+  summary jsonb not null default '{}'::jsonb,
+  report jsonb not null default '{}'::jsonb,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.eagle_asset_embeddings (
+  eagle_id text not null references public.eagle_assets(eagle_id) on delete cascade,
+  embedding_model text not null,
+  embedding_type text not null check (embedding_type in ('image')),
+  embedding vector(1408) not null,
+  source text not null default 'eagle-kit',
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  primary key (eagle_id, embedding_model, embedding_type)
+);
+
 create index if not exists eagle_assets_name_trgm_idx on public.eagle_assets using gin (name gin_trgm_ops);
 create index if not exists eagle_assets_eagle_tags_idx on public.eagle_assets using gin (eagle_tags);
 create index if not exists eagle_assets_generated_tags_idx on public.eagle_assets using gin (generated_tags);
@@ -89,3 +118,42 @@ create index if not exists eagle_assets_facets_idx on public.eagle_assets using 
 create index if not exists eagle_assets_search_text_idx on public.eagle_assets using gin (search_text);
 create index if not exists eagle_metadata_proposals_eagle_id_idx on public.eagle_metadata_proposals (eagle_id);
 create index if not exists eagle_metadata_proposals_run_id_idx on public.eagle_metadata_proposals (run_id);
+create index if not exists eagle_asset_embeddings_image_idx
+  on public.eagle_asset_embeddings using ivfflat (embedding vector_cosine_ops)
+  with (lists = 100)
+  where embedding_type = 'image';
+
+create or replace function public.search_eagle_assets_by_image_embedding(
+  query_embedding vector(1408),
+  match_limit integer default 12,
+  similarity_threshold double precision default 0.0,
+  excluded_ids text[] default '{}'
+)
+returns table (
+  eagle_id text,
+  name text,
+  thumbnail_path text,
+  file_path text,
+  all_tags text[],
+  facets jsonb,
+  similarity double precision
+)
+language sql
+stable
+as $$
+  select
+    a.eagle_id,
+    a.name,
+    a.thumbnail_path,
+    a.file_path,
+    a.all_tags,
+    a.facets,
+    1 - (e.embedding <=> query_embedding) as similarity
+  from public.eagle_asset_embeddings e
+  join public.eagle_assets a on a.eagle_id = e.eagle_id
+  where e.embedding_type = 'image'
+    and not (a.eagle_id = any(excluded_ids))
+    and (1 - (e.embedding <=> query_embedding)) >= similarity_threshold
+  order by e.embedding <=> query_embedding
+  limit match_limit;
+$$;

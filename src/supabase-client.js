@@ -78,4 +78,23 @@ export class SupabaseRestClient {
       },
     });
   }
+
+  select(table, {
+    columns = '*',
+    limit = 100,
+    offset = 0,
+    order = null,
+    filters = {},
+  } = {}) {
+    const params = new URLSearchParams();
+    params.set('select', columns);
+    params.set('limit', String(limit));
+    params.set('offset', String(offset));
+    if (order) params.set('order', order);
+    for (const [key, value] of Object.entries(filters)) {
+      if (value === null || value === undefined || value === '') continue;
+      params.set(key, value);
+    }
+    return this.request(`${table}?${params.toString()}`);
+  }
 }

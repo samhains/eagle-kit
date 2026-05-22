@@ -31,6 +31,7 @@ cp .env.example .env
 ```sh
 node bin/eagle-kit.js check
 node bin/eagle-kit.js skills
+node bin/eagle-kit.js taxonomy
 node bin/eagle-kit.js search --query interior --limit 10
 node bin/eagle-kit.js selected
 ```
@@ -50,6 +51,44 @@ scripts/sync-local-eagle.sh --limit 1000000 --page-size 200
 
 Before the first real sync, paste the SQL from `scripts/sync-local-eagle.sh --schema` into the Supabase SQL editor and run it. The sync mirrors Eagle metadata into Supabase; it does not change your Eagle library.
 
+## Audit Existing Metadata
+
+After the laptop sync has populated Supabase:
+
+```sh
+node bin/eagle-kit.js taxonomy --supabase
+node bin/eagle-kit.js audit --limit 1000000 --page-size 500 --supabase
+```
+
+The audit scores findability, facet coverage, weak tags, missing descriptions, duplicate/generic tags, and unmatched tags that should become taxonomy synonyms or new scheme terms.
+
+Or run the first-pass workflow wrapper:
+
+```sh
+scripts/first-pass-metadata.sh
+scripts/first-pass-metadata.sh --enrich-limit 250 --concurrency 6
+```
+
+## Reverse Image Search
+
+The base schema includes `eagle_asset_embeddings` and an RPC for nearest-neighbor image search. To reuse ai-sandbox's existing similar-image UI/tooling, also run:
+
+```sh
+node bin/eagle-kit.js schema --print --compat
+```
+
+This prints the main schema plus a compatibility view/RPC that maps `eagle-kit` tables to the current `ai-sandbox` `eagle_images` expectations.
+
+Then index image embeddings on a machine that can read the Eagle file paths:
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r tools/requirements-embeddings.txt
+python tools/embed-eagle-assets.py --limit 100 --dry-run
+python tools/embed-eagle-assets.py --limit 1000
+```
+
 ## Enrich Interiors
 
 Dry run against items that already match a rough interiors query:
@@ -68,6 +107,12 @@ Or enrich the items currently selected in Eagle:
 
 ```sh
 node bin/eagle-kit.js enrich --selected --limit 25 --apply
+```
+
+For a larger first pass, keep it reviewable and parallelized:
+
+```sh
+node bin/eagle-kit.js enrich --all --limit 500 --concurrency 6 --supabase
 ```
 
 ## What Gets Added
