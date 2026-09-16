@@ -1,0 +1,170 @@
+{
+  "kind": "eagle_review_packet",
+  "generated_at": "2026-05-23T06:51:08.464Z",
+  "source_run": {
+    "provider": "codex-manual",
+    "model": "codex-visual-review",
+    "status": "completed",
+    "taxonomy_slug": "default",
+    "taxonomy_version": "0.3.0",
+    "item_count": 1
+  },
+  "quality_summary": {
+    "item_count": 1,
+    "status_counts": {
+      "approved": 1
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 1
+    },
+    "issue_counts": {
+      "needs_confidence_review": 1
+    },
+    "severity_counts": {
+      "warning": 1
+    },
+    "ready_for_apply_count": 1,
+    "human_review_count": 0,
+    "error_item_count": 0
+  },
+  "summary": {
+    "item_count": 1,
+    "edit_count": 1,
+    "status_counts": {
+      "approved": 1
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 1
+    },
+    "issue_count": 1
+  },
+  "instructions": [
+    "Edit entries in the edits array, then pass this JSON to review --edits.",
+    "Only tags in safe_auto_tags can be planned by apply.",
+    "Leave uncertain or named claims in review_tags until a human explicitly promotes them.",
+    "This artifact is read-only until passed to review; it does not write to Eagle or Supabase."
+  ],
+  "items": [
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "name": "image1-1.jpg 1920×1080",
+      "status": "approved",
+      "recommended_status": "approved",
+      "recommended_action": "ready_for_apply_dry_run",
+      "confidence": 0.88,
+      "review_needed": false,
+      "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+      "current_tags": [
+        "Lighting and Color",
+        "Cinema"
+      ],
+      "safe_auto_tags": [
+        "interior",
+        "environment",
+        "render",
+        "warm lighting",
+        "wide shot",
+        "industrial interior",
+        "hallway",
+        "architecture",
+        "glass",
+        "metal",
+        "stone",
+        "rough",
+        "low key",
+        "orange",
+        "symmetrical",
+        "mysterious",
+        "environment reference"
+      ],
+      "review_tags": [],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "interior",
+        "environment",
+        "render",
+        "warm lighting",
+        "wide shot",
+        "industrial interior",
+        "hallway",
+        "architecture",
+        "glass",
+        "metal",
+        "stone",
+        "rough",
+        "low key",
+        "orange",
+        "symmetrical",
+        "mysterious",
+        "environment reference"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "needs_confidence_review",
+          "severity": "warning",
+          "message": "Confidence 0.88 is below auto-apply threshold 0.9.",
+          "eagle_id": "LYZBSNBV9GRP3"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "LYZBSNBV9GRP3",
+        "status": "approved",
+        "recommended_status": "approved",
+        "safe_auto_tags": [
+          "interior",
+          "environment",
+          "render",
+          "warm lighting",
+          "wide shot",
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "low key",
+          "orange",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+        "note": ""
+      }
+    }
+  ],
+  "edits": [
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "status": "approved",
+      "recommended_status": "approved",
+      "safe_auto_tags": [
+        "interior",
+        "environment",
+        "render",
+        "warm lighting",
+        "wide shot",
+        "industrial interior",
+        "hallway",
+        "architecture",
+        "glass",
+        "metal",
+        "stone",
+        "rough",
+        "low key",
+        "orange",
+        "symmetrical",
+        "mysterious",
+        "environment reference"
+      ],
+      "review_tags": [],
+      "blocked_tags": [],
+      "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+      "note": ""
+    }
+  ]
+}

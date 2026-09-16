@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-05-23T05:21:07.750Z",
+  "provider": "manual-sample",
+  "model": "human-review-fixture",
+  "prompt_version": "manual-review-v1",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.0",
+  "status": "completed",
+  "proposals": [
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "name": "image1-1.jpg 1920×1080",
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "LYZBSNBV9GRP3",
+        "name": "image1-1.jpg 1920×1080",
+        "current_tags": [
+          "Lighting and Color",
+          "Cinema"
+        ],
+        "proposed_tags": [
+          "interior",
+          "blue",
+          "render",
+          "cyber reality"
+        ],
+        "safe_auto_tags": [
+          "interior",
+          "blue",
+          "render"
+        ],
+        "review_tags": [
+          "cyber reality"
+        ],
+        "facets": {
+          "subject": "interior",
+          "color": [
+            "blue"
+          ],
+          "medium": "render",
+          "style": [
+            "cyber reality"
+          ]
+        },
+        "description": "Manual fixture proposal for testing reviewed apply flow.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [],
+        "confidence": 0.91,
+        "review_needed": true,
+        "status": "pending",
+        "raw_response": {},
+        "normalized_response": {}
+      }
+    }
+  ]
+}

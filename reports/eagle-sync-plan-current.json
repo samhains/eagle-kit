@@ -1,0 +1,3745 @@
+{
+  "generated_at": "2026-05-23T05:48:50.277Z",
+  "dry_run": true,
+  "source": "library-files",
+  "source_ready": true,
+  "source_detail": {
+    "reason": null,
+    "library_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library",
+    "total_metadata_files": 9550,
+    "skipped": [],
+    "api_attempts": [
+      {
+        "endpoint": "/api/v2/item/list?limit=100&offset=0&orderBy=CREATEDATE",
+        "ok": true,
+        "status": 200,
+        "item_count": 0,
+        "error": null
+      },
+      {
+        "endpoint": "/api/item/list?limit=100&offset=0&orderBy=CREATEDATE",
+        "ok": true,
+        "status": 200,
+        "item_count": 0,
+        "error": null
+      },
+      {
+        "endpoint": "/api/item/listAll?limit=100&offset=0&orderBy=CREATEDATE",
+        "ok": true,
+        "status": 200,
+        "item_count": 0,
+        "error": null
+      }
+    ],
+    "api_reason": "Eagle item API returned no item rows."
+  },
+  "options": {
+    "source": "auto",
+    "limit": 100,
+    "offset": 0
+  },
+  "summary": {
+    "loaded_count": 100,
+    "normalized_count": 100,
+    "skipped_count": 0,
+    "upserted_count": 0
+  },
+  "rows": [
+    {
+      "eagle_id": "LO2401K90EJ0U",
+      "name": "18-tumblr_p1dx8mm16e1v0jfsto8_1280_jpg",
+      "ext": "jpg",
+      "size": 227283,
+      "btime": 1698017875442,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874930,
+      "width": 810,
+      "height": 607,
+      "url": "",
+      "annotation": "An abstract fractal image shows a central circular element in blue and green hues. From this center, symmetrical patterns radiate outwards, filling the frame. Various rounded and tubular forms, rendered in translucent blues and greens, are visible throughout the image. The lighting creates bright highlights and a shiny, almost fluid appearance on the surfaces. The overall composition suggests a kaleidoscopic or intricate geometric design in cool tones.",
+      "tags": [
+        "Sculptural",
+        "Textural",
+        "render",
+        "bright",
+        "abstract",
+        "fractal",
+        "kaleidoscopic",
+        "geometric",
+        "blue",
+        "green",
+        "fractal image",
+        "circular element",
+        "patterns",
+        "forms",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K90EJ0U",
+        "name": "18-tumblr_p1dx8mm16e1v0jfsto8_1280_jpg",
+        "size": 227283,
+        "btime": 1698017875442,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Sculptural",
+          "Textural",
+          "render",
+          "bright",
+          "abstract",
+          "fractal",
+          "kaleidoscopic",
+          "geometric",
+          "blue",
+          "green",
+          "fractal image",
+          "circular element",
+          "patterns",
+          "forms",
+          "bunker:abstract-pack",
+          "bunker:downloaded:abstract-pack"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "An abstract fractal image shows a central circular element in blue and green hues. From this center, symmetrical patterns radiate outwards, filling the frame. Various rounded and tubular forms, rendered in translucent blues and greens, are visible throughout the image. The lighting creates bright highlights and a shiny, almost fluid appearance on the surfaces. The overall composition suggests a kaleidoscopic or intricate geometric design in cool tones.",
+        "modificationTime": 1698017874930,
+        "height": 607,
+        "width": 810,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              71,
+              114,
+              217
+            ],
+            "ratio": 35
+          },
+          {
+            "color": [
+              144,
+              180,
+              248
+            ],
+            "ratio": 12
+          },
+          {
+            "color": [
+              206,
+              237,
+              251
+            ],
+            "ratio": 11
+          },
+          {
+            "color": [
+              149,
+              217,
+              237
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              62,
+              111,
+              152
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              114,
+              146,
+              237
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              107,
+              173,
+              222
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              39,
+              84,
+              113
+            ],
+            "ratio": 3.73
+          },
+          {
+            "color": [
+              41,
+              66,
+              160
+            ],
+            "ratio": 1.64
+          },
+          {
+            "color": [
+              25,
+              116,
+              153
+            ],
+            "ratio": 0.52
+          }
+        ],
+        "lastModified": 1770290524885
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K91TM2F",
+      "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+      "ext": "png",
+      "size": 4361897,
+      "btime": 1698017875639,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874924,
+      "width": 1900,
+      "height": 908,
+      "url": "",
+      "annotation": "A crowd of people sits facing inward on both sides of a long, narrow runway. The runway floor is reflective. The walls and arched ceiling of the tunnel-like room are covered in large, illuminated displays showing abstract patterns in greens, blues, and oranges. The lighting is low, with the primary illumination coming from the wall and ceiling displays. Most of the people are looking forward, some hold phones, and some are interacting with others seated nearby.",
+      "tags": [
+        "Interiors",
+        "Sculptural",
+        "Textural",
+        "photo",
+        "indoor",
+        "low",
+        "green",
+        "blue",
+        "orange",
+        "crowd",
+        "people",
+        "runway",
+        "phones",
+        "displays",
+        "ceiling"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K91TM2F",
+        "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+        "size": 4361897,
+        "btime": 1698017875639,
+        "mtime": 1698030050000,
+        "ext": "png",
+        "tags": [
+          "Interiors",
+          "Sculptural",
+          "Textural",
+          "photo",
+          "indoor",
+          "low",
+          "green",
+          "blue",
+          "orange",
+          "crowd",
+          "people",
+          "runway",
+          "phones",
+          "displays",
+          "ceiling"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "A crowd of people sits facing inward on both sides of a long, narrow runway. The runway floor is reflective. The walls and arched ceiling of the tunnel-like room are covered in large, illuminated displays showing abstract patterns in greens, blues, and oranges. The lighting is low, with the primary illumination coming from the wall and ceiling displays. Most of the people are looking forward, some hold phones, and some are interacting with others seated nearby.",
+        "modificationTime": 1698017874924,
+        "height": 908,
+        "width": 1900,
+        "palettes": [
+          {
+            "color": [
+              39,
+              33,
+              42
+            ],
+            "ratio": 43
+          },
+          {
+            "color": [
+              208,
+              194,
+              185
+            ],
+            "ratio": 13
+          },
+          {
+            "color": [
+              135,
+              108,
+              112
+            ],
+            "ratio": 11
+          },
+          {
+            "color": [
+              93,
+              72,
+              80
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              110,
+              202,
+              192
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              75,
+              126,
+              116
+            ],
+            "ratio": 4.09
+          },
+          {
+            "color": [
+              57,
+              66,
+              90
+            ],
+            "ratio": 3.84
+          },
+          {
+            "color": [
+              107,
+              120,
+              191
+            ],
+            "ratio": 3.7
+          },
+          {
+            "color": [
+              67,
+              78,
+              131
+            ],
+            "ratio": 2.03
+          }
+        ],
+        "lastModified": 1763375953340
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K93QSVF",
+      "name": "4-screen_shot_2020_10_13_at_1_36_16_pm_png",
+      "ext": "png",
+      "size": 2502445,
+      "btime": 1698017875304,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874939,
+      "width": 1488,
+      "height": 1470,
+      "url": "",
+      "annotation": "This digital rendering shows two human-like figures, each resembling a head and shoulders, positioned against a dark background. The figure on the left is upright, while the figure on the right is inverted. Both figures feature hues of red, brown, and grey, with some areas appearing translucent or watery. The background includes organic, textured elements in brown and green tones, consistent with a virtual reality or immersive digital environment. The lighting appears soft and diffuse, creating subtle highlights and shadows on the figures.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "render",
+        "digital environment",
+        "soft",
+        "digital art",
+        "abstract",
+        "virtual reality",
+        "red",
+        "brown",
+        "grey",
+        "dark",
+        "green",
+        "figures",
+        "head",
+        "shoulders",
+        "background",
+        "highlights",
+        "shadows"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K93QSVF",
+        "name": "4-screen_shot_2020_10_13_at_1_36_16_pm_png",
+        "size": 2502445,
+        "btime": 1698017875304,
+        "mtime": 1698030050000,
+        "ext": "png",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "render",
+          "digital environment",
+          "soft",
+          "digital art",
+          "abstract",
+          "virtual reality",
+          "red",
+          "brown",
+          "grey",
+          "dark",
+          "green",
+          "figures",
+          "head",
+          "shoulders",
+          "background",
+          "highlights",
+          "shadows"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "This digital rendering shows two human-like figures, each resembling a head and shoulders, positioned against a dark background. The figure on the left is upright, while the figure on the right is inverted. Both figures feature hues of red, brown, and grey, with some areas appearing translucent or watery. The background includes organic, textured elements in brown and green tones, consistent with a virtual reality or immersive digital environment. The lighting appears soft and diffuse, creating subtle highlights and shadows on the figures.",
+        "modificationTime": 1698017874939,
+        "height": 1470,
+        "width": 1488,
+        "palettes": [
+          {
+            "color": [
+              45,
+              37,
+              29
+            ],
+            "ratio": 52
+          },
+          {
+            "color": [
+              131,
+              101,
+              93
+            ],
+            "ratio": 11
+          },
+          {
+            "color": [
+              92,
+              65,
+              56
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              67,
+              74,
+              74
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              182,
+              129,
+              118
+            ],
+            "ratio": 4.19
+          },
+          {
+            "color": [
+              90,
+              108,
+              86
+            ],
+            "ratio": 3.15
+          },
+          {
+            "color": [
+              194,
+              185,
+              176
+            ],
+            "ratio": 3.11
+          },
+          {
+            "color": [
+              99,
+              114,
+              105
+            ],
+            "ratio": 2.98
+          },
+          {
+            "color": [
+              140,
+              169,
+              132
+            ],
+            "ratio": 1.97
+          },
+          {
+            "color": [
+              64,
+              72,
+              57
+            ],
+            "ratio": 1.4
+          }
+        ],
+        "lastModified": 1763375955723
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K946A0L",
+      "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+      "ext": "jpg",
+      "size": 140756,
+      "btime": 1698017875347,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874938,
+      "width": 600,
+      "height": 600,
+      "url": "",
+      "annotation": "The artwork displays two shadowy, upright figures composed of dark, textured shapes on a lighter mottled background. The figures are positioned centrally, with one on the left and the other on the right, facing away from each other. They each have an arm extended upwards and linear elements protruding horizontally from their forms. The lighting in the image is diffused, with no strong direct light source, creating a flat appearance. The colors are limited to shades of sepia and dark charcoal, giving the image a low-saturation aesthetic. Horizontal lines are visible across the background, suggesting a textile or textured paper.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "artwork",
+        "abstract",
+        "diffused",
+        "sepia",
+        "charcoal",
+        "figures",
+        "shapes",
+        "background",
+        "arm",
+        "elements",
+        "lines"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K946A0L",
+        "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+        "size": 140756,
+        "btime": 1698017875347,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "artwork",
+          "abstract",
+          "diffused",
+          "sepia",
+          "charcoal",
+          "figures",
+          "shapes",
+          "background",
+          "arm",
+          "elements",
+          "lines"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The artwork displays two shadowy, upright figures composed of dark, textured shapes on a lighter mottled background. The figures are positioned centrally, with one on the left and the other on the right, facing away from each other. They each have an arm extended upwards and linear elements protruding horizontally from their forms. The lighting in the image is diffused, with no strong direct light source, creating a flat appearance. The colors are limited to shades of sepia and dark charcoal, giving the image a low-saturation aesthetic. Horizontal lines are visible across the background, suggesting a textile or textured paper.",
+        "modificationTime": 1698017874938,
+        "height": 600,
+        "width": 600,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              184,
+              173,
+              145
+            ],
+            "ratio": 65
+          },
+          {
+            "color": [
+              62,
+              51,
+              43
+            ],
+            "ratio": 14
+          },
+          {
+            "color": [
+              120,
+              109,
+              91
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              223,
+              210,
+              183
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              97,
+              77,
+              67
+            ],
+            "ratio": 3.7
+          },
+          {
+            "color": [
+              142,
+              121,
+              105
+            ],
+            "ratio": 1.64
+          },
+          {
+            "color": [
+              148,
+              138,
+              97
+            ],
+            "ratio": 0.95
+          },
+          {
+            "color": [
+              105,
+              95,
+              66
+            ],
+            "ratio": 0.59
+          }
+        ],
+        "lastModified": 1763375955757
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K98MPJ4",
+      "name": "2-tumblr_n1d75mbhip1qbfptfo1_500_jpg",
+      "ext": "jpg",
+      "size": 142309,
+      "btime": 1698017875440,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874932,
+      "width": 499,
+      "height": 640,
+      "url": "",
+      "annotation": "This close-up image displays a vertical arrangement of textured elements. On both sides, there are parallel rows of small, dark holes and perpendicular light-colored ridges. In the center, there is a band of purple with two columns of various sized white, rounded bumps. The surface appears moist, and the lighting is diffused, highlighting the three-dimensional textures.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "diffused",
+        "dark",
+        "light",
+        "purple",
+        "white",
+        "textured elements",
+        "holes",
+        "ridges",
+        "band",
+        "bumps",
+        "surface"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K98MPJ4",
+        "name": "2-tumblr_n1d75mbhip1qbfptfo1_500_jpg",
+        "size": 142309,
+        "btime": 1698017875440,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "photo",
+          "diffused",
+          "dark",
+          "light",
+          "purple",
+          "white",
+          "textured elements",
+          "holes",
+          "ridges",
+          "band",
+          "bumps",
+          "surface"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "This close-up image displays a vertical arrangement of textured elements. On both sides, there are parallel rows of small, dark holes and perpendicular light-colored ridges. In the center, there is a band of purple with two columns of various sized white, rounded bumps. The surface appears moist, and the lighting is diffused, highlighting the three-dimensional textures.",
+        "modificationTime": 1698017874932,
+        "height": 640,
+        "width": 499,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              176,
+              160,
+              170
+            ],
+            "ratio": 69
+          },
+          {
+            "color": [
+              136,
+              125,
+              136
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              135,
+              101,
+              121
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              226,
+              220,
+              225
+            ],
+            "ratio": 4.21
+          },
+          {
+            "color": [
+              110,
+              95,
+              103
+            ],
+            "ratio": 3.13
+          },
+          {
+            "color": [
+              213,
+              200,
+              214
+            ],
+            "ratio": 2.49
+          },
+          {
+            "color": [
+              52,
+              34,
+              26
+            ],
+            "ratio": 2.05
+          },
+          {
+            "color": [
+              115,
+              87,
+              63
+            ],
+            "ratio": 1.45
+          },
+          {
+            "color": [
+              143,
+              121,
+              109
+            ],
+            "ratio": 1.43
+          },
+          {
+            "color": [
+              220,
+              196,
+              200
+            ],
+            "ratio": 1.19
+          },
+          {
+            "color": [
+              94,
+              63,
+              57
+            ],
+            "ratio": 0.84
+          }
+        ],
+        "lastModified": 1763375955798
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K99SMRC",
+      "name": "23-img_4752_jpg_ex_653fa93a_is_652d343a_hm_cef912ed46c84e3832bc43a3cfba5aa12dbd9c5cb1bb7607248e331c9422297f___width_1223_height___",
+      "ext": "jpg",
+      "size": 197424,
+      "btime": 1698017875353,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874936,
+      "width": 1223,
+      "height": 1227,
+      "url": "",
+      "annotation": "The painting has layered text and abstract shapes with a prominent light blue section dominating the left side. Text includes 'bused out ZERO' at the top, 'NEW comer' in the upper left, and 'plant explosive device' diagonally below it. In the upper right quadrant, dark yellow text reads 'fuck the intention of the artist' against a red and light blue background. Below this, in the lower center, 'THE MEANS OF DECEPTION' is written in dark text against a light blue, green, and yellow background. The artwork is brightly lit with uniform illumination, highlighting various textures and overlapping elements.",
+      "tags": [
+        "Graphic",
+        "Michel Majerus",
+        "Textural",
+        "painting",
+        "abstract",
+        "brightly lit",
+        "light blue",
+        "dark yellow",
+        "red",
+        "green",
+        "text",
+        "shapes",
+        "section",
+        "background",
+        "elements"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K99SMRC",
+        "name": "23-img_4752_jpg_ex_653fa93a_is_652d343a_hm_cef912ed46c84e3832bc43a3cfba5aa12dbd9c5cb1bb7607248e331c9422297f___width_1223_height___",
+        "size": 197424,
+        "btime": 1698017875353,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Graphic",
+          "Michel Majerus",
+          "Textural",
+          "painting",
+          "abstract",
+          "brightly lit",
+          "light blue",
+          "dark yellow",
+          "red",
+          "green",
+          "text",
+          "shapes",
+          "section",
+          "background",
+          "elements"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The painting has layered text and abstract shapes with a prominent light blue section dominating the left side. Text includes 'bused out ZERO' at the top, 'NEW comer' in the upper left, and 'plant explosive device' diagonally below it. In the upper right quadrant, dark yellow text reads 'fuck the intention of the artist' against a red and light blue background. Below this, in the lower center, 'THE MEANS OF DECEPTION' is written in dark text against a light blue, green, and yellow background. The artwork is brightly lit with uniform illumination, highlighting various textures and overlapping elements.",
+        "modificationTime": 1698017874936,
+        "height": 1227,
+        "width": 1223,
+        "palettes": [
+          {
+            "color": [
+              199,
+              219,
+              215
+            ],
+            "ratio": 46
+          },
+          {
+            "color": [
+              195,
+              99,
+              53
+            ],
+            "ratio": 16
+          },
+          {
+            "color": [
+              218,
+              219,
+              159
+            ],
+            "ratio": 13
+          },
+          {
+            "color": [
+              44,
+              86,
+              91
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              182,
+              179,
+              121
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              159,
+              199,
+              200
+            ],
+            "ratio": 2.71
+          },
+          {
+            "color": [
+              120,
+              169,
+              179
+            ],
+            "ratio": 1.63
+          },
+          {
+            "color": [
+              55,
+              141,
+              184
+            ],
+            "ratio": 0.72
+          },
+          {
+            "color": [
+              169,
+              94,
+              96
+            ],
+            "ratio": 0.67
+          },
+          {
+            "color": [
+              186,
+              149,
+              161
+            ],
+            "ratio": 0.53
+          },
+          {
+            "color": [
+              214,
+              200,
+              68
+            ],
+            "ratio": 0.52
+          }
+        ],
+        "lastModified": 1763375953265
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9BHO4N",
+      "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+      "ext": "jpg",
+      "size": 158253,
+      "btime": 1698017875443,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874929,
+      "width": 749,
+      "height": 1128,
+      "url": "",
+      "annotation": "A single robot figurine, made of clear plastic, is captured in a full-body shot against a gray background. Internal components, including gold, red, blue, and black parts, are visible through the transparent shell of the robot. The robot stands upright, facing forward, with its feet resting on a reflective surface that shows a slight reflection of its lower half. The lighting on the robot is even and bright, highlighting its transparent nature and the intricate details of its inner mechanisms.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "render",
+        "studio",
+        "bright",
+        "clear",
+        "transparent",
+        "robot figurine",
+        "plastic",
+        "components",
+        "shell",
+        "feet",
+        "surface"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9BHO4N",
+        "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+        "size": 158253,
+        "btime": 1698017875443,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "render",
+          "studio",
+          "bright",
+          "clear",
+          "transparent",
+          "robot figurine",
+          "plastic",
+          "components",
+          "shell",
+          "feet",
+          "surface"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "A single robot figurine, made of clear plastic, is captured in a full-body shot against a gray background. Internal components, including gold, red, blue, and black parts, are visible through the transparent shell of the robot. The robot stands upright, facing forward, with its feet resting on a reflective surface that shows a slight reflection of its lower half. The lighting on the robot is even and bright, highlighting its transparent nature and the intricate details of its inner mechanisms.",
+        "modificationTime": 1698017874929,
+        "height": 1128,
+        "width": 749,
+        "palettes": [
+          {
+            "color": [
+              64,
+              68,
+              66
+            ],
+            "ratio": 53
+          },
+          {
+            "color": [
+              145,
+              138,
+              128
+            ],
+            "ratio": 18
+          },
+          {
+            "color": [
+              114,
+              106,
+              97
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              188,
+              176,
+              155
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              27,
+              45,
+              55
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              122,
+              125,
+              119
+            ],
+            "ratio": 4.07
+          },
+          {
+            "color": [
+              112,
+              113,
+              117
+            ],
+            "ratio": 1.77
+          },
+          {
+            "color": [
+              76,
+              53,
+              18
+            ],
+            "ratio": 0.38
+          }
+        ],
+        "lastModified": 1763375954673
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9C8T7P",
+      "name": "16-feqy6awxobih_pc_format_jpg_name_large",
+      "ext": "jpg",
+      "size": 874408,
+      "btime": 1698017875444,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874928,
+      "width": 1448,
+      "height": 2048,
+      "url": "",
+      "annotation": "The image is an abstract composition featuring light pink, curved shapes set against a dark green, grainy background. Two prominent curved shapes, resembling stylized numbers or letters, are positioned in the upper portion of the image. A broader, wavy pink band is located in the lower left portion and extends diagonally towards the bottom right. The grainy texture covers the entire image, giving it a somewhat diffused or aged appearance. The lighting appears even, without distinct shadows or highlights, contributing to the overall abstract quality.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "illustration",
+        "abstract",
+        "grainy",
+        "aged",
+        "even",
+        "pink",
+        "dark green",
+        "shapes",
+        "band",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9C8T7P",
+        "name": "16-feqy6awxobih_pc_format_jpg_name_large",
+        "size": 874408,
+        "btime": 1698017875444,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "illustration",
+          "abstract",
+          "grainy",
+          "aged",
+          "even",
+          "pink",
+          "dark green",
+          "shapes",
+          "band",
+          "bunker:abstract-pack",
+          "bunker:downloaded:abstract-pack"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The image is an abstract composition featuring light pink, curved shapes set against a dark green, grainy background. Two prominent curved shapes, resembling stylized numbers or letters, are positioned in the upper portion of the image. A broader, wavy pink band is located in the lower left portion and extends diagonally towards the bottom right. The grainy texture covers the entire image, giving it a somewhat diffused or aged appearance. The lighting appears even, without distinct shadows or highlights, contributing to the overall abstract quality.",
+        "modificationTime": 1698017874928,
+        "height": 2048,
+        "width": 1448,
+        "palettes": [
+          {
+            "color": [
+              69,
+              97,
+              81
+            ],
+            "ratio": 64
+          },
+          {
+            "color": [
+              209,
+              192,
+              194
+            ],
+            "ratio": 18
+          },
+          {
+            "color": [
+              144,
+              147,
+              144
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              36,
+              68,
+              52
+            ],
+            "ratio": 2.29
+          },
+          {
+            "color": [
+              113,
+              131,
+              125
+            ],
+            "ratio": 1.93
+          },
+          {
+            "color": [
+              25,
+              61,
+              42
+            ],
+            "ratio": 1.82
+          },
+          {
+            "color": [
+              36,
+              67,
+              44
+            ],
+            "ratio": 0.43
+          }
+        ],
+        "lastModified": 1770290524892
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9CQQSJ",
+      "name": "11-tumblr_ofp11jmqmx1qj5o1go1_1280_jpg",
+      "ext": "jpg",
+      "size": 141721,
+      "btime": 1698017875735,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874923,
+      "width": 640,
+      "height": 799,
+      "url": "",
+      "annotation": "The main image shows a partially wet, green court surface with yellow and white markings. A segment of a blue court with a white border is visible in the bottom left corner. A chain-link fence runs across the top of the image and its reflection is visible in the standing water on the court. Shadows are also cast from the fence onto the dry and wet portions of the court surface. The lighting comes from the upper left, creating distinct shadows and reflections on the wet surface.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "outdoor",
+        "distinct shadows",
+        "court surface",
+        "markings",
+        "chain-link fence",
+        "water",
+        "shadows",
+        "green",
+        "yellow",
+        "white",
+        "blue"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9CQQSJ",
+        "name": "11-tumblr_ofp11jmqmx1qj5o1go1_1280_jpg",
+        "size": 141721,
+        "btime": 1698017875735,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "photo",
+          "outdoor",
+          "distinct shadows",
+          "court surface",
+          "markings",
+          "chain-link fence",
+          "water",
+          "shadows",
+          "green",
+          "yellow",
+          "white",
+          "blue"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The main image shows a partially wet, green court surface with yellow and white markings. A segment of a blue court with a white border is visible in the bottom left corner. A chain-link fence runs across the top of the image and its reflection is visible in the standing water on the court. Shadows are also cast from the fence onto the dry and wet portions of the court surface. The lighting comes from the upper left, creating distinct shadows and reflections on the wet surface.",
+        "modificationTime": 1698017874923,
+        "height": 799,
+        "width": 640,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              47,
+              78,
+              48
+            ],
+            "ratio": 36
+          },
+          {
+            "color": [
+              92,
+              112,
+              134
+            ],
+            "ratio": 16
+          },
+          {
+            "color": [
+              167,
+              173,
+              184
+            ],
+            "ratio": 11
+          },
+          {
+            "color": [
+              121,
+              131,
+              69
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              13,
+              29,
+              56
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              67,
+              94,
+              96
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              93,
+              133,
+              63
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              176,
+              169,
+              115
+            ],
+            "ratio": 2.05
+          }
+        ],
+        "lastModified": 1763375955839
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9D35FK",
+      "name": "1-original_64e0de6706fe4596970134b60c5fc361_1__jpg",
+      "ext": "jpg",
+      "size": 1311185,
+      "btime": 1698017875737,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874921,
+      "width": 1999,
+      "height": 1999,
+      "url": "",
+      "annotation": "The image captures an overhead close-up view of a metal mesh fence, with various artificial and organic elements interwoven through it. Tears in the mesh are filled with fabric-like materials, some resembling burlap, in shades of gray and purple. Large, stylized pink and red flower-like structures are visible through and around the mesh. Green leaves, some appearing to be vines, are also integrated into the scene. The overall lighting suggests outdoor conditions, with light bouncing off the diverse textures. The background is a clear, light blue, indicative of a sky.",
+      "tags": [
+        "Sculptural",
+        "Textural",
+        "photo",
+        "outdoor",
+        "metal mesh fence",
+        "fabric-like materials",
+        "flower-like structures",
+        "green leaves",
+        "sky",
+        "gray",
+        "purple",
+        "pink",
+        "red",
+        "green",
+        "light blue"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9D35FK",
+        "name": "1-original_64e0de6706fe4596970134b60c5fc361_1__jpg",
+        "size": 1311185,
+        "btime": 1698017875737,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Sculptural",
+          "Textural",
+          "photo",
+          "outdoor",
+          "metal mesh fence",
+          "fabric-like materials",
+          "flower-like structures",
+          "green leaves",
+          "sky",
+          "gray",
+          "purple",
+          "pink",
+          "red",
+          "green",
+          "light blue"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The image captures an overhead close-up view of a metal mesh fence, with various artificial and organic elements interwoven through it. Tears in the mesh are filled with fabric-like materials, some resembling burlap, in shades of gray and purple. Large, stylized pink and red flower-like structures are visible through and around the mesh. Green leaves, some appearing to be vines, are also integrated into the scene. The overall lighting suggests outdoor conditions, with light bouncing off the diverse textures. The background is a clear, light blue, indicative of a sky.",
+        "modificationTime": 1698017874921,
+        "height": 1999,
+        "width": 1999,
+        "palettes": [
+          {
+            "color": [
+              69,
+              66,
+              78
+            ],
+            "ratio": 40
+          },
+          {
+            "color": [
+              208,
+              205,
+              218
+            ],
+            "ratio": 18
+          },
+          {
+            "color": [
+              155,
+              133,
+              140
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              116,
+              117,
+              143
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              116,
+              97,
+              103
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              30,
+              27,
+              20
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              170,
+              192,
+              207
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              153,
+              155,
+              184
+            ],
+            "ratio": 2.07
+          },
+          {
+            "color": [
+              120,
+              129,
+              102
+            ],
+            "ratio": 1.66
+          }
+        ],
+        "lastModified": 1763375953274
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9EALUS",
+      "name": "14-ezxsbvoveaeol5d_format_jpg_name_large",
+      "ext": "jpg",
+      "size": 833418,
+      "btime": 1698017875577,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874926,
+      "width": 1600,
+      "height": 2000,
+      "url": "",
+      "annotation": "The abstract image displays a mix of dominant reds and oranges with white and dark purple areas. Fine, dark, vein-like patterns are visible throughout, especially on the red and orange sections. Scattered bubbles or spherical forms appear within the white and purple regions. The lighter areas, particularly the white, exhibit a metallic sheen. The texture is varied, with some parts appearing coarse and others smooth. The lighting suggests an artificial source, emphasizing the textural differences.",
+      "tags": [
+        "Lighting and Color",
+        "Sculptural",
+        "Textural",
+        "render",
+        "abstract",
+        "metallic",
+        "artificial",
+        "red",
+        "orange",
+        "white",
+        "dark purple",
+        "veins",
+        "patterns",
+        "bubbles",
+        "forms",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9EALUS",
+        "name": "14-ezxsbvoveaeol5d_format_jpg_name_large",
+        "size": 833418,
+        "btime": 1698017875577,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Lighting and Color",
+          "Sculptural",
+          "Textural",
+          "render",
+          "abstract",
+          "metallic",
+          "artificial",
+          "red",
+          "orange",
+          "white",
+          "dark purple",
+          "veins",
+          "patterns",
+          "bubbles",
+          "forms",
+          "bunker:abstract-pack",
+          "bunker:downloaded:abstract-pack"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The abstract image displays a mix of dominant reds and oranges with white and dark purple areas. Fine, dark, vein-like patterns are visible throughout, especially on the red and orange sections. Scattered bubbles or spherical forms appear within the white and purple regions. The lighter areas, particularly the white, exhibit a metallic sheen. The texture is varied, with some parts appearing coarse and others smooth. The lighting suggests an artificial source, emphasizing the textural differences.",
+        "modificationTime": 1698017874926,
+        "height": 2000,
+        "width": 1600,
+        "palettes": [
+          {
+            "color": [
+              149,
+              67,
+              56
+            ],
+            "ratio": 42
+          },
+          {
+            "color": [
+              30,
+              12,
+              16
+            ],
+            "ratio": 19
+          },
+          {
+            "color": [
+              80,
+              42,
+              44
+            ],
+            "ratio": 12
+          },
+          {
+            "color": [
+              193,
+              180,
+              184
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              162,
+              128,
+              121
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              163,
+              145,
+              165
+            ],
+            "ratio": 3.09
+          },
+          {
+            "color": [
+              117,
+              96,
+              118
+            ],
+            "ratio": 2.89
+          },
+          {
+            "color": [
+              208,
+              108,
+              91
+            ],
+            "ratio": 1.58
+          },
+          {
+            "color": [
+              107,
+              26,
+              26
+            ],
+            "ratio": 1.23
+          }
+        ],
+        "lastModified": 1770290524893
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9J7RBN",
+      "name": "21-img_0041_jpg_ex_653fa93a_is_652d343a_hm_47be46c0f8e0dcacf7daf8d873fb1fa6ec066c594ac7450c0d5700548eb0bbb6",
+      "ext": "jpg",
+      "size": 169637,
+      "btime": 1698017875397,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874934,
+      "width": 989,
+      "height": 870,
+      "url": "",
+      "annotation": "This illustration features a character with red and pink hair and large eyes on the left side. Overlaid across the image are multiple instances of the word \"trash\" in different sizes and orientations and a blue and yellow text that resembles Japanese characters. A large yellow puzzle piece with cartoon eyes on the right side interacts with the text. The lighting throughout the image suggests a bright, even illumination without harsh shadows.",
+      "tags": [
+        "Graphic",
+        "Michel Majerus",
+        "Textural",
+        "illustration",
+        "bright",
+        "even",
+        "cartoon",
+        "red",
+        "pink",
+        "blue",
+        "yellow",
+        "character",
+        "hair",
+        "eyes",
+        "puzzle piece",
+        "text"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9J7RBN",
+        "name": "21-img_0041_jpg_ex_653fa93a_is_652d343a_hm_47be46c0f8e0dcacf7daf8d873fb1fa6ec066c594ac7450c0d5700548eb0bbb6",
+        "size": 169637,
+        "btime": 1698017875397,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Graphic",
+          "Michel Majerus",
+          "Textural",
+          "illustration",
+          "bright",
+          "even",
+          "cartoon",
+          "red",
+          "pink",
+          "blue",
+          "yellow",
+          "character",
+          "hair",
+          "eyes",
+          "puzzle piece",
+          "text"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "This illustration features a character with red and pink hair and large eyes on the left side. Overlaid across the image are multiple instances of the word \"trash\" in different sizes and orientations and a blue and yellow text that resembles Japanese characters. A large yellow puzzle piece with cartoon eyes on the right side interacts with the text. The lighting throughout the image suggests a bright, even illumination without harsh shadows.",
+        "modificationTime": 1698017874934,
+        "height": 870,
+        "width": 989,
+        "palettes": [
+          {
+            "color": [
+              215,
+              205,
+              208
+            ],
+            "ratio": 47
+          },
+          {
+            "color": [
+              183,
+              144,
+              115
+            ],
+            "ratio": 11
+          },
+          {
+            "color": [
+              176,
+              91,
+              68
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              60,
+              60,
+              65
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              185,
+              83,
+              101
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              194,
+              175,
+              155
+            ],
+            "ratio": 4.49
+          },
+          {
+            "color": [
+              131,
+              138,
+              164
+            ],
+            "ratio": 4.4
+          },
+          {
+            "color": [
+              168,
+              169,
+              179
+            ],
+            "ratio": 3.37
+          },
+          {
+            "color": [
+              237,
+              209,
+              54
+            ],
+            "ratio": 2.91
+          },
+          {
+            "color": [
+              188,
+              135,
+              160
+            ],
+            "ratio": 2.54
+          },
+          {
+            "color": [
+              59,
+              156,
+              204
+            ],
+            "ratio": 0.83
+          }
+        ],
+        "lastModified": 1763375954049
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9LSYS6",
+      "name": "13-h77_mirror1b_jpg",
+      "ext": "jpg",
+      "size": 78453,
+      "btime": 1698017875638,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874925,
+      "width": 400,
+      "height": 300,
+      "url": "",
+      "annotation": "A woman's face is partially obscured by numerous shards of cracked glass. The glass fragments are illuminated from behind with a distinct red light, creating a bright outline around each piece. The woman's long, dark hair is visible on either side of her face, which is bathed in soft, frontal lighting. Her gaze is directed slightly upwards, and her expression is neutral. The background behind the fragmented glass is dark and indistinct, suggesting a dimly lit environment.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "indoor",
+        "backlight",
+        "soft",
+        "red",
+        "surreal",
+        "portrait",
+        "dark",
+        "black",
+        "woman",
+        "face",
+        "shards",
+        "glass",
+        "hair",
+        "outline"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9LSYS6",
+        "name": "13-h77_mirror1b_jpg",
+        "size": 78453,
+        "btime": 1698017875638,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "photo",
+          "indoor",
+          "backlight",
+          "soft",
+          "red",
+          "surreal",
+          "portrait",
+          "dark",
+          "black",
+          "woman",
+          "face",
+          "shards",
+          "glass",
+          "hair",
+          "outline"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "A woman's face is partially obscured by numerous shards of cracked glass. The glass fragments are illuminated from behind with a distinct red light, creating a bright outline around each piece. The woman's long, dark hair is visible on either side of her face, which is bathed in soft, frontal lighting. Her gaze is directed slightly upwards, and her expression is neutral. The background behind the fragmented glass is dark and indistinct, suggesting a dimly lit environment.",
+        "modificationTime": 1698017874925,
+        "height": 300,
+        "width": 400,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              39,
+              27,
+              24
+            ],
+            "ratio": 58
+          },
+          {
+            "color": [
+              71,
+              48,
+              43
+            ],
+            "ratio": 15
+          },
+          {
+            "color": [
+              130,
+              77,
+              64
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              90,
+              51,
+              43
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              190,
+              119,
+              99
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              84,
+              73,
+              77
+            ],
+            "ratio": 1.29
+          },
+          {
+            "color": [
+              91,
+              89,
+              88
+            ],
+            "ratio": 0.93
+          },
+          {
+            "color": [
+              235,
+              185,
+              181
+            ],
+            "ratio": 0.36
+          }
+        ],
+        "lastModified": 1763375955857
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9QZS1N",
+      "name": "22-img_4753_jpg_ex_653fa93a_is_652d343a_hm_3fc5fb1c344369c02d4d432b282f6b7e185ffc286c7d73be92cf4f9aa89c42dc",
+      "ext": "jpg",
+      "size": 227798,
+      "btime": 1698017875354,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874935,
+      "width": 1600,
+      "height": 1139,
+      "url": "",
+      "annotation": "The painting has a white background with a horizontal and vertical dark pink grid pattern. On the left, there are black and white brushstrokes, black circles, and a black outlined, rounded rectangular shape with two inner exclamation points. Towards the center, there is a vertical green and yellow color block, with pink paint drips. On the right, a large yellow circle contains pink stenciled text overlayed with a half-tone pattern. Another rounded rectangular shape with two inner exclamation points, outlined in red, is located at the bottom right. The artwork is evenly lit and displayed on a white wall above a gray floor.",
+      "tags": [
+        "Graphic",
+        "Michel Majerus",
+        "Textural",
+        "painting",
+        "indoor",
+        "evenly lit",
+        "grid",
+        "brushstrokes",
+        "circles",
+        "color block",
+        "text",
+        "exclamation points",
+        "white",
+        "dark pink",
+        "black",
+        "green",
+        "yellow",
+        "red"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9QZS1N",
+        "name": "22-img_4753_jpg_ex_653fa93a_is_652d343a_hm_3fc5fb1c344369c02d4d432b282f6b7e185ffc286c7d73be92cf4f9aa89c42dc",
+        "size": 227798,
+        "btime": 1698017875354,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Graphic",
+          "Michel Majerus",
+          "Textural",
+          "painting",
+          "indoor",
+          "evenly lit",
+          "grid",
+          "brushstrokes",
+          "circles",
+          "color block",
+          "text",
+          "exclamation points",
+          "white",
+          "dark pink",
+          "black",
+          "green",
+          "yellow",
+          "red"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The painting has a white background with a horizontal and vertical dark pink grid pattern. On the left, there are black and white brushstrokes, black circles, and a black outlined, rounded rectangular shape with two inner exclamation points. Towards the center, there is a vertical green and yellow color block, with pink paint drips. On the right, a large yellow circle contains pink stenciled text overlayed with a half-tone pattern. Another rounded rectangular shape with two inner exclamation points, outlined in red, is located at the bottom right. The artwork is evenly lit and displayed on a white wall above a gray floor.",
+        "modificationTime": 1698017874935,
+        "height": 1139,
+        "width": 1600,
+        "palettes": [
+          {
+            "color": [
+              235,
+              230,
+              227
+            ],
+            "ratio": 59
+          },
+          {
+            "color": [
+              161,
+              161,
+              161
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              207,
+              181,
+              84
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              207,
+              165,
+              133
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              220,
+              194,
+              177
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              226,
+              151,
+              166
+            ],
+            "ratio": 4.08
+          },
+          {
+            "color": [
+              75,
+              89,
+              69
+            ],
+            "ratio": 3.69
+          },
+          {
+            "color": [
+              211,
+              96,
+              123
+            ],
+            "ratio": 1.91
+          },
+          {
+            "color": [
+              213,
+              80,
+              68
+            ],
+            "ratio": 0.36
+          }
+        ],
+        "lastModified": 1763375953265
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9TV0GS",
+      "name": "20-f8brokkxcaagpjh_format_jpg_name_large",
+      "ext": "jpg",
+      "size": 348303,
+      "btime": 1698017875398,
+      "mtime": 1698030050000,
+      "modification_time": 1698018091268,
+      "width": 1202,
+      "height": 1600,
+      "url": "",
+      "annotation": "The artwork is a rectangular panel with a textured, grayish-white surface. A central circular point emits radiating lines, forming numerous triangular planes that extend outwards to fill the center of the panel. Around this central design, the surface is rough and irregular, with various shades of gray and some darker areas, creating a stark contrast with the smoother, lighter central pattern. The lighting highlights the raised areas and contours of the textured surface, particularly accentuating the radiating lines and the uneven outer edges. The panel is displayed indoors, possibly as wall art or a sculptural piece, set against a plain white background.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "artwork",
+        "indoors",
+        "highlights",
+        "abstract",
+        "geometric",
+        "grayish-white",
+        "gray",
+        "darker areas",
+        "white",
+        "panel",
+        "circular point",
+        "lines",
+        "triangular planes",
+        "surface",
+        "outer edges"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9TV0GS",
+        "name": "20-f8brokkxcaagpjh_format_jpg_name_large",
+        "size": 348303,
+        "btime": 1698017875398,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "artwork",
+          "indoors",
+          "highlights",
+          "abstract",
+          "geometric",
+          "grayish-white",
+          "gray",
+          "darker areas",
+          "white",
+          "panel",
+          "circular point",
+          "lines",
+          "triangular planes",
+          "surface",
+          "outer edges"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The artwork is a rectangular panel with a textured, grayish-white surface. A central circular point emits radiating lines, forming numerous triangular planes that extend outwards to fill the center of the panel. Around this central design, the surface is rough and irregular, with various shades of gray and some darker areas, creating a stark contrast with the smoother, lighter central pattern. The lighting highlights the raised areas and contours of the textured surface, particularly accentuating the radiating lines and the uneven outer edges. The panel is displayed indoors, possibly as wall art or a sculptural piece, set against a plain white background.",
+        "modificationTime": 1698018091268,
+        "height": 1600,
+        "width": 1202,
+        "palettes": [
+          {
+            "color": [
+              204,
+              203,
+              196
+            ],
+            "ratio": 49
+          },
+          {
+            "color": [
+              114,
+              113,
+              104
+            ],
+            "ratio": 15
+          },
+          {
+            "color": [
+              155,
+              153,
+              141
+            ],
+            "ratio": 12
+          },
+          {
+            "color": [
+              75,
+              74,
+              65
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              139,
+              140,
+              130
+            ],
+            "ratio": 4
+          },
+          {
+            "color": [
+              132,
+              130,
+              125
+            ],
+            "ratio": 3.82
+          },
+          {
+            "color": [
+              91,
+              92,
+              86
+            ],
+            "ratio": 3.15
+          },
+          {
+            "color": [
+              165,
+              163,
+              156
+            ],
+            "ratio": 2.85
+          },
+          {
+            "color": [
+              85,
+              84,
+              84
+            ],
+            "ratio": 1.07
+          }
+        ],
+        "lastModified": 1763375955698
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9VPBPJ",
+      "name": "15-ezxsfqsveaeighb_format_jpg_name_large",
+      "ext": "jpg",
+      "size": 1026342,
+      "btime": 1698017875510,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874927,
+      "width": 1600,
+      "height": 2000,
+      "url": "",
+      "annotation": "The image displays an abstract pattern dominated by dark orange and black. Patches of gray-blue appear throughout the image, particularly in the central and upper-left areas. A network of fine, dark lines resembling cracks is visible within the gray-blue and dark orange regions. The texture varies, with some areas appearing granular, while others have a smoother finish. The lighting seems uniform, without distinct shadows or highlights, emphasizing the color and textural contrasts.",
+      "tags": [
+        "Lighting and Color",
+        "Sculptural",
+        "Textural",
+        "illustration",
+        "abstract",
+        "uniform",
+        "pattern",
+        "patches",
+        "network",
+        "lines",
+        "regions",
+        "texture",
+        "dark orange",
+        "black",
+        "gray-blue",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9VPBPJ",
+        "name": "15-ezxsfqsveaeighb_format_jpg_name_large",
+        "size": 1026342,
+        "btime": 1698017875510,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Lighting and Color",
+          "Sculptural",
+          "Textural",
+          "illustration",
+          "abstract",
+          "uniform",
+          "pattern",
+          "patches",
+          "network",
+          "lines",
+          "regions",
+          "texture",
+          "dark orange",
+          "black",
+          "gray-blue",
+          "bunker:abstract-pack",
+          "bunker:downloaded:abstract-pack"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The image displays an abstract pattern dominated by dark orange and black. Patches of gray-blue appear throughout the image, particularly in the central and upper-left areas. A network of fine, dark lines resembling cracks is visible within the gray-blue and dark orange regions. The texture varies, with some areas appearing granular, while others have a smoother finish. The lighting seems uniform, without distinct shadows or highlights, emphasizing the color and textural contrasts.",
+        "modificationTime": 1698017874927,
+        "height": 2000,
+        "width": 1600,
+        "palettes": [
+          {
+            "color": [
+              172,
+              106,
+              38
+            ],
+            "ratio": 45
+          },
+          {
+            "color": [
+              31,
+              23,
+              20
+            ],
+            "ratio": 25
+          },
+          {
+            "color": [
+              91,
+              73,
+              65
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              124,
+              84,
+              55
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              124,
+              114,
+              118
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              80,
+              39,
+              19
+            ],
+            "ratio": 2.41
+          },
+          {
+            "color": [
+              153,
+              113,
+              85
+            ],
+            "ratio": 2.14
+          },
+          {
+            "color": [
+              194,
+              142,
+              47
+            ],
+            "ratio": 0.59
+          },
+          {
+            "color": [
+              142,
+              66,
+              20
+            ],
+            "ratio": 0.42
+          }
+        ],
+        "lastModified": 1770290524893
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9Y7E5V",
+      "name": "19-tumblr_2e7a7315fa305c8d9ceff6366715dcc7_73427edf_1280_jpg",
+      "ext": "jpg",
+      "size": 153368,
+      "btime": 1698017875442,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874931,
+      "width": 647,
+      "height": 877,
+      "url": "",
+      "annotation": "This abstract monochromatic image features numerous bright horizontal lines that extend across the frame. Several bright vertical lines intersect these horizontal lines, creating star-like patterns at their junctions. Irregular, hazy, light-toned shapes are present within the composition, particularly concentrated in the central vertical band. The overall impression suggests a light source creating streaks or reflections against a dark, possibly grainy, backdrop. The lighting in the image is bright where lines and shapes appear, contrasting sharply with the dark background.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "abstract",
+        "bright",
+        "dark",
+        "monochromatic",
+        "lines",
+        "patterns",
+        "shapes",
+        "light source",
+        "streaks",
+        "reflections"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9Y7E5V",
+        "name": "19-tumblr_2e7a7315fa305c8d9ceff6366715dcc7_73427edf_1280_jpg",
+        "size": 153368,
+        "btime": 1698017875442,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "photo",
+          "abstract",
+          "bright",
+          "dark",
+          "monochromatic",
+          "lines",
+          "patterns",
+          "shapes",
+          "light source",
+          "streaks",
+          "reflections"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "This abstract monochromatic image features numerous bright horizontal lines that extend across the frame. Several bright vertical lines intersect these horizontal lines, creating star-like patterns at their junctions. Irregular, hazy, light-toned shapes are present within the composition, particularly concentrated in the central vertical band. The overall impression suggests a light source creating streaks or reflections against a dark, possibly grainy, backdrop. The lighting in the image is bright where lines and shapes appear, contrasting sharply with the dark background.",
+        "modificationTime": 1698017874931,
+        "height": 877,
+        "width": 647,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              62,
+              62,
+              62
+            ],
+            "ratio": 64
+          },
+          {
+            "color": [
+              188,
+              188,
+              188
+            ],
+            "ratio": 15
+          },
+          {
+            "color": [
+              123,
+              123,
+              123
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              100,
+              100,
+              100
+            ],
+            "ratio": 3.75
+          },
+          {
+            "color": [
+              14,
+              14,
+              14
+            ],
+            "ratio": 2.81
+          },
+          {
+            "color": [
+              28,
+              28,
+              28
+            ],
+            "ratio": 2.57
+          },
+          {
+            "color": [
+              108,
+              108,
+              108
+            ],
+            "ratio": 2.41
+          },
+          {
+            "color": [
+              140,
+              140,
+              140
+            ],
+            "ratio": 1.62
+          },
+          {
+            "color": [
+              148,
+              148,
+              148
+            ],
+            "ratio": 1.58
+          }
+        ],
+        "lastModified": 1763375955757
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9YQLGH",
+      "name": "10-28_tumblr_opo4zuiuah1t54769o1_1280_jpg_jpg",
+      "ext": "jpg",
+      "size": 105916,
+      "btime": 1698017875736,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874922,
+      "width": 863,
+      "height": 808,
+      "url": "",
+      "annotation": "The image shows a close-up of water flowing smoothly over a submerged feature. The water is clear, allowing the light-colored, textured surface beneath to be visible. Reflections on the surface of the water appear as streaks of green and golden yellow, suggesting the presence of vegetation or light sources above and to the sides. The continuous, wavy motion of the water is captured across the frame. The lighting creates a contrast between the reflected colors and the clear water, emphasizing the flow.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "outdoor",
+        "natural",
+        "abstract",
+        "clear",
+        "green",
+        "golden yellow",
+        "light-colored",
+        "water",
+        "surface",
+        "reflections",
+        "vegetation",
+        "light sources",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9YQLGH",
+        "name": "10-28_tumblr_opo4zuiuah1t54769o1_1280_jpg_jpg",
+        "size": 105916,
+        "btime": 1698017875736,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "photo",
+          "outdoor",
+          "natural",
+          "abstract",
+          "clear",
+          "green",
+          "golden yellow",
+          "light-colored",
+          "water",
+          "surface",
+          "reflections",
+          "vegetation",
+          "light sources",
+          "bunker:abstract-pack",
+          "bunker:downloaded:abstract-pack"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The image shows a close-up of water flowing smoothly over a submerged feature. The water is clear, allowing the light-colored, textured surface beneath to be visible. Reflections on the surface of the water appear as streaks of green and golden yellow, suggesting the presence of vegetation or light sources above and to the sides. The continuous, wavy motion of the water is captured across the frame. The lighting creates a contrast between the reflected colors and the clear water, emphasizing the flow.",
+        "modificationTime": 1698017874922,
+        "height": 808,
+        "width": 863,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              155,
+              170,
+              170
+            ],
+            "ratio": 48
+          },
+          {
+            "color": [
+              53,
+              74,
+              36
+            ],
+            "ratio": 17
+          },
+          {
+            "color": [
+              128,
+              137,
+              91
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              58,
+              94,
+              97
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              228,
+              218,
+              188
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              100,
+              132,
+              128
+            ],
+            "ratio": 4.96
+          },
+          {
+            "color": [
+              192,
+              202,
+              225
+            ],
+            "ratio": 4.12
+          },
+          {
+            "color": [
+              203,
+              220,
+              229
+            ],
+            "ratio": 0.6
+          }
+        ],
+        "lastModified": 1770290524901
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401K9Z1TT9",
+      "name": "24-img_4750_jpg_ex_653fa93a_is_652d343a_hm_b4f0673e9053864e5cdf687c33b20e69e7017c0ca2b0a7e54f254d6fe437f1fc",
+      "ext": "jpg",
+      "size": 112435,
+      "btime": 1698017875351,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874937,
+      "width": 800,
+      "height": 553,
+      "url": "",
+      "annotation": "This image presents a collage of different advertisement segments. The left side includes text and an animated figure. A torn packaging label in the center suggests a chocolate sandwich with text 'Over -dose-'. Further right, another label displays 'MICRO SYSTEM' and '3 kg'. The rightmost section shows a cartoon character with a brown cowboy hat, whose hand is raised to its forehead, against a green background with white grid lines. The lighting appears even across the entire composition.",
+      "tags": [
+        "Graphic",
+        "Michel Majerus",
+        "Textural",
+        "illustration",
+        "collage",
+        "cartoon",
+        "advertisement",
+        "even",
+        "brown",
+        "green",
+        "white",
+        "advertisement segments",
+        "packaging label",
+        "cartoon character",
+        "cowboy hat",
+        "grid lines"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401K9Z1TT9",
+        "name": "24-img_4750_jpg_ex_653fa93a_is_652d343a_hm_b4f0673e9053864e5cdf687c33b20e69e7017c0ca2b0a7e54f254d6fe437f1fc",
+        "size": 112435,
+        "btime": 1698017875351,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Graphic",
+          "Michel Majerus",
+          "Textural",
+          "illustration",
+          "collage",
+          "cartoon",
+          "advertisement",
+          "even",
+          "brown",
+          "green",
+          "white",
+          "advertisement segments",
+          "packaging label",
+          "cartoon character",
+          "cowboy hat",
+          "grid lines"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "This image presents a collage of different advertisement segments. The left side includes text and an animated figure. A torn packaging label in the center suggests a chocolate sandwich with text 'Over -dose-'. Further right, another label displays 'MICRO SYSTEM' and '3 kg'. The rightmost section shows a cartoon character with a brown cowboy hat, whose hand is raised to its forehead, against a green background with white grid lines. The lighting appears even across the entire composition.",
+        "modificationTime": 1698017874937,
+        "height": 553,
+        "width": 800,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              225,
+              222,
+              217
+            ],
+            "ratio": 24
+          },
+          {
+            "color": [
+              142,
+              109,
+              46
+            ],
+            "ratio": 15
+          },
+          {
+            "color": [
+              177,
+              161,
+              87
+            ],
+            "ratio": 14
+          },
+          {
+            "color": [
+              116,
+              148,
+              165
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              30,
+              143,
+              188
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              174,
+              77,
+              89
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              198,
+              177,
+              140
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              192,
+              134,
+              140
+            ],
+            "ratio": 4.05
+          },
+          {
+            "color": [
+              63,
+              61,
+              51
+            ],
+            "ratio": 3.75
+          },
+          {
+            "color": [
+              165,
+              193,
+              203
+            ],
+            "ratio": 3.63
+          },
+          {
+            "color": [
+              217,
+              203,
+              54
+            ],
+            "ratio": 1.68
+          }
+        ],
+        "lastModified": 1763375954049
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401KAA3QO1",
+      "name": "6-screen_shot_2020_10_13_at_3_13_04_pm_png",
+      "ext": "png",
+      "size": 3399195,
+      "btime": 1698017875199,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874941,
+      "width": 1192,
+      "height": 1488,
+      "url": "",
+      "annotation": "The abstract image displays a mix of blurred forms and smudges, predominantly in hues of pink, blue, purple, and green. Areas of high color saturation are visible throughout the composition, creating a dynamic visual effect. The overall appearance of the image has a glossy quality, suggesting a reflective surface or fluid elements. Diffused lighting illuminates the scene, highlighting the varied textures and transitions between colors. The forms are ambiguous, with some appearing bulbous or elongated, and many areas have a translucent or ethereal look.",
+      "tags": [
+        "Lighting and Color",
+        "Sculptural",
+        "Textural",
+        "render",
+        "diffused",
+        "abstract",
+        "dynamic",
+        "ethereal",
+        "pink",
+        "blue",
+        "purple",
+        "green",
+        "forms",
+        "smudges",
+        "elements",
+        "textures"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401KAA3QO1",
+        "name": "6-screen_shot_2020_10_13_at_3_13_04_pm_png",
+        "size": 3399195,
+        "btime": 1698017875199,
+        "mtime": 1698030050000,
+        "ext": "png",
+        "tags": [
+          "Lighting and Color",
+          "Sculptural",
+          "Textural",
+          "render",
+          "diffused",
+          "abstract",
+          "dynamic",
+          "ethereal",
+          "pink",
+          "blue",
+          "purple",
+          "green",
+          "forms",
+          "smudges",
+          "elements",
+          "textures"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The abstract image displays a mix of blurred forms and smudges, predominantly in hues of pink, blue, purple, and green. Areas of high color saturation are visible throughout the composition, creating a dynamic visual effect. The overall appearance of the image has a glossy quality, suggesting a reflective surface or fluid elements. Diffused lighting illuminates the scene, highlighting the varied textures and transitions between colors. The forms are ambiguous, with some appearing bulbous or elongated, and many areas have a translucent or ethereal look.",
+        "modificationTime": 1698017874941,
+        "height": 1488,
+        "width": 1192,
+        "palettes": [
+          {
+            "color": [
+              115,
+              95,
+              115
+            ],
+            "ratio": 41
+          },
+          {
+            "color": [
+              182,
+              137,
+              158
+            ],
+            "ratio": 13
+          },
+          {
+            "color": [
+              46,
+              43,
+              60
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              221,
+              147,
+              170
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              130,
+              124,
+              176
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              156,
+              156,
+              217
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              204,
+              200,
+              221
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              151,
+              155,
+              175
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              84,
+              40,
+              50
+            ],
+            "ratio": 2.85
+          },
+          {
+            "color": [
+              100,
+              41,
+              76
+            ],
+            "ratio": 0.86
+          }
+        ],
+        "lastModified": 1763375954040
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401KAAQ4V3",
+      "name": "9-simonet21_jpg",
+      "ext": "jpg",
+      "size": 785525,
+      "btime": 1698017874932,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874944,
+      "width": 1200,
+      "height": 1714,
+      "url": "",
+      "annotation": "The artwork displays a vivid assembly of highly distorted urban elements, predominantly featuring bright light sources in blue, red, and orange hues. The upper half of the image includes recognizable Japanese text on illuminated signs, heavily blurred and stretched. Below these signs, large, brilliant blue rectangular lights protrude towards the left, reflecting onto chaotic red and purple forms beneath them. The overall texture suggests dripping or melting effects across the entire composition, creating a sense of fluid movement and decay. The lighting generates a neon and vibrant atmosphere, with distinct areas of red, blue, and orange dominating. The composition lacks clear spatial coherence but presents an intense visual experience of urban illumination.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "painting",
+        "urban",
+        "bright",
+        "distorted",
+        "neon",
+        "vibrant",
+        "abstract",
+        "blue",
+        "red",
+        "orange",
+        "purple",
+        "urban elements",
+        "light sources",
+        "signs",
+        "lights",
+        "forms"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401KAAQ4V3",
+        "name": "9-simonet21_jpg",
+        "size": 785525,
+        "btime": 1698017874932,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "painting",
+          "urban",
+          "bright",
+          "distorted",
+          "neon",
+          "vibrant",
+          "abstract",
+          "blue",
+          "red",
+          "orange",
+          "purple",
+          "urban elements",
+          "light sources",
+          "signs",
+          "lights",
+          "forms"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The artwork displays a vivid assembly of highly distorted urban elements, predominantly featuring bright light sources in blue, red, and orange hues. The upper half of the image includes recognizable Japanese text on illuminated signs, heavily blurred and stretched. Below these signs, large, brilliant blue rectangular lights protrude towards the left, reflecting onto chaotic red and purple forms beneath them. The overall texture suggests dripping or melting effects across the entire composition, creating a sense of fluid movement and decay. The lighting generates a neon and vibrant atmosphere, with distinct areas of red, blue, and orange dominating. The composition lacks clear spatial coherence but presents an intense visual experience of urban illumination.",
+        "modificationTime": 1698017874944,
+        "height": 1714,
+        "width": 1200,
+        "palettes": [
+          {
+            "color": [
+              152,
+              167,
+              176
+            ],
+            "ratio": 35
+          },
+          {
+            "color": [
+              237,
+              204,
+              211
+            ],
+            "ratio": 17
+          },
+          {
+            "color": [
+              133,
+              37,
+              39
+            ],
+            "ratio": 14
+          },
+          {
+            "color": [
+              42,
+              70,
+              77
+            ],
+            "ratio": 9
+          },
+          {
+            "color": [
+              145,
+              186,
+              237
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              153,
+              102,
+              115
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              92,
+              122,
+              120
+            ],
+            "ratio": 3.31
+          },
+          {
+            "color": [
+              139,
+              100,
+              72
+            ],
+            "ratio": 2.88
+          },
+          {
+            "color": [
+              174,
+              221,
+              245
+            ],
+            "ratio": 2.86
+          },
+          {
+            "color": [
+              139,
+              137,
+              115
+            ],
+            "ratio": 2.86
+          }
+        ],
+        "lastModified": 1763375941118
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401KAK1GH8",
+      "name": "7-screen_shot_2020_10_13_at_3_17_08_pm_png",
+      "ext": "png",
+      "size": 4258801,
+      "btime": 1698017875117,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874942,
+      "width": 1190,
+      "height": 1490,
+      "url": "",
+      "annotation": "This abstract image features numerous organic shapes that resemble dripping liquids or melting material. The dominant colors are various shades of green and blue, creating a vibrant contrast against a dark, mottled background. Some of the drip-like forms contain bright, circular areas of light, suggesting an internal glow or strong illumination from within the substances themselves. The patterns are distributed across the entire frame, with different densities and sizes of drips appearing throughout. The lighting emphasizes the translucency and liquid texture of the shapes.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "render",
+        "strong illumination",
+        "internal glow",
+        "abstract",
+        "green",
+        "blue",
+        "dark",
+        "organic shapes",
+        "liquids",
+        "material",
+        "forms",
+        "light",
+        "patterns"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401KAK1GH8",
+        "name": "7-screen_shot_2020_10_13_at_3_17_08_pm_png",
+        "size": 4258801,
+        "btime": 1698017875117,
+        "mtime": 1698030050000,
+        "ext": "png",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "render",
+          "strong illumination",
+          "internal glow",
+          "abstract",
+          "green",
+          "blue",
+          "dark",
+          "organic shapes",
+          "liquids",
+          "material",
+          "forms",
+          "light",
+          "patterns"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "This abstract image features numerous organic shapes that resemble dripping liquids or melting material. The dominant colors are various shades of green and blue, creating a vibrant contrast against a dark, mottled background. Some of the drip-like forms contain bright, circular areas of light, suggesting an internal glow or strong illumination from within the substances themselves. The patterns are distributed across the entire frame, with different densities and sizes of drips appearing throughout. The lighting emphasizes the translucency and liquid texture of the shapes.",
+        "modificationTime": 1698017874942,
+        "height": 1490,
+        "width": 1190,
+        "palettes": [
+          {
+            "color": [
+              23,
+              49,
+              45
+            ],
+            "ratio": 42
+          },
+          {
+            "color": [
+              64,
+              98,
+              82
+            ],
+            "ratio": 13
+          },
+          {
+            "color": [
+              99,
+              134,
+              116
+            ],
+            "ratio": 12
+          },
+          {
+            "color": [
+              99,
+              108,
+              83
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              66,
+              77,
+              59
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              34,
+              68,
+              91
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              147,
+              202,
+              205
+            ],
+            "ratio": 4.99
+          },
+          {
+            "color": [
+              50,
+              96,
+              126
+            ],
+            "ratio": 4.09
+          },
+          {
+            "color": [
+              91,
+              141,
+              179
+            ],
+            "ratio": 2.32
+          }
+        ],
+        "lastModified": 1763375955733
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401KALCSXU",
+      "name": "8-bac02_format_2500w",
+      "ext": "jpg",
+      "size": 1576206,
+      "btime": 1698017875070,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874943,
+      "width": 1500,
+      "height": 1105,
+      "url": "",
+      "annotation": "An old, open book is shown from above. The left page is a marbled endpaper with blue and yellow hues. The right page is white with the number \"1\" printed in the top left corner, next to a vertical strip of gray paper. Other strips of paper of varying ages and colors are attached to the right page. The binding edge and parts of the book covers are visible between the pages, with the light coming from the left.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "indoor",
+        "soft",
+        "blue",
+        "yellow",
+        "white",
+        "gray",
+        "book",
+        "pages",
+        "endpaper",
+        "number",
+        "strips of paper",
+        "book covers"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401KALCSXU",
+        "name": "8-bac02_format_2500w",
+        "size": 1576206,
+        "btime": 1698017875070,
+        "mtime": 1698030050000,
+        "ext": "jpg",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "photo",
+          "indoor",
+          "soft",
+          "blue",
+          "yellow",
+          "white",
+          "gray",
+          "book",
+          "pages",
+          "endpaper",
+          "number",
+          "strips of paper",
+          "book covers"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "An old, open book is shown from above. The left page is a marbled endpaper with blue and yellow hues. The right page is white with the number \"1\" printed in the top left corner, next to a vertical strip of gray paper. Other strips of paper of varying ages and colors are attached to the right page. The binding edge and parts of the book covers are visible between the pages, with the light coming from the left.",
+        "modificationTime": 1698017874943,
+        "height": 1105,
+        "width": 1500,
+        "palettes": [
+          {
+            "color": [
+              220,
+              220,
+              226
+            ],
+            "ratio": 61
+          },
+          {
+            "color": [
+              163,
+              170,
+              196
+            ],
+            "ratio": 12
+          },
+          {
+            "color": [
+              38,
+              33,
+              34
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              142,
+              150,
+              176
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              179,
+              166,
+              148
+            ],
+            "ratio": 3.29
+          },
+          {
+            "color": [
+              183,
+              177,
+              184
+            ],
+            "ratio": 2.96
+          },
+          {
+            "color": [
+              202,
+              194,
+              180
+            ],
+            "ratio": 2.22
+          },
+          {
+            "color": [
+              159,
+              143,
+              141
+            ],
+            "ratio": 0.91
+          },
+          {
+            "color": [
+              112,
+              92,
+              85
+            ],
+            "ratio": 0.51
+          }
+        ],
+        "lastModified": 1763375955706
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO2401KAMHI57",
+      "name": "5-screen_shot_2020_10_13_at_2_43_46_pm_png",
+      "ext": "png",
+      "size": 2906193,
+      "btime": 1698017875253,
+      "mtime": 1698030050000,
+      "modification_time": 1698017874940,
+      "width": 976,
+      "height": 1492,
+      "url": "",
+      "annotation": "This digital illustration features an oval-shaped element on the left side of the frame, containing a stylized, pale face with a purple, amorphous lower section. The background is a vibrant, distorted pattern of oranges, purples, and blues, reminiscent of reflected light on water. On the right side, a smaller, dark oval is filled with intricate green and purple lines. A bright green wavy line runs from the top right, curves around the smaller oval, and extends towards the bottom left, illuminating parts of both ovals. The overall lighting suggests a luminous and ethereal quality throughout the composition.",
+      "tags": [
+        "Textural",
+        "Sculptural",
+        "illustration",
+        "oval",
+        "face",
+        "pattern",
+        "line",
+        "luminous",
+        "ethereal",
+        "digital art",
+        "abstract",
+        "stylized",
+        "purple",
+        "orange",
+        "blue",
+        "green",
+        "dark"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO2401KAMHI57",
+        "name": "5-screen_shot_2020_10_13_at_2_43_46_pm_png",
+        "size": 2906193,
+        "btime": 1698017875253,
+        "mtime": 1698030050000,
+        "ext": "png",
+        "tags": [
+          "Textural",
+          "Sculptural",
+          "illustration",
+          "oval",
+          "face",
+          "pattern",
+          "line",
+          "luminous",
+          "ethereal",
+          "digital art",
+          "abstract",
+          "stylized",
+          "purple",
+          "orange",
+          "blue",
+          "green",
+          "dark"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "This digital illustration features an oval-shaped element on the left side of the frame, containing a stylized, pale face with a purple, amorphous lower section. The background is a vibrant, distorted pattern of oranges, purples, and blues, reminiscent of reflected light on water. On the right side, a smaller, dark oval is filled with intricate green and purple lines. A bright green wavy line runs from the top right, curves around the smaller oval, and extends towards the bottom left, illuminating parts of both ovals. The overall lighting suggests a luminous and ethereal quality throughout the composition.",
+        "modificationTime": 1698017874940,
+        "height": 1492,
+        "width": 976,
+        "palettes": [
+          {
+            "color": [
+              60,
+              48,
+              31
+            ],
+            "ratio": 31
+          },
+          {
+            "color": [
+              148,
+              99,
+              81
+            ],
+            "ratio": 19
+          },
+          {
+            "color": [
+              112,
+              75,
+              41
+            ],
+            "ratio": 11
+          },
+          {
+            "color": [
+              6,
+              10,
+              10
+            ],
+            "ratio": 10
+          },
+          {
+            "color": [
+              125,
+              99,
+              178
+            ],
+            "ratio": 7
+          },
+          {
+            "color": [
+              193,
+              153,
+              141
+            ],
+            "ratio": 6
+          },
+          {
+            "color": [
+              92,
+              77,
+              111
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              65,
+              83,
+              49
+            ],
+            "ratio": 3.32
+          },
+          {
+            "color": [
+              96,
+              118,
+              77
+            ],
+            "ratio": 2.18
+          },
+          {
+            "color": [
+              143,
+              199,
+              76
+            ],
+            "ratio": 1.69
+          }
+        ],
+        "lastModified": 1763375954639
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    },
+    {
+      "eagle_id": "LO244OAF08ZOJ",
+      "name": "162-eyvp0y0xeaeujhh_format_png_name_900x900",
+      "ext": "png",
+      "size": 662646,
+      "btime": 1698018097244,
+      "mtime": 1698030066000,
+      "modification_time": 1698018091068,
+      "width": 474,
+      "height": 694,
+      "url": "",
+      "annotation": "The card features an illustration where the left side of a face is depicted with an open eye. To the right of the eye, a dark, metallic object resembling a stylized eye with a red pupil is shown, adorned with sharp protrusions. Connected to this a second, similar looking object hangs by a chain with gems in it. The background is composed of a purple and blue swirling pattern that forms an aura around the objects. The lighting emanates from behind the objects and creates a glow around them.",
+      "tags": [
+        "Sculptural",
+        "illustration",
+        "glowing",
+        "stylized",
+        "purple",
+        "blue",
+        "red",
+        "face",
+        "eye",
+        "object",
+        "chain",
+        "gems",
+        "aura"
+      ],
+      "folders": [
+        "LO2446C1SOUOT"
+      ],
+      "is_deleted": false,
+      "raw": {
+        "id": "LO244OAF08ZOJ",
+        "name": "162-eyvp0y0xeaeujhh_format_png_name_900x900",
+        "size": 662646,
+        "btime": 1698018097244,
+        "mtime": 1698030066000,
+        "ext": "png",
+        "tags": [
+          "Sculptural",
+          "illustration",
+          "glowing",
+          "stylized",
+          "purple",
+          "blue",
+          "red",
+          "face",
+          "eye",
+          "object",
+          "chain",
+          "gems",
+          "aura"
+        ],
+        "folders": [
+          "LO2446C1SOUOT"
+        ],
+        "isDeleted": false,
+        "url": "",
+        "annotation": "The card features an illustration where the left side of a face is depicted with an open eye. To the right of the eye, a dark, metallic object resembling a stylized eye with a red pupil is shown, adorned with sharp protrusions. Connected to this a second, similar looking object hangs by a chain with gems in it. The background is composed of a purple and blue swirling pattern that forms an aura around the objects. The lighting emanates from behind the objects and creates a glow around them.",
+        "modificationTime": 1698018091068,
+        "height": 694,
+        "width": 474,
+        "noThumbnail": true,
+        "palettes": [
+          {
+            "color": [
+              23,
+              103,
+              123
+            ],
+            "ratio": 32
+          },
+          {
+            "color": [
+              209,
+              221,
+              232
+            ],
+            "ratio": 25
+          },
+          {
+            "color": [
+              112,
+              122,
+              236
+            ],
+            "ratio": 11
+          },
+          {
+            "color": [
+              142,
+              123,
+              141
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              87,
+              106,
+              133
+            ],
+            "ratio": 8
+          },
+          {
+            "color": [
+              157,
+              203,
+              225
+            ],
+            "ratio": 5
+          },
+          {
+            "color": [
+              35,
+              48,
+              76
+            ],
+            "ratio": 4.07
+          },
+          {
+            "color": [
+              54,
+              71,
+              72
+            ],
+            "ratio": 1.63
+          },
+          {
+            "color": [
+              79,
+              154,
+              159
+            ],
+            "ratio": 1.57
+          },
+          {
+            "color": [
+              189,
+              69,
+              186
+            ],
+            "ratio": 0.74
+          }
+        ],
+        "lastModified": 1763375955706
+      },
+      "synced_at": "2026-05-23T05:48:50.217Z"
+    }
+  ],
+  "write_requested": false,
+  "row_preview_count": 25,
+  "row_total_count": 100
+}

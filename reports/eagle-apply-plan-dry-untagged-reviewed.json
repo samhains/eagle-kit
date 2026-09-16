@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-05-23T05:13:59.811Z",
+  "dry_run": true,
+  "approved_only": true,
+  "planned": [],
+  "skipped": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "reason": "status is prepared, not approved"
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "reason": "status is prepared, not approved"
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "reason": "status is prepared, not approved"
+    }
+  ],
+  "summary": {
+    "planned_count": 0,
+    "skipped_count": 3,
+    "additive_tag_count": 0
+  }
+}

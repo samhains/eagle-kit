@@ -1,0 +1,1247 @@
+{
+  "kind": "eagle_review_packet",
+  "generated_at": "2026-05-26T04:15:00.741Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "source_run": {
+    "provider": "openrouter",
+    "model": "google/gemini-3.5-flash",
+    "status": "completed",
+    "taxonomy_slug": "default",
+    "taxonomy_version": "0.3.4",
+    "item_count": 12
+  },
+  "quality_summary": {
+    "item_count": 12,
+    "status_counts": {
+      "pending": 12
+    },
+    "recommended_action_counts": {
+      "human_review": 12
+    },
+    "issue_counts": {
+      "review_tags_present": 12
+    },
+    "severity_counts": {
+      "warning": 12
+    },
+    "ready_for_apply_count": 0,
+    "human_review_count": 12,
+    "error_item_count": 0
+  },
+  "summary": {
+    "item_count": 12,
+    "edit_count": 12,
+    "status_counts": {
+      "pending": 12
+    },
+    "recommended_action_counts": {
+      "human_review": 12
+    },
+    "issue_count": 12
+  },
+  "instructions": [
+    "Edit entries in the edits array, then pass this JSON to review --edits.",
+    "Only tags in safe_auto_tags can be planned by apply.",
+    "Leave uncertain or named claims in review_tags until a human explicitly promotes them.",
+    "This artifact is read-only until passed to review; it does not write to Eagle or Supabase."
+  ],
+  "items": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MPGJ1R1KTQXC0.info/@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.9,
+      "review_needed": true,
+      "description": "A temporary construction wall in Yoyogi Park featuring a surreal, repetitive graphic design of mallard ducks, water splashes, and plants.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "graphic design",
+        "pattern"
+      ],
+      "review_tags": [
+        "construction wall",
+        "yoyogi park",
+        "mallard duck",
+        "public art",
+        "surrealism",
+        "repetition",
+        "clip art",
+        "japanese street",
+        "temporary barrier"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "graphic design",
+        "pattern",
+        "construction wall",
+        "yoyogi park",
+        "mallard duck",
+        "public art",
+        "surrealism",
+        "repetition",
+        "clip art",
+        "japanese street",
+        "temporary barrier"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: construction wall, yoyogi park, mallard duck, public art, surrealism, repetition, clip art, japanese street, temporary barrier.",
+          "eagle_id": "MPGJ1R1KTQXC0"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "graphic design",
+          "pattern"
+        ],
+        "review_tags": [
+          "construction wall",
+          "yoyogi park",
+          "mallard duck",
+          "public art",
+          "surrealism",
+          "repetition",
+          "clip art",
+          "japanese street",
+          "temporary barrier"
+        ],
+        "blocked_tags": [],
+        "description": "A temporary construction wall in Yoyogi Park featuring a surreal, repetitive graphic design of mallard ducks, water splashes, and plants.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MMAJI5HSB6X10.info/@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "A 2x3 grid collage of close-up photographs showcasing various decorative metal railings, gates, and window grates from residential buildings.",
+      "current_tags": [],
+      "safe_auto_tags": [],
+      "review_tags": [
+        "decorative railing",
+        "wrought iron",
+        "metal fence",
+        "architectural detail",
+        "pattern reference",
+        "korean architecture",
+        "yeonhui dong",
+        "gate design",
+        "grid collage",
+        "ornate metalwork"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "decorative railing",
+        "wrought iron",
+        "metal fence",
+        "architectural detail",
+        "pattern reference",
+        "korean architecture",
+        "yeonhui dong",
+        "gate design",
+        "grid collage",
+        "ornate metalwork"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: decorative railing, wrought iron, metal fence, architectural detail, pattern reference, korean architecture, yeonhui dong, gate design, grid collage, ornate metalwork.",
+          "eagle_id": "MMAJI5HSB6X10"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MMAJI5HSB6X10",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [],
+        "review_tags": [
+          "decorative railing",
+          "wrought iron",
+          "metal fence",
+          "architectural detail",
+          "pattern reference",
+          "korean architecture",
+          "yeonhui dong",
+          "gate design",
+          "grid collage",
+          "ornate metalwork"
+        ],
+        "blocked_tags": [],
+        "description": "A 2x3 grid collage of close-up photographs showcasing various decorative metal railings, gates, and window grates from residential buildings.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MMAJI5HQ3ELJG.info/@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2).jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "A collection of six high-contrast black and white graphic patterns depicting decorative wrought iron railings, fences, and gates.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "monochrome"
+      ],
+      "review_tags": [
+        "wrought iron",
+        "railing pattern",
+        "fence design",
+        "architectural ornament",
+        "graphic pattern",
+        "metalwork",
+        "decorative iron",
+        "gate design",
+        "stencil",
+        "silhouette"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "monochrome",
+        "wrought iron",
+        "railing pattern",
+        "fence design",
+        "architectural ornament",
+        "graphic pattern",
+        "metalwork",
+        "decorative iron",
+        "gate design",
+        "stencil",
+        "silhouette"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: wrought iron, railing pattern, fence design, architectural ornament, graphic pattern, metalwork, decorative iron, gate design, stencil, silhouette.",
+          "eagle_id": "MMAJI5HQ3ELJG"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "monochrome"
+        ],
+        "review_tags": [
+          "wrought iron",
+          "railing pattern",
+          "fence design",
+          "architectural ornament",
+          "graphic pattern",
+          "metalwork",
+          "decorative iron",
+          "gate design",
+          "stencil",
+          "silhouette"
+        ],
+        "blocked_tags": [],
+        "description": "A collection of six high-contrast black and white graphic patterns depicting decorative wrought iron railings, fences, and gates.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "name": "@_GVNTHER_ Excalibur (1981)",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PG4J83F8P.info/@_GVNTHER_ Excalibur (1981).jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "A cinematic still from the film Excalibur (1981) depicting two nude figures sleeping on a lush, mossy forest floor with a glowing green sword thrust into the ground between them.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "enchanted forest"
+      ],
+      "review_tags": [
+        "glowing sword",
+        "mossy ground",
+        "sleeping figures",
+        "fantasy film still",
+        "dappled light",
+        "lush greenery",
+        "excalibur",
+        "medieval fantasy",
+        "dreamlike mood",
+        "cinematic lighting",
+        "green palette"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "enchanted forest",
+        "glowing sword",
+        "mossy ground",
+        "sleeping figures",
+        "fantasy film still",
+        "dappled light",
+        "lush greenery",
+        "excalibur",
+        "medieval fantasy",
+        "dreamlike mood",
+        "cinematic lighting",
+        "green palette"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: glowing sword, mossy ground, sleeping figures, fantasy film still, dappled light, lush greenery, excalibur, medieval fantasy, dreamlike mood, cinematic lighting, green palette.",
+          "eagle_id": "MI30PG4J83F8P"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MI30PG4J83F8P",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "enchanted forest"
+        ],
+        "review_tags": [
+          "glowing sword",
+          "mossy ground",
+          "sleeping figures",
+          "fantasy film still",
+          "dappled light",
+          "lush greenery",
+          "excalibur",
+          "medieval fantasy",
+          "dreamlike mood",
+          "cinematic lighting",
+          "green palette"
+        ],
+        "blocked_tags": [],
+        "description": "A cinematic still from the film Excalibur (1981) depicting two nude figures sleeping on a lush, mossy forest floor with a glowing green sword thrust into the ground between them.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MI30PHQ9RW6NB",
+      "name": "@_narwhal____",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PHQ9RW6NB.info/@_narwhal____.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.9,
+      "review_needed": true,
+      "description": "A night photograph of an indoor greenhouse or botanical garden display, featuring a central rock and foliage arrangement dramatically illuminated by an overhead spotlight, set against a dark industrial glass structure.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "lobby",
+        "spotlight",
+        "dramatic lighting",
+        "cool palette"
+      ],
+      "review_tags": [
+        "greenhouse",
+        "indoor garden",
+        "night photography",
+        "liminal space",
+        "sci fi aesthetic",
+        "mysterious mood",
+        "botanical garden",
+        "glass house",
+        "industrial structure"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "lobby",
+        "spotlight",
+        "dramatic lighting",
+        "cool palette",
+        "greenhouse",
+        "indoor garden",
+        "night photography",
+        "liminal space",
+        "sci fi aesthetic",
+        "mysterious mood",
+        "botanical garden",
+        "glass house",
+        "industrial structure"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: greenhouse, indoor garden, night photography, liminal space, sci fi aesthetic, mysterious mood, botanical garden, glass house, industrial structure.",
+          "eagle_id": "MI30PHQ9RW6NB"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MI30PHQ9RW6NB",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "lobby",
+          "spotlight",
+          "dramatic lighting",
+          "cool palette"
+        ],
+        "review_tags": [
+          "greenhouse",
+          "indoor garden",
+          "night photography",
+          "liminal space",
+          "sci fi aesthetic",
+          "mysterious mood",
+          "botanical garden",
+          "glass house",
+          "industrial structure"
+        ],
+        "blocked_tags": [],
+        "description": "A night photograph of an indoor greenhouse or botanical garden display, featuring a central rock and foliage arrangement dramatically illuminated by an overhead spotlight, set against a dark industrial glass structure.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MLH8DCEHEAID4",
+      "name": "@_narwhal____",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MLH8DCEHEAID4.info/@_narwhal____.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "A photograph of an indoor aquarium corridor featuring illuminated fish tanks with aquatic plants and Japanese informational labels.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "indoor",
+        "glowing",
+        "hallway"
+      ],
+      "review_tags": [
+        "aquarium",
+        "fish tank",
+        "aquatic plants",
+        "exhibition",
+        "japanese labels",
+        "underwater glow",
+        "glass tank",
+        "reflective glass"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "indoor",
+        "glowing",
+        "hallway",
+        "aquarium",
+        "fish tank",
+        "aquatic plants",
+        "exhibition",
+        "japanese labels",
+        "underwater glow",
+        "glass tank",
+        "reflective glass"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: aquarium, fish tank, aquatic plants, exhibition, japanese labels, underwater glow, glass tank, reflective glass.",
+          "eagle_id": "MLH8DCEHEAID4"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MLH8DCEHEAID4",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "indoor",
+          "glowing",
+          "hallway"
+        ],
+        "review_tags": [
+          "aquarium",
+          "fish tank",
+          "aquatic plants",
+          "exhibition",
+          "japanese labels",
+          "underwater glow",
+          "glass tank",
+          "reflective glass"
+        ],
+        "blocked_tags": [],
+        "description": "A photograph of an indoor aquarium corridor featuring illuminated fish tanks with aquatic plants and Japanese informational labels.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MI30PI2566OKC",
+      "name": "@_narwhal____ (2)",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PI2566OKC.info/@_narwhal____ (2).jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.9,
+      "review_needed": true,
+      "description": "A serene outdoor garden pond with mossy stepping stones and lily pads, set against a white building with large arched windows and glass doors.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "natural light",
+        "calm",
+        "outdoor"
+      ],
+      "review_tags": [
+        "garden",
+        "pond",
+        "stepping stones",
+        "mossy rocks",
+        "conservatory",
+        "arched windows",
+        "reflection",
+        "lily pads",
+        "greenery"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "natural light",
+        "calm",
+        "outdoor",
+        "garden",
+        "pond",
+        "stepping stones",
+        "mossy rocks",
+        "conservatory",
+        "arched windows",
+        "reflection",
+        "lily pads",
+        "greenery"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: garden, pond, stepping stones, mossy rocks, conservatory, arched windows, reflection, lily pads, greenery.",
+          "eagle_id": "MI30PI2566OKC"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MI30PI2566OKC",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "natural light",
+          "calm",
+          "outdoor"
+        ],
+        "review_tags": [
+          "garden",
+          "pond",
+          "stepping stones",
+          "mossy rocks",
+          "conservatory",
+          "arched windows",
+          "reflection",
+          "lily pads",
+          "greenery"
+        ],
+        "blocked_tags": [],
+        "description": "A serene outdoor garden pond with mossy stepping stones and lily pads, set against a white building with large arched windows and glass doors.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MM7OQH878DOLO",
+      "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MM7OQH878DOLO.info/@_narwhal____ 清潔な水槽みたいな空間、好き.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "A wide-angle photograph of a clean, modern public interior hallway, featuring blue and black tiled floors, blue metal railings with glass panels, large blue columns, and a high ceiling with exposed structural trusses and natural light.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "interior",
+        "architecture",
+        "cool palette"
+      ],
+      "review_tags": [
+        "public space",
+        "blue tiles",
+        "glass railing",
+        "modern architecture",
+        "transit station",
+        "reflective floor",
+        "clean aesthetic",
+        "aquarium aesthetic"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "interior",
+        "architecture",
+        "cool palette",
+        "public space",
+        "blue tiles",
+        "glass railing",
+        "modern architecture",
+        "transit station",
+        "reflective floor",
+        "clean aesthetic",
+        "aquarium aesthetic"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: public space, blue tiles, glass railing, modern architecture, transit station, reflective floor, clean aesthetic, aquarium aesthetic.",
+          "eagle_id": "MM7OQH878DOLO"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MM7OQH878DOLO",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "interior",
+          "architecture",
+          "cool palette"
+        ],
+        "review_tags": [
+          "public space",
+          "blue tiles",
+          "glass railing",
+          "modern architecture",
+          "transit station",
+          "reflective floor",
+          "clean aesthetic",
+          "aquarium aesthetic"
+        ],
+        "blocked_tags": [],
+        "description": "A wide-angle photograph of a clean, modern public interior hallway, featuring blue and black tiled floors, blue metal railings with glass panels, large blue columns, and a high ceiling with exposed structural trusses and natural light.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MLH8DBQM2UVHC",
+      "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MLH8DBQM2UVHC.info/@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "A snow-covered cemetery at dusk in Iceland, featuring numerous gravestones and crosses illuminated with colorful glowing lights, with a church and snowy mountains in the background.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "night lighting",
+        "calm",
+        "dreamlike",
+        "cool palette"
+      ],
+      "review_tags": [
+        "cemetery",
+        "snow",
+        "glowing crosses",
+        "illuminated gravestones",
+        "iceland",
+        "church",
+        "winter",
+        "dusk",
+        "christmas lights"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "night lighting",
+        "calm",
+        "dreamlike",
+        "cool palette",
+        "cemetery",
+        "snow",
+        "glowing crosses",
+        "illuminated gravestones",
+        "iceland",
+        "church",
+        "winter",
+        "dusk",
+        "christmas lights"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: cemetery, snow, glowing crosses, illuminated gravestones, iceland, church, winter, dusk, christmas lights.",
+          "eagle_id": "MLH8DBQM2UVHC"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MLH8DBQM2UVHC",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "night lighting",
+          "calm",
+          "dreamlike",
+          "cool palette"
+        ],
+        "review_tags": [
+          "cemetery",
+          "snow",
+          "glowing crosses",
+          "illuminated gravestones",
+          "iceland",
+          "church",
+          "winter",
+          "dusk",
+          "christmas lights"
+        ],
+        "blocked_tags": [],
+        "description": "A snow-covered cemetery at dusk in Iceland, featuring numerous gravestones and crosses illuminated with colorful glowing lights, with a church and snowy mountains in the background.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MI30PMM2PAJOX",
+      "name": "@_Strange_House",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PMM2PAJOX.info/@_Strange_House.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "A dark fantasy illustration of a 'Candle Knight' in armor, featuring a full-body figure holding a sword and an inset close-up portrait of the helmeted face, framed by a decorative stone-like border.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "sword"
+      ],
+      "review_tags": [
+        "candle knight",
+        "dark fantasy",
+        "knight armor",
+        "fantasy illustration",
+        "retro rpg",
+        "character design",
+        "textured painting",
+        "green and purple",
+        "card layout",
+        "mysterious mood",
+        "helmet"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "sword",
+        "candle knight",
+        "dark fantasy",
+        "knight armor",
+        "fantasy illustration",
+        "retro rpg",
+        "character design",
+        "textured painting",
+        "green and purple",
+        "card layout",
+        "mysterious mood",
+        "helmet"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: candle knight, dark fantasy, knight armor, fantasy illustration, retro rpg, character design, textured painting, green and purple, card layout, mysterious mood, helmet.",
+          "eagle_id": "MI30PMM2PAJOX"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MI30PMM2PAJOX",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "sword"
+        ],
+        "review_tags": [
+          "candle knight",
+          "dark fantasy",
+          "knight armor",
+          "fantasy illustration",
+          "retro rpg",
+          "character design",
+          "textured painting",
+          "green and purple",
+          "card layout",
+          "mysterious mood",
+          "helmet"
+        ],
+        "blocked_tags": [],
+        "description": "A dark fantasy illustration of a 'Candle Knight' in armor, featuring a full-body figure holding a sword and an inset close-up portrait of the helmeted face, framed by a decorative stone-like border.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MI30PGG5BM7PV",
+      "name": "@03459k",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PGG5BM7PV.info/@03459k.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.95,
+      "review_needed": true,
+      "description": "High-angle photograph of a narrow urban alleyway and building exterior clad in white rectangular tiles, featuring Japanese signage, utility boxes, and windows with posters under cool, overcast lighting.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "urban",
+        "high angle",
+        "cool palette",
+        "overcast lighting"
+      ],
+      "review_tags": [
+        "alleyway",
+        "white tiles",
+        "japanese street",
+        "gritty",
+        "utility box",
+        "cinematic",
+        "mundane",
+        "exterior"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "urban",
+        "high angle",
+        "cool palette",
+        "overcast lighting",
+        "alleyway",
+        "white tiles",
+        "japanese street",
+        "gritty",
+        "utility box",
+        "cinematic",
+        "mundane",
+        "exterior"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: alleyway, white tiles, japanese street, gritty, utility box, cinematic, mundane, exterior.",
+          "eagle_id": "MI30PGG5BM7PV"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MI30PGG5BM7PV",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "urban",
+          "high angle",
+          "cool palette",
+          "overcast lighting"
+        ],
+        "review_tags": [
+          "alleyway",
+          "white tiles",
+          "japanese street",
+          "gritty",
+          "utility box",
+          "cinematic",
+          "mundane",
+          "exterior"
+        ],
+        "blocked_tags": [],
+        "description": "High-angle photograph of a narrow urban alleyway and building exterior clad in white rectangular tiles, featuring Japanese signage, utility boxes, and windows with posters under cool, overcast lighting.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MI30PLM35LI7P",
+      "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+      "status": "pending",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PLM35LI7P.info/@0Bolzak0 Experimenting with textures and new custom brushes.jpg",
+      "has_image": true,
+      "recommended_status": "pending",
+      "recommended_action": "human_review",
+      "confidence": 0.9,
+      "review_needed": true,
+      "description": "A highly textured digital painting featuring stylized humanoid figures in profile, adorned with intricate golden skeletal armor, set against a dark, surreal background with a glowing celestial body.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "digital art",
+        "humanoid",
+        "surreal",
+        "dramatic lighting"
+      ],
+      "review_tags": [
+        "dark fantasy",
+        "textured brush",
+        "profile portrait",
+        "skeletal armor",
+        "gothic",
+        "gold filigree",
+        "character design",
+        "illustrative"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "digital art",
+        "humanoid",
+        "surreal",
+        "dramatic lighting",
+        "dark fantasy",
+        "textured brush",
+        "profile portrait",
+        "skeletal armor",
+        "gothic",
+        "gold filigree",
+        "character design",
+        "illustrative"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: dark fantasy, textured brush, profile portrait, skeletal armor, gothic, gold filigree, character design, illustrative.",
+          "eagle_id": "MI30PLM35LI7P"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MI30PLM35LI7P",
+        "status": "pending",
+        "recommended_status": "pending",
+        "safe_auto_tags": [
+          "digital art",
+          "humanoid",
+          "surreal",
+          "dramatic lighting"
+        ],
+        "review_tags": [
+          "dark fantasy",
+          "textured brush",
+          "profile portrait",
+          "skeletal armor",
+          "gothic",
+          "gold filigree",
+          "character design",
+          "illustrative"
+        ],
+        "blocked_tags": [],
+        "description": "A highly textured digital painting featuring stylized humanoid figures in profile, adorned with intricate golden skeletal armor, set against a dark, surreal background with a glowing celestial body.",
+        "note": ""
+      }
+    }
+  ],
+  "edits": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "graphic design",
+        "pattern"
+      ],
+      "review_tags": [
+        "construction wall",
+        "yoyogi park",
+        "mallard duck",
+        "public art",
+        "surrealism",
+        "repetition",
+        "clip art",
+        "japanese street",
+        "temporary barrier"
+      ],
+      "blocked_tags": [],
+      "description": "A temporary construction wall in Yoyogi Park featuring a surreal, repetitive graphic design of mallard ducks, water splashes, and plants.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [],
+      "review_tags": [
+        "decorative railing",
+        "wrought iron",
+        "metal fence",
+        "architectural detail",
+        "pattern reference",
+        "korean architecture",
+        "yeonhui dong",
+        "gate design",
+        "grid collage",
+        "ornate metalwork"
+      ],
+      "blocked_tags": [],
+      "description": "A 2x3 grid collage of close-up photographs showcasing various decorative metal railings, gates, and window grates from residential buildings.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "monochrome"
+      ],
+      "review_tags": [
+        "wrought iron",
+        "railing pattern",
+        "fence design",
+        "architectural ornament",
+        "graphic pattern",
+        "metalwork",
+        "decorative iron",
+        "gate design",
+        "stencil",
+        "silhouette"
+      ],
+      "blocked_tags": [],
+      "description": "A collection of six high-contrast black and white graphic patterns depicting decorative wrought iron railings, fences, and gates.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "enchanted forest"
+      ],
+      "review_tags": [
+        "glowing sword",
+        "mossy ground",
+        "sleeping figures",
+        "fantasy film still",
+        "dappled light",
+        "lush greenery",
+        "excalibur",
+        "medieval fantasy",
+        "dreamlike mood",
+        "cinematic lighting",
+        "green palette"
+      ],
+      "blocked_tags": [],
+      "description": "A cinematic still from the film Excalibur (1981) depicting two nude figures sleeping on a lush, mossy forest floor with a glowing green sword thrust into the ground between them.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MI30PHQ9RW6NB",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "lobby",
+        "spotlight",
+        "dramatic lighting",
+        "cool palette"
+      ],
+      "review_tags": [
+        "greenhouse",
+        "indoor garden",
+        "night photography",
+        "liminal space",
+        "sci fi aesthetic",
+        "mysterious mood",
+        "botanical garden",
+        "glass house",
+        "industrial structure"
+      ],
+      "blocked_tags": [],
+      "description": "A night photograph of an indoor greenhouse or botanical garden display, featuring a central rock and foliage arrangement dramatically illuminated by an overhead spotlight, set against a dark industrial glass structure.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MLH8DCEHEAID4",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "indoor",
+        "glowing",
+        "hallway"
+      ],
+      "review_tags": [
+        "aquarium",
+        "fish tank",
+        "aquatic plants",
+        "exhibition",
+        "japanese labels",
+        "underwater glow",
+        "glass tank",
+        "reflective glass"
+      ],
+      "blocked_tags": [],
+      "description": "A photograph of an indoor aquarium corridor featuring illuminated fish tanks with aquatic plants and Japanese informational labels.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MI30PI2566OKC",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "natural light",
+        "calm",
+        "outdoor"
+      ],
+      "review_tags": [
+        "garden",
+        "pond",
+        "stepping stones",
+        "mossy rocks",
+        "conservatory",
+        "arched windows",
+        "reflection",
+        "lily pads",
+        "greenery"
+      ],
+      "blocked_tags": [],
+      "description": "A serene outdoor garden pond with mossy stepping stones and lily pads, set against a white building with large arched windows and glass doors.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MM7OQH878DOLO",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "interior",
+        "architecture",
+        "cool palette"
+      ],
+      "review_tags": [
+        "public space",
+        "blue tiles",
+        "glass railing",
+        "modern architecture",
+        "transit station",
+        "reflective floor",
+        "clean aesthetic",
+        "aquarium aesthetic"
+      ],
+      "blocked_tags": [],
+      "description": "A wide-angle photograph of a clean, modern public interior hallway, featuring blue and black tiled floors, blue metal railings with glass panels, large blue columns, and a high ceiling with exposed structural trusses and natural light.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MLH8DBQM2UVHC",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "night lighting",
+        "calm",
+        "dreamlike",
+        "cool palette"
+      ],
+      "review_tags": [
+        "cemetery",
+        "snow",
+        "glowing crosses",
+        "illuminated gravestones",
+        "iceland",
+        "church",
+        "winter",
+        "dusk",
+        "christmas lights"
+      ],
+      "blocked_tags": [],
+      "description": "A snow-covered cemetery at dusk in Iceland, featuring numerous gravestones and crosses illuminated with colorful glowing lights, with a church and snowy mountains in the background.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MI30PMM2PAJOX",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "sword"
+      ],
+      "review_tags": [
+        "candle knight",
+        "dark fantasy",
+        "knight armor",
+        "fantasy illustration",
+        "retro rpg",
+        "character design",
+        "textured painting",
+        "green and purple",
+        "card layout",
+        "mysterious mood",
+        "helmet"
+      ],
+      "blocked_tags": [],
+      "description": "A dark fantasy illustration of a 'Candle Knight' in armor, featuring a full-body figure holding a sword and an inset close-up portrait of the helmeted face, framed by a decorative stone-like border.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MI30PGG5BM7PV",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "urban",
+        "high angle",
+        "cool palette",
+        "overcast lighting"
+      ],
+      "review_tags": [
+        "alleyway",
+        "white tiles",
+        "japanese street",
+        "gritty",
+        "utility box",
+        "cinematic",
+        "mundane",
+        "exterior"
+      ],
+      "blocked_tags": [],
+      "description": "High-angle photograph of a narrow urban alleyway and building exterior clad in white rectangular tiles, featuring Japanese signage, utility boxes, and windows with posters under cool, overcast lighting.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MI30PLM35LI7P",
+      "status": "pending",
+      "recommended_status": "pending",
+      "safe_auto_tags": [
+        "digital art",
+        "humanoid",
+        "surreal",
+        "dramatic lighting"
+      ],
+      "review_tags": [
+        "dark fantasy",
+        "textured brush",
+        "profile portrait",
+        "skeletal armor",
+        "gothic",
+        "gold filigree",
+        "character design",
+        "illustrative"
+      ],
+      "blocked_tags": [],
+      "description": "A highly textured digital painting featuring stylized humanoid figures in profile, adorned with intricate golden skeletal armor, set against a dark, surreal background with a glowing celestial body.",
+      "note": ""
+    }
+  ]
+}

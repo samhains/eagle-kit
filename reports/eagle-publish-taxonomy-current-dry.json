@@ -1,0 +1,1300 @@
+{
+  "kind": "taxonomy",
+  "rows": {
+    "eagle_taxonomies": [
+      {
+        "slug": "default",
+        "version": "0.3.3",
+        "taxonomy": {
+          "slug": "default",
+          "version": "0.3.3",
+          "description": "Controlled Eagle metadata taxonomy. Eagle-visible tags stay plain and searchable; this file records the internal facet each tag belongs to.",
+          "visibleTagPolicy": {
+            "style": "plain-natural-language",
+            "examples": [
+              "interior",
+              "sci-fi interior",
+              "neon lighting",
+              "concrete",
+              "wide shot",
+              "cool palette"
+            ],
+            "avoidExamples": [
+              "subject:interior",
+              "lighting:neon",
+              "material:concrete",
+              "interior:sci-fi"
+            ]
+          },
+          "metadataSource": "ai:eagle-kit",
+          "requiredFields": [
+            "description",
+            "primary_subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition",
+            "search_tags",
+            "confidence",
+            "review_needed"
+          ],
+          "optionalFields": [
+            "secondary_subjects",
+            "content_type",
+            "setting",
+            "room_type",
+            "environment_type",
+            "character_type",
+            "creature_type",
+            "materials",
+            "surface_quality",
+            "notable_objects",
+            "mood",
+            "era",
+            "camera_view",
+            "utility"
+          ],
+          "tagCountPolicy": {
+            "minimum": 5,
+            "idealMin": 8,
+            "idealMax": 15,
+            "maximum": 25
+          },
+          "confidencePolicy": {
+            "autoApply": {
+              "min": 0.9,
+              "description": "Auto-apply safe additive tags only."
+            },
+            "autoApplyBroadReviewSpecific": {
+              "min": 0.75,
+              "max": 0.89,
+              "description": "Auto-apply safe broad tags and flag specific or subjective tags for review."
+            },
+            "reviewOnly": {
+              "min": 0.5,
+              "max": 0.74,
+              "description": "Store proposal for review and do not write specific tags automatically."
+            },
+            "rejectOrManualReview": {
+              "max": 0.49,
+              "description": "Do not tag automatically; mark review_needed true."
+            }
+          },
+          "safeBroadTags": [
+            "interior",
+            "character",
+            "creature",
+            "environment",
+            "object",
+            "render",
+            "photo",
+            "illustration",
+            "blue",
+            "warm lighting",
+            "portrait",
+            "wide shot"
+          ],
+          "reviewSensitiveTags": [
+            "brutalist",
+            "retrofuturist",
+            "cyber reality",
+            "Japanese interior",
+            "Bauhaus",
+            "Art Deco",
+            "specific artist name",
+            "specific game name",
+            "specific location",
+            "specific species",
+            "specific architectural period",
+            "woman",
+            "man",
+            "touhou",
+            "n64",
+            "specific platform name",
+            "specific franchise name",
+            "digital beauties",
+            "gerhard richter",
+            "pelham puppet"
+          ],
+          "genericTags": [
+            "art",
+            "design",
+            "image",
+            "inspiration",
+            "nice",
+            "beautiful",
+            "interesting",
+            "reference",
+            "untagged",
+            "artwork"
+          ],
+          "blockedTags": [
+            "art",
+            "design",
+            "image",
+            "nice",
+            "beautiful",
+            "interesting",
+            "cool",
+            "thing",
+            "stuff",
+            "misc",
+            "unknown",
+            "lighting",
+            "color",
+            "colour",
+            "light",
+            "lighting and color",
+            "textural"
+          ],
+          "synonyms": {
+            "ar": "augmented reality",
+            "augmented-reality": "augmented reality",
+            "cyber-reality": "cyber reality",
+            "game": "video game",
+            "bright": "bright lighting",
+            "brightly lit": "bright lighting",
+            "buildings": "architecture",
+            "cgi environments": "rendered environment",
+            "cinema": "film",
+            "dark": "dark palette",
+            "digital": "digital art",
+            "diffused": "diffuse lighting",
+            "dim": "low key",
+            "dimly lit": "low key",
+            "environments": "environment",
+            "even": "even lighting",
+            "figures": "character",
+            "film still": "screenshot",
+            "film_still": "screenshot",
+            "golden": "yellow",
+            "gray": "grey",
+            "living-room": "living room",
+            "lounge": "living room",
+            "overhead": "top down",
+            "overcast": "overcast lighting",
+            "sci fi": "sci-fi",
+            "sci fi environment": "sci-fi environment",
+            "sci fi interior": "sci-fi interior",
+            "scifi": "sci-fi",
+            "scifi environment": "sci-fi environment",
+            "scifi interior": "sci-fi interior",
+            "sitting room": "living room",
+            "set design": "production design",
+            "surface": "texture",
+            "structures": "architecture",
+            "textural": "texture",
+            "textures": "texture",
+            "videogame": "video game",
+            "vr": "virtual reality",
+            "warm": "warm palette"
+          },
+          "customTerms": {
+            "cyber reality": {
+              "facet": "style",
+              "definition": "Synthetic, virtual, augmented, holographic, game-like, simulated, or digitally mediated spaces, objects, interfaces, bodies, or environments.",
+              "related": [
+                "virtual reality",
+                "augmented reality",
+                "holographic",
+                "simulation",
+                "glitch",
+                "interface",
+                "synthetic",
+                "digital environment",
+                "game environment",
+                "immersive",
+                "futuristic",
+                "cyberpunk"
+              ]
+            }
+          },
+          "facets": {
+            "subject": {
+              "description": "What is depicted.",
+              "values": {
+                "architecture": [
+                  "building",
+                  "built environment",
+                  "structure"
+                ],
+                "character": [
+                  "person",
+                  "figure",
+                  "humanoid"
+                ],
+                "creature": [
+                  "animal",
+                  "monster",
+                  "alien creature"
+                ],
+                "environment": [
+                  "scene",
+                  "world",
+                  "place"
+                ],
+                "graphic": [
+                  "graphic image",
+                  "visual graphic"
+                ],
+                "installation": [
+                  "exhibition installation",
+                  "spatial installation"
+                ],
+                "interface": [
+                  "ui",
+                  "user interface",
+                  "hud",
+                  "equalizer",
+                  "playlist",
+                  "playback controls",
+                  "buttons"
+                ],
+                "interior": [
+                  "interiors",
+                  "inside",
+                  "indoor space"
+                ],
+                "landscape": [
+                  "vista",
+                  "scenery"
+                ],
+                "object": [
+                  "thing",
+                  "item"
+                ],
+                "prop": [
+                  "asset prop",
+                  "set prop"
+                ],
+                "typography": [
+                  "type",
+                  "lettering",
+                  "text layout"
+                ],
+                "vehicle": [
+                  "transport",
+                  "car",
+                  "ship"
+                ]
+              }
+            },
+            "content_type": {
+              "description": "The broad content role of the item.",
+              "values": {
+                "character": [
+                  "character reference"
+                ],
+                "environment": [
+                  "environment reference",
+                  "scene reference"
+                ],
+                "object": [
+                  "object reference",
+                  "prop reference"
+                ],
+                "texture": [
+                  "surface reference",
+                  "material reference"
+                ],
+                "interface": [
+                  "ui reference",
+                  "hud reference"
+                ]
+              }
+            },
+            "medium": {
+              "description": "What kind of image or object this is.",
+              "values": {
+                "3d model": [
+                  "model",
+                  "3d asset"
+                ],
+                "concept art": [
+                  "concept",
+                  "key art"
+                ],
+                "collage": [
+                  "montage",
+                  "image collage"
+                ],
+                "digital art": [
+                  "digital artwork",
+                  "digital painting",
+                  "digital"
+                ],
+                "game asset": [
+                  "asset",
+                  "game prop"
+                ],
+                "graphic design": [
+                  "poster",
+                  "layout",
+                  "design layout"
+                ],
+                "illustration": [
+                  "drawing",
+                  "painted image"
+                ],
+                "painting": [
+                  "painted artwork"
+                ],
+                "material": [
+                  "material sample",
+                  "material study"
+                ],
+                "pattern": [
+                  "repeat pattern",
+                  "ornament",
+                  "patterns"
+                ],
+                "photo": [
+                  "photograph",
+                  "photography"
+                ],
+                "render": [
+                  "cgi",
+                  "3d render",
+                  "rendered image"
+                ],
+                "rendered environment": [
+                  "cgi environment",
+                  "cgi environments"
+                ],
+                "screenshot": [
+                  "screen capture",
+                  "screen grab",
+                  "film still"
+                ],
+                "sculpture": [
+                  "sculptural object",
+                  "sculptural form"
+                ],
+                "texture": [
+                  "texture map",
+                  "surface texture"
+                ]
+              }
+            },
+            "domain": {
+              "description": "What world, discipline, or use case this belongs to.",
+              "values": {
+                "animation": [
+                  "animated film",
+                  "animated"
+                ],
+                "architecture": [
+                  "architectural reference"
+                ],
+                "fashion": [
+                  "clothing",
+                  "costume design"
+                ],
+                "film": [
+                  "cinema",
+                  "movie"
+                ],
+                "moodboard": [
+                  "mood board",
+                  "visual board"
+                ],
+                "product design": [
+                  "industrial design",
+                  "product reference"
+                ],
+                "production design": [
+                  "set design",
+                  "art direction"
+                ],
+                "reference": [
+                  "visual reference",
+                  "research reference"
+                ],
+                "UI design": [
+                  "interface design",
+                  "ux design",
+                  "winamp",
+                  "winamp skin",
+                  "software skin",
+                  "media player skin"
+                ],
+                "video game": [
+                  "videogame",
+                  "game",
+                  "games",
+                  "video game art",
+                  "video game graphic design"
+                ],
+                "worldbuilding": [
+                  "world building",
+                  "setting design"
+                ]
+              }
+            },
+            "setting": {
+              "description": "Where the content is set.",
+              "values": {
+                "commercial interior": [
+                  "retail interior",
+                  "shop interior"
+                ],
+                "desert": [
+                  "arid landscape",
+                  "sand desert"
+                ],
+                "domestic interior": [
+                  "home interior",
+                  "residential interior"
+                ],
+                "fantasy environment": [
+                  "fantasy world",
+                  "magical environment"
+                ],
+                "forest": [
+                  "woods",
+                  "woodland"
+                ],
+                "cityscape": [
+                  "city view",
+                  "urban skyline"
+                ],
+                "enchanted forest": [
+                  "magical forest",
+                  "fantasy forest"
+                ],
+                "industrial environment": [
+                  "factory",
+                  "warehouse"
+                ],
+                "indoor": [
+                  "inside",
+                  "indoor space"
+                ],
+                "laboratory": [
+                  "lab",
+                  "research lab"
+                ],
+                "mountain": [
+                  "mountains",
+                  "mountain landscape"
+                ],
+                "nature": [
+                  "natural environment",
+                  "outdoors"
+                ],
+                "ocean": [
+                  "sea",
+                  "coast"
+                ],
+                "outdoor": [
+                  "outside",
+                  "outdoors"
+                ],
+                "residential": [
+                  "home",
+                  "domestic"
+                ],
+                "ruin": [
+                  "ruins",
+                  "abandoned structure"
+                ],
+                "sci-fi environment": [
+                  "science fiction environment",
+                  "futuristic environment"
+                ],
+                "sci-fi interior": [
+                  "science fiction interior",
+                  "futuristic interior"
+                ],
+                "spaceship": [
+                  "spacecraft",
+                  "space ship"
+                ],
+                "urban": [
+                  "city",
+                  "street"
+                ],
+                "virtual environment": [
+                  "digital environment",
+                  "simulated environment"
+                ]
+              }
+            },
+            "room_type": {
+              "description": "Specific interior type.",
+              "values": {
+                "bathroom": [
+                  "washroom"
+                ],
+                "bedroom": [
+                  "sleeping room"
+                ],
+                "gallery": [
+                  "exhibition space"
+                ],
+                "hallway": [
+                  "corridor"
+                ],
+                "industrial interior": [
+                  "factory interior",
+                  "warehouse interior"
+                ],
+                "kitchen": [
+                  "cooking space"
+                ],
+                "living room": [
+                  "lounge",
+                  "sitting room"
+                ],
+                "lobby": [
+                  "foyer",
+                  "atrium"
+                ],
+                "nightclub": [
+                  "club",
+                  "club interior"
+                ],
+                "office": [
+                  "workspace",
+                  "workplace"
+                ],
+                "restaurant": [
+                  "dining room",
+                  "dining space"
+                ],
+                "retail": [
+                  "shop",
+                  "store"
+                ],
+                "room": [
+                  "interior room"
+                ],
+                "studio": [
+                  "work studio",
+                  "creative studio"
+                ]
+              }
+            },
+            "character_type": {
+              "description": "Character or creature classification.",
+              "values": {
+                "alien": [
+                  "extraterrestrial"
+                ],
+                "android": [
+                  "synthetic human"
+                ],
+                "animal": [
+                  "non-human animal"
+                ],
+                "armor": [
+                  "armoured",
+                  "armored"
+                ],
+                "costume": [
+                  "outfit",
+                  "clothing design"
+                ],
+                "creature clothing": [
+                  "creature costume",
+                  "creature outfit"
+                ],
+                "full body": [
+                  "full-body",
+                  "whole body"
+                ],
+                "human": [
+                  "person"
+                ],
+                "humanoid": [
+                  "human-like"
+                ],
+                "man": [
+                  "adult male"
+                ],
+                "mascot": [
+                  "brand character"
+                ],
+                "monster": [
+                  "beast"
+                ],
+                "portrait": [
+                  "headshot",
+                  "face"
+                ],
+                "robot": [
+                  "machine character"
+                ],
+                "uniform": [
+                  "uniform clothing",
+                  "uniformed"
+                ],
+                "woman": [
+                  "adult female"
+                ]
+              }
+            },
+            "material": {
+              "description": "Materials visible or implied.",
+              "values": {
+                "ceramic": [
+                  "porcelain",
+                  "tile"
+                ],
+                "concrete": [
+                  "cement"
+                ],
+                "fabric": [
+                  "cloth",
+                  "textile"
+                ],
+                "foliage": [
+                  "leaves",
+                  "plants"
+                ],
+                "fur": [
+                  "hair",
+                  "pelt"
+                ],
+                "glass": [
+                  "transparent glass"
+                ],
+                "liquid": [
+                  "fluid",
+                  "water"
+                ],
+                "metal": [
+                  "steel",
+                  "aluminum",
+                  "aluminium",
+                  "metallic"
+                ],
+                "plastic": [
+                  "polymer"
+                ],
+                "scales": [
+                  "scaled skin"
+                ],
+                "silver": [
+                  "silver metal"
+                ],
+                "skin": [
+                  "flesh"
+                ],
+                "smoke": [
+                  "mist",
+                  "fog"
+                ],
+                "stone": [
+                  "rock",
+                  "masonry"
+                ],
+                "wood": [
+                  "timber"
+                ]
+              }
+            },
+            "surface_quality": {
+              "description": "Surface, texture, and material qualities.",
+              "values": {
+                "glossy": [
+                  "shiny",
+                  "polished"
+                ],
+                "hard": [
+                  "rigid"
+                ],
+                "matte": [
+                  "non-reflective"
+                ],
+                "reflective": [
+                  "mirror-like",
+                  "specular"
+                ],
+                "rough": [
+                  "coarse"
+                ],
+                "seamless texture": [
+                  "tileable",
+                  "repeatable texture"
+                ],
+                "smooth": [
+                  "sleek"
+                ],
+                "soft": [
+                  "plush"
+                ],
+                "translucent": [
+                  "semi-transparent"
+                ],
+                "transparent": [
+                  "see-through"
+                ],
+                "weathered": [
+                  "aged",
+                  "eroded"
+                ],
+                "worn": [
+                  "used",
+                  "distressed"
+                ]
+              }
+            },
+            "style": {
+              "description": "Aesthetic language or visual style.",
+              "values": {
+                "abstract": [
+                  "abstraction",
+                  "abstract art"
+                ],
+                "augmented reality": [
+                  "ar"
+                ],
+                "anime": [
+                  "anime style",
+                  "anime art"
+                ],
+                "brutalist": [
+                  "brutalism"
+                ],
+                "cute": [
+                  "adorable",
+                  "kawaii"
+                ],
+                "cyber reality": [
+                  "cyber-reality"
+                ],
+                "cyberpunk": [
+                  "cyber punk"
+                ],
+                "fantasy": [
+                  "fantastical",
+                  "fantasy art"
+                ],
+                "futuristic": [
+                  "future",
+                  "future-facing"
+                ],
+                "glitch": [
+                  "glitched",
+                  "datamosh"
+                ],
+                "high-tech": [
+                  "hi-tech",
+                  "advanced technology"
+                ],
+                "holographic": [
+                  "hologram",
+                  "holography"
+                ],
+                "horror": [
+                  "scary",
+                  "uncanny"
+                ],
+                "industrial": [
+                  "machine-like",
+                  "factory-like"
+                ],
+                "lo-fi": [
+                  "lofi",
+                  "low fidelity"
+                ],
+                "luxury": [
+                  "premium",
+                  "opulent"
+                ],
+                "maximal": [
+                  "maximalist"
+                ],
+                "minimal": [
+                  "minimalist"
+                ],
+                "n64": [
+                  "nintendo 64",
+                  "n64 aesthetic"
+                ],
+                "organic": [
+                  "biomorphic",
+                  "natural forms"
+                ],
+                "pixelated": [
+                  "pixel art",
+                  "low resolution",
+                  "low-res"
+                ],
+                "retrofuturist": [
+                  "retro futuristic",
+                  "retro-futurist"
+                ],
+                "simulation": [
+                  "simulated",
+                  "simulacrum"
+                ],
+                "game-like": [
+                  "game like",
+                  "game aesthetic"
+                ],
+                "sci-fi": [
+                  "sci fi",
+                  "scifi",
+                  "science fiction"
+                ],
+                "sculptural": [
+                  "sculptural form",
+                  "sculpture-like"
+                ],
+                "stylized": [
+                  "stylised",
+                  "stylized art"
+                ],
+                "surreal": [
+                  "dreamlike",
+                  "uncanny"
+                ],
+                "synthetic": [
+                  "artificial",
+                  "digital synthetic"
+                ],
+                "virtual reality": [
+                  "vr"
+                ]
+              }
+            },
+            "lighting": {
+              "description": "Lighting condition or treatment.",
+              "values": {
+                "backlit": [
+                  "back light",
+                  "backlighting"
+                ],
+                "cool lighting": [
+                  "blue lighting",
+                  "cold lighting"
+                ],
+                "bright lighting": [
+                  "bright",
+                  "brightly lit"
+                ],
+                "dramatic lighting": [
+                  "theatrical lighting",
+                  "dramatic"
+                ],
+                "even lighting": [
+                  "even",
+                  "evenly lit"
+                ],
+                "hard lighting": [
+                  "harsh lighting"
+                ],
+                "high key": [
+                  "high-key lighting",
+                  "high-key"
+                ],
+                "low key": [
+                  "dark lighting",
+                  "dim",
+                  "dimly lit"
+                ],
+                "glowing": [
+                  "glow",
+                  "glowing light",
+                  "glowing lighting"
+                ],
+                "night lighting": [
+                  "night",
+                  "nighttime lighting"
+                ],
+                "overcast lighting": [
+                  "overcast",
+                  "cloudy lighting"
+                ],
+                "natural light": [
+                  "daylight"
+                ],
+                "neon lighting": [
+                  "neon light",
+                  "neon-lit"
+                ],
+                "rim light": [
+                  "rim lighting",
+                  "edge light"
+                ],
+                "soft lighting": [
+                  "diffuse lighting",
+                  "diffused"
+                ],
+                "shadowed lighting": [
+                  "shadow",
+                  "shadows",
+                  "shadowy"
+                ],
+                "spotlight": [
+                  "spot lit",
+                  "spot-lit"
+                ],
+                "volumetric lighting": [
+                  "god rays",
+                  "light beams"
+                ],
+                "warm lighting": [
+                  "golden light",
+                  "orange lighting"
+                ]
+              }
+            },
+            "color": {
+              "description": "Dominant colors and palette relationships.",
+              "values": {
+                "black": [
+                  "dark black"
+                ],
+                "blue": [
+                  "azure",
+                  "light blue",
+                  "dark blue"
+                ],
+                "brown": [
+                  "tan",
+                  "beige",
+                  "light brown",
+                  "dark brown",
+                  "reddish brown"
+                ],
+                "cool palette": [
+                  "cool colors",
+                  "cool colour palette"
+                ],
+                "cyan": [
+                  "aqua",
+                  "teal"
+                ],
+                "green": [
+                  "lime",
+                  "emerald",
+                  "dark green",
+                  "light green"
+                ],
+                "grey": [
+                  "gray"
+                ],
+                "dark grey": [
+                  "dark gray"
+                ],
+                "light grey": [
+                  "light gray"
+                ],
+                "high contrast": [
+                  "contrasty"
+                ],
+                "low contrast": [
+                  "soft contrast"
+                ],
+                "monochrome": [
+                  "single color",
+                  "single colour",
+                  "black and white"
+                ],
+                "muted": [
+                  "desaturated"
+                ],
+                "orange": [
+                  "amber"
+                ],
+                "pastel": [
+                  "pastel palette"
+                ],
+                "pink": [
+                  "magenta"
+                ],
+                "purple": [
+                  "violet"
+                ],
+                "red": [
+                  "crimson"
+                ],
+                "saturated": [
+                  "vivid",
+                  "colorful"
+                ],
+                "warm palette": [
+                  "warm colors",
+                  "warm colour palette",
+                  "warm"
+                ],
+                "white": [
+                  "bright white"
+                ],
+                "yellow": [
+                  "gold",
+                  "golden"
+                ],
+                "dark palette": [
+                  "dark",
+                  "dark colored",
+                  "dark coloured"
+                ],
+                "light palette": [
+                  "light",
+                  "light colored",
+                  "light coloured"
+                ]
+              }
+            },
+            "composition": {
+              "description": "Framing, layout, and camera/compositional qualities.",
+              "values": {
+                "centered": [
+                  "central composition"
+                ],
+                "close up": [
+                  "close-up",
+                  "closeup"
+                ],
+                "cluttered": [
+                  "busy composition"
+                ],
+                "eye level": [
+                  "eye-level"
+                ],
+                "front view": [
+                  "frontal"
+                ],
+                "high angle": [
+                  "looking down"
+                ],
+                "isometric": [
+                  "axonometric"
+                ],
+                "low angle": [
+                  "looking up"
+                ],
+                "macro": [
+                  "extreme close up"
+                ],
+                "minimal composition": [
+                  "sparse composition"
+                ],
+                "negative space": [
+                  "empty space"
+                ],
+                "side view": [
+                  "profile view"
+                ],
+                "symmetrical": [
+                  "symmetric",
+                  "symmetry"
+                ],
+                "top down": [
+                  "top-down",
+                  "overhead"
+                ],
+                "wide angle": [
+                  "wide-angle"
+                ],
+                "wide shot": [
+                  "wide view",
+                  "establishing shot"
+                ]
+              }
+            },
+            "mood": {
+              "description": "Atmosphere or feeling.",
+              "values": {
+                "calm": [
+                  "peaceful"
+                ],
+                "cozy": [
+                  "cosy",
+                  "comfortable"
+                ],
+                "dreamlike": [
+                  "oneiric"
+                ],
+                "eerie": [
+                  "creepy",
+                  "unsettling"
+                ],
+                "energetic": [
+                  "dynamic"
+                ],
+                "immersive": [
+                  "absorbing"
+                ],
+                "luxurious": [
+                  "lavish"
+                ],
+                "melancholic": [
+                  "sad",
+                  "wistful"
+                ],
+                "mysterious": [
+                  "enigmatic"
+                ],
+                "ominous": [
+                  "foreboding"
+                ],
+                "playful": [
+                  "fun"
+                ],
+                "sterile": [
+                  "clinical"
+                ],
+                "tense": [
+                  "suspenseful"
+                ]
+              }
+            },
+            "era": {
+              "description": "Temporal feel or period reference.",
+              "values": {
+                "ancient": [
+                  "antique"
+                ],
+                "contemporary": [
+                  "current"
+                ],
+                "futuristic": [
+                  "future"
+                ],
+                "medieval": [
+                  "middle ages"
+                ],
+                "modern": [
+                  "modernist"
+                ],
+                "near future": [
+                  "near-future"
+                ],
+                "post-apocalyptic": [
+                  "post apocalyptic",
+                  "after the collapse"
+                ],
+                "retrofuturist": [
+                  "retro future",
+                  "retro-future"
+                ],
+                "timeless": [
+                  "atemporal"
+                ]
+              }
+            },
+            "notable_object": {
+              "description": "Specific visible objects or scene elements worth searching for.",
+              "values": {
+                "background": [
+                  "backdrop"
+                ],
+                "button": [
+                  "buttons",
+                  "ui button"
+                ],
+                "equalizer": [
+                  "audio equalizer"
+                ],
+                "eye": [
+                  "eyes"
+                ],
+                "floor": [
+                  "flooring"
+                ],
+                "flower": [
+                  "flowers"
+                ],
+                "light fixture": [
+                  "lights",
+                  "lamp"
+                ],
+                "line": [
+                  "lines"
+                ],
+                "playback controls": [
+                  "media controls"
+                ],
+                "playlist": [
+                  "music playlist"
+                ],
+                "platform": [
+                  "platforms"
+                ],
+                "screen": [
+                  "display",
+                  "monitor"
+                ],
+                "shape": [
+                  "shapes"
+                ],
+                "slider": [
+                  "sliders",
+                  "ui slider"
+                ],
+                "sky": [
+                  "clouds"
+                ],
+                "slot machine": [
+                  "slots"
+                ],
+                "table": [
+                  "tables"
+                ],
+                "text": [
+                  "written text"
+                ],
+                "tree": [
+                  "trees"
+                ],
+                "wall": [
+                  "walls"
+                ],
+                "window": [
+                  "windows"
+                ],
+                "wing": [
+                  "wings"
+                ]
+              }
+            },
+            "utility": {
+              "description": "Why this item is useful to retrieve later.",
+              "values": {
+                "character reference": [
+                  "character ref"
+                ],
+                "color reference": [
+                  "palette reference",
+                  "colour reference"
+                ],
+                "composition reference": [
+                  "framing reference"
+                ],
+                "environment reference": [
+                  "environment ref"
+                ],
+                "layout reference": [
+                  "layout ref"
+                ],
+                "lighting reference": [
+                  "light reference"
+                ],
+                "material reference": [
+                  "material ref"
+                ],
+                "mood reference": [
+                  "atmosphere reference"
+                ],
+                "texture reference": [
+                  "texture ref"
+                ],
+                "UI reference": [
+                  "interface reference"
+                ]
+              }
+            }
+          }
+        },
+        "is_active": true
+      }
+    ]
+  }
+}

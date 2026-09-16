@@ -1,0 +1,351 @@
+{
+  "created_at": "2026-05-23T07:09:25.764Z",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "prompt_version": "eagle-metadata-v1:manual",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "status": "completed",
+  "source": "codex-visual-review",
+  "proposals": [
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "name": "image1-1.jpg 1920×1080",
+      "audit_score": 34,
+      "audit_issues": [
+        "below_minimum_tags",
+        "thin_tags",
+        "missing_description",
+        "blocked_or_vague_tags",
+        "normalization_candidates",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "LYZBSNBV9GRP3",
+        "name": "image1-1.jpg 1920×1080",
+        "current_tags": [
+          "Lighting and Color",
+          "Cinema"
+        ],
+        "proposed_tags": [
+          "interior",
+          "environment",
+          "render",
+          "warm lighting",
+          "wide shot",
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "low key",
+          "orange",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "safe_auto_tags": [
+          "interior",
+          "environment",
+          "render",
+          "warm lighting",
+          "wide shot"
+        ],
+        "review_tags": [
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "low key",
+          "orange",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "interior",
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "render",
+          "domain": [
+            "film",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "hallway",
+            "industrial interior"
+          ],
+          "style": [
+            "industrial",
+            "cinematic"
+          ],
+          "material": [
+            "glass",
+            "metal",
+            "stone"
+          ],
+          "surface_quality": [
+            "rough",
+            "reflective"
+          ],
+          "lighting": [
+            "warm lighting",
+            "low key"
+          ],
+          "color": [
+            "orange",
+            "brown",
+            "black",
+            "warm palette"
+          ],
+          "composition": [
+            "wide shot",
+            "symmetrical",
+            "centered",
+            "eye level"
+          ],
+          "mood": [
+            "mysterious",
+            "immersive"
+          ],
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "material reference",
+            "composition reference"
+          ],
+          "notable_object": [
+            "corridor",
+            "glass panels",
+            "metal frame"
+          ]
+        },
+        "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [
+          {
+            "tag": "Lighting and Color",
+            "action": "split",
+            "reason": "Use specific lighting and color tags instead of a combined facet label."
+          },
+          {
+            "tag": "Cinema",
+            "action": "normalize",
+            "reason": "Use film or cinematic depending on whether the tag is domain or style."
+          }
+        ],
+        "confidence": 0.88,
+        "review_needed": true,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "LYZBSNBV9GRP3",
+            "response": {
+              "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+              "primary_subject": "interior",
+              "secondary_subjects": [
+                "architecture"
+              ],
+              "content_type": "environment",
+              "medium": "render",
+              "domain": [
+                "film",
+                "worldbuilding",
+                "reference"
+              ],
+              "setting": [
+                "hallway",
+                "industrial interior"
+              ],
+              "style": [
+                "industrial",
+                "cinematic"
+              ],
+              "materials": [
+                "glass",
+                "metal",
+                "stone"
+              ],
+              "surface_quality": [
+                "rough",
+                "reflective"
+              ],
+              "lighting": [
+                "warm lighting",
+                "low key"
+              ],
+              "color": [
+                "orange",
+                "brown",
+                "black",
+                "warm palette"
+              ],
+              "composition": [
+                "wide shot",
+                "symmetrical",
+                "centered",
+                "eye level"
+              ],
+              "mood": [
+                "mysterious",
+                "immersive"
+              ],
+              "utility": [
+                "environment reference",
+                "lighting reference",
+                "material reference",
+                "composition reference"
+              ],
+              "notable_objects": [
+                "corridor",
+                "glass panels",
+                "metal frame"
+              ],
+              "search_tags": [
+                "interior",
+                "industrial interior",
+                "hallway",
+                "architecture",
+                "environment",
+                "render",
+                "glass",
+                "metal",
+                "stone",
+                "rough",
+                "warm lighting",
+                "low key",
+                "orange",
+                "wide shot",
+                "symmetrical",
+                "mysterious",
+                "environment reference"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "Lighting and Color",
+                  "action": "split",
+                  "reason": "Use specific lighting and color tags instead of a combined facet label."
+                },
+                {
+                  "tag": "Cinema",
+                  "action": "normalize",
+                  "reason": "Use film or cinematic depending on whether the tag is domain or style."
+                }
+              ],
+              "confidence": 0.88,
+              "review_needed": true,
+              "metadata_source": "codex:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+          "primary_subject": "interior",
+          "secondary_subjects": [
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "render",
+          "domain": [
+            "film",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "hallway",
+            "industrial interior"
+          ],
+          "style": [
+            "industrial",
+            "cinematic"
+          ],
+          "materials": [
+            "glass",
+            "metal",
+            "stone"
+          ],
+          "surface_quality": [
+            "rough",
+            "reflective"
+          ],
+          "lighting": [
+            "warm lighting",
+            "low key"
+          ],
+          "color": [
+            "orange",
+            "brown",
+            "black",
+            "warm palette"
+          ],
+          "composition": [
+            "wide shot",
+            "symmetrical",
+            "centered",
+            "eye level"
+          ],
+          "mood": [
+            "mysterious",
+            "immersive"
+          ],
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "material reference",
+            "composition reference"
+          ],
+          "notable_objects": [
+            "corridor",
+            "glass panels",
+            "metal frame"
+          ],
+          "search_tags": [
+            "interior",
+            "industrial interior",
+            "hallway",
+            "architecture",
+            "environment",
+            "render",
+            "glass",
+            "metal",
+            "stone",
+            "rough",
+            "warm lighting",
+            "low key",
+            "orange",
+            "wide shot",
+            "symmetrical",
+            "mysterious",
+            "environment reference"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "Lighting and Color",
+              "action": "split",
+              "reason": "Use specific lighting and color tags instead of a combined facet label."
+            },
+            {
+              "tag": "Cinema",
+              "action": "normalize",
+              "reason": "Use film or cinematic depending on whether the tag is domain or style."
+            }
+          ],
+          "confidence": 0.88,
+          "review_needed": true,
+          "metadata_source": "codex:eagle-kit"
+        }
+      }
+    }
+  ]
+}

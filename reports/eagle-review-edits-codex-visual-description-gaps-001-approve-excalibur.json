@@ -1,0 +1,40 @@
+{
+  "edits": [
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "status": "approved",
+      "safe_auto_tags": [
+        "environment",
+        "character",
+        "screenshot",
+        "film",
+        "worldbuilding",
+        "forest",
+        "nature",
+        "outdoor",
+        "fantasy",
+        "organic",
+        "foliage",
+        "stone",
+        "natural light",
+        "low key",
+        "dramatic lighting",
+        "green",
+        "dark palette",
+        "wide shot",
+        "centered",
+        "mysterious",
+        "dreamlike",
+        "environment reference",
+        "mood reference",
+        "composition reference",
+        "sword"
+      ],
+      "review_tags": [],
+      "blocked_tags": [],
+      "review_needed": false,
+      "description": "A fantasy film still in a dense green forest, with a human figure resting on moss beside an upright sword under low natural light.",
+      "note": "Promote sword after visual confirmation and taxonomy mapping; trim lower-value tags to stay within the 25-tag maximum."
+    }
+  ]
+}

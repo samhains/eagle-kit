@@ -1,0 +1,155 @@
+{
+  "source": "codex-visual-review",
+  "batch": "codex-visual-batch-002",
+  "notes": "Three no-write visual observations for weak audited items with local image files. These are proposal inputs only.",
+  "observations": [
+    {
+      "eagle_id": "LO2401K90EJ0U",
+      "response": {
+        "description": "A glossy blue and green abstract 3D render with radial kaleidoscopic symmetry, transparent tube-like forms, and a centered circular core.",
+        "primary_subject": "object",
+        "secondary_subjects": ["graphic"],
+        "content_type": "object",
+        "medium": "render",
+        "domain": ["moodboard", "worldbuilding", "reference"],
+        "setting": ["virtual environment"],
+        "style": ["abstract", "sculptural", "synthetic", "futuristic"],
+        "materials": ["glass", "plastic"],
+        "surface_quality": ["glossy", "transparent", "reflective", "smooth"],
+        "lighting": ["bright lighting", "cool lighting", "glowing"],
+        "color": ["blue", "green", "cyan", "cool palette", "saturated"],
+        "composition": ["symmetrical", "centered", "close up"],
+        "mood": ["immersive", "dreamlike"],
+        "utility": ["texture reference", "material reference", "color reference", "composition reference"],
+        "notable_objects": ["shape"],
+        "search_tags": [
+          "render",
+          "abstract",
+          "blue",
+          "green",
+          "symmetrical",
+          "centered",
+          "glossy",
+          "transparent",
+          "glass",
+          "cool palette",
+          "texture reference",
+          "material reference",
+          "composition reference",
+          "sculptural",
+          "futuristic"
+        ],
+        "cleanup_suggestions": [
+          {
+            "tag": "Textural",
+            "action": "normalize",
+            "reason": "The visible surface qualities are better captured by transparent, glossy, reflective, and texture reference."
+          }
+        ],
+        "confidence": 0.92,
+        "review_needed": false,
+        "metadata_source": "codex-visual:eagle-kit"
+      }
+    },
+    {
+      "eagle_id": "LO2401K91TM2F",
+      "response": {
+        "description": "A photo of a fashion runway inside a reflective tunnel-like interior, with an audience seated along both sides and saturated city-light graphics wrapping the walls and floor.",
+        "primary_subject": "interior",
+        "secondary_subjects": ["installation", "architecture"],
+        "content_type": "environment",
+        "medium": "photo",
+        "domain": ["fashion", "production design", "architecture", "moodboard"],
+        "setting": ["commercial interior", "indoor"],
+        "style": ["futuristic", "high-tech", "immersive", "luxury"],
+        "materials": ["glass", "metal"],
+        "surface_quality": ["glossy", "reflective", "smooth"],
+        "lighting": ["neon lighting", "dramatic lighting", "cool lighting", "bright lighting"],
+        "color": ["cyan", "blue", "green", "orange", "high contrast", "saturated"],
+        "composition": ["wide shot", "symmetrical", "centered", "eye level"],
+        "mood": ["immersive", "energetic", "luxurious"],
+        "utility": ["environment reference", "lighting reference", "composition reference", "mood reference"],
+        "notable_objects": ["floor", "screen", "light fixture"],
+        "search_tags": [
+          "interior",
+          "photo",
+          "fashion",
+          "commercial interior",
+          "wide shot",
+          "symmetrical",
+          "neon lighting",
+          "reflective",
+          "glossy",
+          "futuristic",
+          "immersive",
+          "cyan",
+          "blue",
+          "green",
+          "high contrast",
+          "environment reference",
+          "lighting reference",
+          "composition reference",
+          "runway"
+        ],
+        "cleanup_suggestions": [
+          {
+            "tag": "Interiors",
+            "action": "normalize",
+            "reason": "Use the plain singular tag interior plus commercial interior for the specific setting."
+          }
+        ],
+        "confidence": 0.93,
+        "review_needed": true,
+        "metadata_source": "codex-visual:eagle-kit"
+      }
+    },
+    {
+      "eagle_id": "LO2401K9BHO4N",
+      "response": {
+        "description": "A studio product photo of a transparent plastic robot action figure with visible internal parts, colored armor panels, and a centered full-body front view.",
+        "primary_subject": "object",
+        "secondary_subjects": ["character", "robot"],
+        "content_type": "object",
+        "medium": "photo",
+        "domain": ["product design", "reference", "worldbuilding"],
+        "setting": ["indoor"],
+        "style": ["sci-fi", "high-tech", "sculptural"],
+        "materials": ["plastic", "metal"],
+        "surface_quality": ["transparent", "glossy", "hard", "smooth"],
+        "lighting": ["bright lighting", "even lighting", "soft lighting"],
+        "color": ["grey", "yellow", "red", "blue"],
+        "composition": ["front view", "centered", "eye level"],
+        "character_type": ["robot", "armor", "full body"],
+        "utility": ["character reference", "material reference"],
+        "notable_objects": ["shell"],
+        "search_tags": [
+          "object",
+          "robot",
+          "photo",
+          "transparent",
+          "plastic",
+          "glossy",
+          "front view",
+          "centered",
+          "full body",
+          "armor",
+          "sci-fi",
+          "product design",
+          "material reference",
+          "character reference",
+          "bright lighting"
+        ],
+        "cleanup_suggestions": [
+          {
+            "tag": "Sculptural",
+            "action": "normalize",
+            "reason": "Keep sculptural as a style/form facet, but pair it with object, robot, plastic, and transparent for search."
+          }
+        ],
+        "confidence": 0.91,
+        "review_needed": false,
+        "metadata_source": "codex-visual:eagle-kit"
+      }
+    }
+  ]
+}

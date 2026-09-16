@@ -1,0 +1,23 @@
+{
+  "name": "eagle-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "eagle-kit": "bin/eagle-kit.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/eagle-kit.js",
+    "preflight": "npm run check && npm test && npm run schema:check && npm run proposal:execution-plan && npm run status:write && npm run audit:bundle",
+    "doctor": "node bin/eagle-kit.js doctor --timeout-ms 1500",
+    "status": "node bin/eagle-kit.js status --timeout-ms 1500",
+    "status:write": "node bin/eagle-kit.js status --out reports/eagle-workflow-status-current.json --markdown-out reports/eagle-workflow-status-current.md --timeout-ms 1500",
+    "proposal:execution-plan": "node bin/eagle-kit.js proposal-execution-plan --optional --out reports/eagle-proposal-execution-plan-current.json --markdown-out reports/eagle-proposal-execution-plan-current.md",
+    "audit:bundle": "node bin/eagle-kit.js audit-bundle --out reports/eagle-audit-bundle-current.json --markdown-out reports/eagle-audit-bundle-current.md --timeout-ms 1500",
+    "schema:check": "node bin/eagle-kit.js schema-apply"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,2306 @@
+{
+  "generated_at": "2026-05-26T01:31:38.320Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "suggested_review_only": true,
+  "source_cleanup_plan_generated_at": "2026-05-26T01:31:28.414Z",
+  "source_cleanup_apply_generated_at": "2026-05-26T01:31:34.424Z",
+  "summary": {
+    "planned_count": 100,
+    "skipped_count": 0,
+    "before_tag_total": 732,
+    "after_tag_total": 739,
+    "net_tag_change": 7,
+    "average_before_tags": 7.32,
+    "average_after_tags": 7.39,
+    "add_tag_count": 317,
+    "remove_tag_count": 303,
+    "warnings_count": 8,
+    "blocker_count": 1,
+    "review_warning_count": 7
+  },
+  "top_added_tags": [
+    {
+      "tag": "creature",
+      "count": 47
+    },
+    {
+      "tag": "creature clothing",
+      "count": 47
+    },
+    {
+      "tag": "fashion",
+      "count": 47
+    },
+    {
+      "tag": "dark palette",
+      "count": 29
+    },
+    {
+      "tag": "texture",
+      "count": 17
+    },
+    {
+      "tag": "character",
+      "count": 9
+    },
+    {
+      "tag": "foliage",
+      "count": 7
+    },
+    {
+      "tag": "brown",
+      "count": 6
+    },
+    {
+      "tag": "even lighting",
+      "count": 6
+    },
+    {
+      "tag": "shape",
+      "count": 6
+    },
+    {
+      "tag": "soft lighting",
+      "count": 6
+    },
+    {
+      "tag": "bright lighting",
+      "count": 5
+    },
+    {
+      "tag": "flower",
+      "count": 5
+    },
+    {
+      "tag": "video game",
+      "count": 5
+    },
+    {
+      "tag": "dark grey",
+      "count": 4
+    },
+    {
+      "tag": "dramatic lighting",
+      "count": 4
+    },
+    {
+      "tag": "green",
+      "count": 4
+    },
+    {
+      "tag": "grey",
+      "count": 4
+    },
+    {
+      "tag": "human",
+      "count": 4
+    },
+    {
+      "tag": "low key",
+      "count": 4
+    },
+    {
+      "tag": "production design",
+      "count": 4
+    },
+    {
+      "tag": "film",
+      "count": 3
+    },
+    {
+      "tag": "pattern",
+      "count": 3
+    },
+    {
+      "tag": "screenshot",
+      "count": 3
+    },
+    {
+      "tag": "yellow",
+      "count": 3
+    }
+  ],
+  "top_removed_tags": [
+    {
+      "tag": "Creature/Clothing",
+      "count": 47
+    },
+    {
+      "tag": "light",
+      "count": 30
+    },
+    {
+      "tag": "dark",
+      "count": 29
+    },
+    {
+      "tag": "Lighting and Color",
+      "count": 14
+    },
+    {
+      "tag": "Textural",
+      "count": 14
+    },
+    {
+      "tag": "artwork",
+      "count": 9
+    },
+    {
+      "tag": "Color",
+      "count": 9
+    },
+    {
+      "tag": "figures",
+      "count": 7
+    },
+    {
+      "tag": "leaves",
+      "count": 7
+    },
+    {
+      "tag": "surface",
+      "count": 7
+    },
+    {
+      "tag": "diffused",
+      "count": 6
+    },
+    {
+      "tag": "even",
+      "count": 6
+    },
+    {
+      "tag": "shapes",
+      "count": 6
+    },
+    {
+      "tag": "flowers",
+      "count": 5
+    },
+    {
+      "tag": "bright",
+      "count": 4
+    },
+    {
+      "tag": "cool",
+      "count": 4
+    },
+    {
+      "tag": "dark gray",
+      "count": 4
+    },
+    {
+      "tag": "dramatic",
+      "count": 4
+    },
+    {
+      "tag": "gray",
+      "count": 4
+    },
+    {
+      "tag": "person",
+      "count": 4
+    },
+    {
+      "tag": "Set Design",
+      "count": 4
+    },
+    {
+      "tag": "Video game graphic design",
+      "count": 4
+    },
+    {
+      "tag": "Cinema",
+      "count": 3
+    },
+    {
+      "tag": "dark green",
+      "count": 3
+    },
+    {
+      "tag": "dim",
+      "count": 3
+    }
+  ],
+  "operation_groups": [
+    {
+      "action": "review_compound_or_prefixed_tag",
+      "raw_tag": "Creature/Clothing",
+      "decision": "edit",
+      "add_tags": [
+        "creature clothing",
+        "creature",
+        "fashion"
+      ],
+      "remove_tags": [
+        "Creature/Clothing"
+      ],
+      "operation_count": 47,
+      "item_ids": [
+        "LXL457SKZMY25",
+        "LO24RLS7EY59G",
+        "LO24RLS7YRYBG",
+        "LO24RLS7PJ4AY",
+        "LO24RLS7HRF50",
+        "LO24RLS74SU9M",
+        "LO24RLS7T4YWP",
+        "LO24RLS7ILAS0",
+        "LO24RLS7DGGOQ",
+        "LO24RLS7IYTOI",
+        "LO24RLS74G7MK",
+        "LO24RLS7OC81F",
+        "LO24RLS7HTC98",
+        "LO24RLS75BNR7",
+        "LO24RLS7309Q2",
+        "LO24RLS7UMH11",
+        "LO24RLS7W2D3G",
+        "LO24RLS79S3KD",
+        "LO24RLS7TEKNL",
+        "LO24RLS7HQE2X",
+        "LO24RLS7X0PGM",
+        "LO24RLS7YT8JK",
+        "LO24RLS7Z57JD",
+        "LO24RLS7SKJZM",
+        "LO24RLS7UPGMN",
+        "LO24RLS7TUNW8",
+        "LO24RLS75W7PN",
+        "LO24RLS7C6BTA",
+        "LO24RLS73CY6W",
+        "LO24RLS7CQJ73",
+        "LO24RLS7PWH23",
+        "LO24RLS7YL886",
+        "LO24RLS71VBVX",
+        "LO24RLS8ZP3IN",
+        "LO25ILXF4POK7",
+        "LO25ILXF94KPI",
+        "LO24RLS7E8468",
+        "LO25ILXFP72WO",
+        "LO24RLS7162NS",
+        "LO24RLS7SKCN8",
+        "LO25ILXFQ06PF",
+        "LO24RLS7R3ES1",
+        "LO24RLS7UF77O",
+        "LO24RLS7Y49BR",
+        "LO24RLS704JE9",
+        "LO24RLS7AWQ5D",
+        "LXL457SKJB569"
+      ],
+      "item_count": 47
+    },
+    {
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "light",
+      "decision": "approve",
+      "add_tags": [],
+      "remove_tags": [
+        "light"
+      ],
+      "operation_count": 30,
+      "item_ids": [
+        "MFJ52UXLORJCP",
+        "LYQYN4ZVO35PV",
+        "LYLDGA14X0U9U",
+        "LVGJYUPK6SA9O",
+        "LYQY00DFCVE7E",
+        "LYQY00DFW3WQ1",
+        "LO26QEE4PXJEO",
+        "LO26QEE55E78U",
+        "LYQY00DFERXXY",
+        "LYQY00DFW7K1B",
+        "LO24LIYACFQ79",
+        "LYLDGA14KS6EK",
+        "LYQYN4ZVKI6ET",
+        "LO252WHH7MH9E",
+        "LYLDGA14A8AME",
+        "LO273IB3VKDZN",
+        "LO257X8RDT6JL",
+        "LYGYGYN8XN9E5",
+        "LZOOROF0J0271",
+        "LO257X8QYCZ6B",
+        "LYGYGYN8Z8U2R",
+        "LYFXZLVS7E0DQ",
+        "LO273IB3YWWU7",
+        "LO282XEQP7DIR",
+        "LO281YATB2DK2",
+        "LO24N121WBKQS",
+        "LO2401KAK1GH8",
+        "LO24LIYAKVSZO",
+        "LO24N1214RF20",
+        "LO2401K98MPJ4"
+      ],
+      "item_count": 30
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "dark",
+      "decision": "approve",
+      "add_tags": [
+        "dark palette"
+      ],
+      "remove_tags": [
+        "dark"
+      ],
+      "operation_count": 29,
+      "item_ids": [
+        "MFJ52UXLORJCP",
+        "LYQYN4ZVO35PV",
+        "LYLDGA14X0U9U",
+        "LVGJYUPK6SA9O",
+        "LYQY00DFCVE7E",
+        "LO26QEE4PXJEO",
+        "LO26QEE55E78U",
+        "LYQY00DFERXXY",
+        "LYQY00DFW7K1B",
+        "LO24LIYACFQ79",
+        "LYLDGA14KS6EK",
+        "LYQYN4ZVKI6ET",
+        "LO252WHH7MH9E",
+        "LO257X8RDT6JL",
+        "LYGYGYN8XN9E5",
+        "LZOOROF0J0271",
+        "LO257X8QYCZ6B",
+        "LYFXZLVS7E0DQ",
+        "LO273IB3WT1AP",
+        "LO273IB3YWWU7",
+        "LO282XEQP7DIR",
+        "LO281YATB2DK2",
+        "LO24N121WBKQS",
+        "LO2401KAK1GH8",
+        "LYQY00DFHHGSK",
+        "LO24LIYAKVSZO",
+        "LO24N1214RF20",
+        "LXL457SKJB569",
+        "LO2401K98MPJ4"
+      ],
+      "item_count": 29
+    },
+    {
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "Lighting and Color",
+      "decision": "approve",
+      "add_tags": [],
+      "remove_tags": [
+        "Lighting and Color"
+      ],
+      "operation_count": 14,
+      "item_ids": [
+        "LO24RLS7EY59G",
+        "LYZBSNBV9GRP3",
+        "LVGLDN8Q3N3MJ",
+        "LO24N121UH86I",
+        "LO2401K9EALUS",
+        "LX2N7E00FGGEU",
+        "LO257X8RDT6JL",
+        "LO257X8QYCZ6B",
+        "LO282XEQP7DIR",
+        "LO281YATB2DK2",
+        "LO24N121WBKQS",
+        "LO257X8RNLF4F",
+        "LO24LIYAKVSZO",
+        "LO24N1214RF20"
+      ],
+      "item_count": 14
+    },
+    {
+      "action": "replace_blocked_with_canonical",
+      "raw_tag": "Textural",
+      "decision": "approve",
+      "add_tags": [
+        "texture"
+      ],
+      "remove_tags": [
+        "Textural"
+      ],
+      "operation_count": 13,
+      "item_ids": [
+        "LXL457SKZMY25",
+        "LO26QEE4PXJEO",
+        "LO26QEE55E78U",
+        "LVGLDN8Q3N3MJ",
+        "LO2401K946A0L",
+        "LO2401K9TV0GS",
+        "LO2401K9EALUS",
+        "LO26RS2J5CFFY",
+        "LX2N7E00FGGEU",
+        "LZOOROF0J0271",
+        "LO2401KAK1GH8",
+        "LXL457SKJB569",
+        "LO2401K98MPJ4"
+      ],
+      "item_count": 13
+    },
+    {
+      "action": "review_remove_generic_tag",
+      "raw_tag": "artwork",
+      "decision": "approve",
+      "add_tags": [],
+      "remove_tags": [
+        "artwork"
+      ],
+      "operation_count": 9,
+      "item_ids": [
+        "MFJ52UXLORJCP",
+        "LYLDGA14X0U9U",
+        "LYLDY24SSPLLI",
+        "LO2401K946A0L",
+        "LO2401K9TV0GS",
+        "LYLDGA14KS6EK",
+        "LYLDGA14A8AME",
+        "LO273IB3YWWU7",
+        "LYLDY24S8PDI1"
+      ],
+      "item_count": 9
+    },
+    {
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "Color",
+      "decision": "approve",
+      "add_tags": [],
+      "remove_tags": [
+        "Color"
+      ],
+      "operation_count": 8,
+      "item_ids": [
+        "LYQYN4ZVO35PV",
+        "LYQY00DFCVE7E",
+        "LYQY00DFW3WQ1",
+        "LYQY00DFERXXY",
+        "LYQY00DFW7K1B",
+        "LYQYN4ZVKI6ET",
+        "LYQY00DFS8P0H",
+        "LYQY00DFHHGSK"
+      ],
+      "item_count": 8
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "figures",
+      "decision": "approve",
+      "add_tags": [
+        "character"
+      ],
+      "remove_tags": [
+        "figures"
+      ],
+      "operation_count": 7,
+      "item_ids": [
+        "MFJ52UXLORJCP",
+        "LYQY00DFCVE7E",
+        "LYQY00DFERXXY",
+        "LO2401K946A0L",
+        "LO257X8QYCZ6B",
+        "LO273IB3WT1AP",
+        "LO24N1214RF20"
+      ],
+      "item_count": 7
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "leaves",
+      "decision": "approve",
+      "add_tags": [
+        "foliage"
+      ],
+      "remove_tags": [
+        "leaves"
+      ],
+      "operation_count": 7,
+      "item_ids": [
+        "LYLDGA14X0U9U",
+        "LYLDY24SSPLLI",
+        "LYLDGA14KS6EK",
+        "LO26RS2J5CFFY",
+        "LYGYGYN8XN9E5",
+        "LYGYGYN8Z8U2R",
+        "LYLDY24S8PDI1"
+      ],
+      "item_count": 7
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "surface",
+      "decision": "approve",
+      "add_tags": [
+        "texture"
+      ],
+      "remove_tags": [
+        "surface"
+      ],
+      "operation_count": 7,
+      "item_ids": [
+        "LYQY00DFW7K1B",
+        "LO2401K9TV0GS",
+        "LO26RS2J5CFFY",
+        "LO257X8RDT6JL",
+        "LYFXZLVS7E0DQ",
+        "LYFXYPW5LOT7B",
+        "LO2401K98MPJ4"
+      ],
+      "item_count": 7
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "even",
+      "decision": "approve",
+      "add_tags": [
+        "even lighting"
+      ],
+      "remove_tags": [
+        "even"
+      ],
+      "operation_count": 6,
+      "item_ids": [
+        "MFJ52UXLORJCP",
+        "LYLDGA14X0U9U",
+        "LYLDGA14KS6EK",
+        "LZOOROF0J0271",
+        "LYFXYPW5LOT7B",
+        "LYLDY24S8PDI1"
+      ],
+      "item_count": 6
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "shapes",
+      "decision": "approve",
+      "add_tags": [
+        "shape"
+      ],
+      "remove_tags": [
+        "shapes"
+      ],
+      "operation_count": 6,
+      "item_ids": [
+        "MFJ52UXLORJCP",
+        "LYQY00DFCVE7E",
+        "LO26QEE4PXJEO",
+        "LVGLDN8Q3N3MJ",
+        "LYQY00DFW7K1B",
+        "LO2401K946A0L"
+      ],
+      "item_count": 6
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "diffused",
+      "decision": "approve",
+      "add_tags": [
+        "soft lighting"
+      ],
+      "remove_tags": [
+        "diffused"
+      ],
+      "operation_count": 6,
+      "item_ids": [
+        "LYQY00DFCVE7E",
+        "LYQY00DFW3WQ1",
+        "LYQY00DFW7K1B",
+        "LO2401K946A0L",
+        "LYLDGA14A8AME",
+        "LO2401K98MPJ4"
+      ],
+      "item_count": 6
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "flowers",
+      "decision": "approve",
+      "add_tags": [
+        "flower"
+      ],
+      "remove_tags": [
+        "flowers"
+      ],
+      "operation_count": 5,
+      "item_ids": [
+        "LYLDGA14KS6EK",
+        "LYLDGA14A8AME",
+        "LYGYGYN8XN9E5",
+        "LYGYGYN8Z8U2R",
+        "LYLDY24S8PDI1"
+      ],
+      "item_count": 5
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "Video game graphic design",
+      "decision": "approve",
+      "add_tags": [
+        "video game"
+      ],
+      "remove_tags": [
+        "Video game graphic design"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LO25CH0SRSG3Z",
+        "LO25CH0S7EVLQ",
+        "LO25CH0S5R60P",
+        "LO256OPOXWASU"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "person",
+      "decision": "approve",
+      "add_tags": [
+        "human"
+      ],
+      "remove_tags": [
+        "person"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LYQYN4ZVO35PV",
+        "LYQY00DFS8P0H",
+        "LYQY00DFHHGSK",
+        "LO24LIYAKVSZO"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "dramatic",
+      "decision": "approve",
+      "add_tags": [
+        "dramatic lighting"
+      ],
+      "remove_tags": [
+        "dramatic"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LVGJYUPK6SA9O",
+        "LO252WHH7MH9E",
+        "LO24N1214RF20",
+        "LXL457SKJB569"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "bright",
+      "decision": "approve",
+      "add_tags": [
+        "bright lighting"
+      ],
+      "remove_tags": [
+        "bright"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LVGJYUPK6SA9O",
+        "LYQY00DFERXXY",
+        "LO273IB3VKDZN",
+        "LO282XEQP7DIR"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "gray",
+      "decision": "approve",
+      "add_tags": [
+        "grey"
+      ],
+      "remove_tags": [
+        "gray"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LO26QEE55E78U",
+        "LO2401K9TV0GS",
+        "LX2N7E00FGGEU",
+        "LWONN91C5B4H0"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "dark gray",
+      "decision": "approve",
+      "add_tags": [
+        "dark grey"
+      ],
+      "remove_tags": [
+        "dark gray"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LVGLDN8Q3N3MJ",
+        "LO26RS2J5CFFY",
+        "LYGYGYN8Z8U2R",
+        "LWONN91C5B4H0"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "Set Design",
+      "decision": "approve",
+      "add_tags": [
+        "production design"
+      ],
+      "remove_tags": [
+        "Set Design"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LO24N121UH86I",
+        "LO24N121WBKQS",
+        "LO24LIYAKVSZO",
+        "LO24N1214RF20"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "cool",
+      "decision": "approve",
+      "add_tags": [],
+      "remove_tags": [
+        "cool"
+      ],
+      "operation_count": 4,
+      "item_ids": [
+        "LO24N121UH86I",
+        "LO24LIYACFQ79",
+        "LO273IB3VKDZN",
+        "LO273IB3WT1AP"
+      ],
+      "item_count": 4
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "Cinema",
+      "decision": "approve",
+      "add_tags": [
+        "film"
+      ],
+      "remove_tags": [
+        "Cinema"
+      ],
+      "operation_count": 3,
+      "item_ids": [
+        "LYZBSNBV9GRP3",
+        "LO24LIYACFQ79",
+        "LO24LIYAKVSZO"
+      ],
+      "item_count": 3
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "dark green",
+      "decision": "approve",
+      "add_tags": [
+        "green"
+      ],
+      "remove_tags": [
+        "dark green"
+      ],
+      "operation_count": 3,
+      "item_ids": [
+        "LYLDY24SSPLLI",
+        "LYFXYPW5LOT7B",
+        "LYLDY24S8PDI1"
+      ],
+      "item_count": 3
+    },
+    {
+      "action": "replace_with_canonical",
+      "raw_tag": "dim",
+      "decision": "approve",
+      "add_tags": [
+        "low key"
+      ],
+      "remove_tags": [
+        "dim"
+      ],
+      "operation_count": 3,
+      "item_ids": [
+        "LO24LIYACFQ79",
+        "LYQYN4ZVKI6ET",
+        "LO273IB3YWWU7"
+      ],
+      "item_count": 3
+    }
+  ],
+  "highest_churn_items": [
+    {
+      "eagle_id": "LVGJYUPK6SA9O",
+      "before_count": 21,
+      "after_count": 19,
+      "add_count": 7,
+      "remove_count": 9,
+      "net_change": -2,
+      "before_tags": [
+        "Painting",
+        "Environments",
+        "painting",
+        "indoor",
+        "cavern",
+        "dark",
+        "contrasted",
+        "dramatic",
+        "art",
+        "romanticism",
+        "baroque",
+        "bright",
+        "deep",
+        "black",
+        "ochre",
+        "white",
+        "tunnel",
+        "light",
+        "figure",
+        "clouds",
+        "walls"
+      ],
+      "after_tags": [
+        "Painting",
+        "painting",
+        "indoor",
+        "cavern",
+        "contrasted",
+        "romanticism",
+        "baroque",
+        "deep",
+        "black",
+        "ochre",
+        "white",
+        "tunnel",
+        "environment",
+        "dark palette",
+        "dramatic lighting",
+        "bright lighting",
+        "character",
+        "sky",
+        "wall"
+      ],
+      "added_tags": [
+        "environment",
+        "dark palette",
+        "dramatic lighting",
+        "bright lighting",
+        "character",
+        "sky",
+        "wall"
+      ],
+      "removed_tags": [
+        "Environments",
+        "dark",
+        "dramatic",
+        "art",
+        "bright",
+        "light",
+        "figure",
+        "clouds",
+        "walls"
+      ]
+    },
+    {
+      "eagle_id": "LO24LIYAKVSZO",
+      "before_count": 16,
+      "after_count": 14,
+      "add_count": 6,
+      "remove_count": 8,
+      "net_change": -2,
+      "before_tags": [
+        "Cinema",
+        "Lighting and Color",
+        "Set Design",
+        "film_still",
+        "outdoor",
+        "night",
+        "dark",
+        "green",
+        "blue",
+        "light",
+        "person",
+        "garment",
+        "bridge",
+        "wall",
+        "chain",
+        "foliage"
+      ],
+      "after_tags": [
+        "outdoor",
+        "green",
+        "blue",
+        "garment",
+        "bridge",
+        "wall",
+        "chain",
+        "foliage",
+        "film",
+        "production design",
+        "screenshot",
+        "night lighting",
+        "dark palette",
+        "human"
+      ],
+      "added_tags": [
+        "film",
+        "production design",
+        "screenshot",
+        "night lighting",
+        "dark palette",
+        "human"
+      ],
+      "removed_tags": [
+        "Cinema",
+        "Lighting and Color",
+        "Set Design",
+        "film_still",
+        "night",
+        "dark",
+        "light",
+        "person"
+      ]
+    },
+    {
+      "eagle_id": "LXL457SKJB569",
+      "before_count": 14,
+      "after_count": 16,
+      "add_count": 8,
+      "remove_count": 6,
+      "net_change": 2,
+      "before_tags": [
+        "Creature/Clothing",
+        "Textural",
+        "film_still",
+        "dim space",
+        "dramatic",
+        "gothic",
+        "cinematic",
+        "reddish-brown",
+        "dark",
+        "armor suit",
+        "cat-like ears",
+        "face mask",
+        "eye slits",
+        "articulated segments"
+      ],
+      "after_tags": [
+        "dim space",
+        "gothic",
+        "cinematic",
+        "armor suit",
+        "cat-like ears",
+        "face mask",
+        "eye slits",
+        "articulated segments",
+        "creature clothing",
+        "creature",
+        "fashion",
+        "texture",
+        "screenshot",
+        "dramatic lighting",
+        "brown",
+        "dark palette"
+      ],
+      "added_tags": [
+        "creature clothing",
+        "creature",
+        "fashion",
+        "texture",
+        "screenshot",
+        "dramatic lighting",
+        "brown",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "Creature/Clothing",
+        "Textural",
+        "film_still",
+        "dramatic",
+        "reddish-brown",
+        "dark"
+      ]
+    },
+    {
+      "eagle_id": "LO24LIYACFQ79",
+      "before_count": 14,
+      "after_count": 11,
+      "add_count": 5,
+      "remove_count": 8,
+      "net_change": -3,
+      "before_tags": [
+        "Cinema",
+        "Frost World",
+        "photo",
+        "natural",
+        "dim",
+        "dark",
+        "light",
+        "cool",
+        "body of water",
+        "rocks",
+        "mountains",
+        "glowing dot",
+        "mist",
+        "fog"
+      ],
+      "after_tags": [
+        "Frost World",
+        "photo",
+        "natural",
+        "body of water",
+        "rocks",
+        "glowing dot",
+        "film",
+        "low key",
+        "dark palette",
+        "mountain",
+        "smoke"
+      ],
+      "added_tags": [
+        "film",
+        "low key",
+        "dark palette",
+        "mountain",
+        "smoke"
+      ],
+      "removed_tags": [
+        "Cinema",
+        "dim",
+        "dark",
+        "light",
+        "cool",
+        "mountains",
+        "mist",
+        "fog"
+      ]
+    },
+    {
+      "eagle_id": "LO2401K9EALUS",
+      "before_count": 17,
+      "after_count": 14,
+      "add_count": 5,
+      "remove_count": 7,
+      "net_change": -3,
+      "before_tags": [
+        "Lighting and Color",
+        "Sculptural",
+        "Textural",
+        "render",
+        "abstract",
+        "metallic",
+        "artificial",
+        "red",
+        "orange",
+        "white",
+        "dark purple",
+        "veins",
+        "patterns",
+        "bubbles",
+        "forms",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "after_tags": [
+        "Sculptural",
+        "render",
+        "abstract",
+        "red",
+        "orange",
+        "white",
+        "dark purple",
+        "veins",
+        "bubbles",
+        "forms",
+        "texture",
+        "metal",
+        "synthetic",
+        "pattern"
+      ],
+      "added_tags": [
+        "texture",
+        "metal",
+        "synthetic",
+        "pattern",
+        "abstract"
+      ],
+      "removed_tags": [
+        "Lighting and Color",
+        "Textural",
+        "metallic",
+        "artificial",
+        "patterns",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ]
+    },
+    {
+      "eagle_id": "LO24N1214RF20",
+      "before_count": 15,
+      "after_count": 13,
+      "add_count": 5,
+      "remove_count": 7,
+      "net_change": -2,
+      "before_tags": [
+        "Lighting and Color",
+        "Set Design",
+        "film_still",
+        "outdoor",
+        "red",
+        "dramatic",
+        "man",
+        "balcony",
+        "columns",
+        "figures",
+        "debris",
+        "smoke",
+        "dark",
+        "black",
+        "light"
+      ],
+      "after_tags": [
+        "outdoor",
+        "red",
+        "man",
+        "balcony",
+        "columns",
+        "debris",
+        "smoke",
+        "black",
+        "production design",
+        "screenshot",
+        "dramatic lighting",
+        "character",
+        "dark palette"
+      ],
+      "added_tags": [
+        "production design",
+        "screenshot",
+        "dramatic lighting",
+        "character",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "Lighting and Color",
+        "Set Design",
+        "film_still",
+        "dramatic",
+        "figures",
+        "dark",
+        "light"
+      ]
+    },
+    {
+      "eagle_id": "LYLDGA14KS6EK",
+      "before_count": 15,
+      "after_count": 12,
+      "add_count": 5,
+      "remove_count": 7,
+      "net_change": -3,
+      "before_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "painting",
+        "even",
+        "artwork",
+        "gold",
+        "dark",
+        "light",
+        "tree trunk",
+        "branches",
+        "foliage",
+        "flowers",
+        "stems",
+        "leaves"
+      ],
+      "after_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "painting",
+        "tree trunk",
+        "branches",
+        "foliage",
+        "stems",
+        "even lighting",
+        "yellow",
+        "dark palette",
+        "flower"
+      ],
+      "added_tags": [
+        "even lighting",
+        "yellow",
+        "dark palette",
+        "flower",
+        "foliage"
+      ],
+      "removed_tags": [
+        "even",
+        "artwork",
+        "gold",
+        "dark",
+        "light",
+        "flowers",
+        "leaves"
+      ]
+    },
+    {
+      "eagle_id": "LO2401K946A0L",
+      "before_count": 13,
+      "after_count": 12,
+      "add_count": 5,
+      "remove_count": 6,
+      "net_change": -1,
+      "before_tags": [
+        "Textural",
+        "Sculptural",
+        "artwork",
+        "abstract",
+        "diffused",
+        "sepia",
+        "charcoal",
+        "figures",
+        "shapes",
+        "background",
+        "arm",
+        "elements",
+        "lines"
+      ],
+      "after_tags": [
+        "Sculptural",
+        "abstract",
+        "sepia",
+        "charcoal",
+        "background",
+        "arm",
+        "elements",
+        "texture",
+        "soft lighting",
+        "character",
+        "shape",
+        "line"
+      ],
+      "added_tags": [
+        "texture",
+        "soft lighting",
+        "character",
+        "shape",
+        "line"
+      ],
+      "removed_tags": [
+        "Textural",
+        "artwork",
+        "diffused",
+        "figures",
+        "shapes",
+        "lines"
+      ]
+    },
+    {
+      "eagle_id": "LVGLDN8Q3N3MJ",
+      "before_count": 16,
+      "after_count": 15,
+      "add_count": 5,
+      "remove_count": 6,
+      "net_change": -1,
+      "before_tags": [
+        "Textural",
+        "Lighting and Color",
+        "illustration",
+        "stark",
+        "highlights",
+        "abstract",
+        "dark gray",
+        "black",
+        "orange",
+        "bright orange",
+        "shapes",
+        "butterfly",
+        "moth",
+        "wings",
+        "structures",
+        "outlines"
+      ],
+      "after_tags": [
+        "illustration",
+        "stark",
+        "highlights",
+        "abstract",
+        "black",
+        "orange",
+        "bright orange",
+        "butterfly",
+        "moth",
+        "outlines",
+        "texture",
+        "dark grey",
+        "shape",
+        "wing",
+        "architecture"
+      ],
+      "added_tags": [
+        "texture",
+        "dark grey",
+        "shape",
+        "wing",
+        "architecture"
+      ],
+      "removed_tags": [
+        "Textural",
+        "Lighting and Color",
+        "dark gray",
+        "shapes",
+        "wings",
+        "structures"
+      ]
+    },
+    {
+      "eagle_id": "LYGYGYN8XN9E5",
+      "before_count": 15,
+      "after_count": 14,
+      "add_count": 5,
+      "remove_count": 6,
+      "net_change": -1,
+      "before_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "graphic border",
+        "floral patterns",
+        "buds",
+        "flowers",
+        "stems",
+        "leaves",
+        "light",
+        "art nouveau",
+        "ornament",
+        "gold",
+        "brown",
+        "black",
+        "dark"
+      ],
+      "after_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "graphic border",
+        "floral patterns",
+        "buds",
+        "stems",
+        "art nouveau",
+        "brown",
+        "black",
+        "flower",
+        "foliage",
+        "pattern",
+        "yellow",
+        "dark palette"
+      ],
+      "added_tags": [
+        "flower",
+        "foliage",
+        "pattern",
+        "yellow",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "flowers",
+        "leaves",
+        "light",
+        "ornament",
+        "gold",
+        "dark"
+      ]
+    },
+    {
+      "eagle_id": "MFJ52UXLORJCP",
+      "before_count": 13,
+      "after_count": 10,
+      "add_count": 4,
+      "remove_count": 7,
+      "net_change": -3,
+      "before_tags": [
+        "illustration",
+        "artwork",
+        "even",
+        "dark",
+        "reddish",
+        "light",
+        "blue",
+        "scroll",
+        "shapes",
+        "figures",
+        "image",
+        "orb",
+        "symbols"
+      ],
+      "after_tags": [
+        "illustration",
+        "reddish",
+        "blue",
+        "scroll",
+        "orb",
+        "symbols",
+        "even lighting",
+        "dark palette",
+        "shape",
+        "character"
+      ],
+      "added_tags": [
+        "even lighting",
+        "dark palette",
+        "shape",
+        "character"
+      ],
+      "removed_tags": [
+        "artwork",
+        "even",
+        "dark",
+        "light",
+        "shapes",
+        "figures",
+        "image"
+      ]
+    },
+    {
+      "eagle_id": "LO257X8RDT6JL",
+      "before_count": 11,
+      "after_count": 9,
+      "add_count": 4,
+      "remove_count": 6,
+      "net_change": -2,
+      "before_tags": [
+        "Lighting and Color",
+        "render",
+        "indoor",
+        "dimly lit",
+        "light",
+        "green",
+        "dark",
+        "red",
+        "cat",
+        "eyes",
+        "surface"
+      ],
+      "after_tags": [
+        "render",
+        "indoor",
+        "green",
+        "red",
+        "cat",
+        "low key",
+        "dark palette",
+        "eye",
+        "texture"
+      ],
+      "added_tags": [
+        "low key",
+        "dark palette",
+        "eye",
+        "texture"
+      ],
+      "removed_tags": [
+        "Lighting and Color",
+        "dimly lit",
+        "light",
+        "dark",
+        "eyes",
+        "surface"
+      ]
+    },
+    {
+      "eagle_id": "LO26RS2J5CFFY",
+      "before_count": 13,
+      "after_count": 11,
+      "add_count": 4,
+      "remove_count": 6,
+      "net_change": -2,
+      "before_tags": [
+        "Textural",
+        "photo",
+        "outdoor",
+        "soft",
+        "abstract",
+        "light gray",
+        "dark gray",
+        "green",
+        "graffiti art",
+        "surface",
+        "vines",
+        "leaves",
+        "design"
+      ],
+      "after_tags": [
+        "photo",
+        "outdoor",
+        "soft",
+        "abstract",
+        "green",
+        "graffiti art",
+        "vines",
+        "texture",
+        "light grey",
+        "dark grey",
+        "foliage"
+      ],
+      "added_tags": [
+        "texture",
+        "light grey",
+        "dark grey",
+        "foliage"
+      ],
+      "removed_tags": [
+        "Textural",
+        "light gray",
+        "dark gray",
+        "surface",
+        "leaves",
+        "design"
+      ]
+    },
+    {
+      "eagle_id": "LYLDY24S8PDI1",
+      "before_count": 18,
+      "after_count": 16,
+      "add_count": 4,
+      "remove_count": 6,
+      "net_change": -2,
+      "before_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "artwork",
+        "naturalistic setting",
+        "even",
+        "plants",
+        "vine",
+        "flowers",
+        "stalks",
+        "shoots",
+        "leaves",
+        "dark green",
+        "pink",
+        "red-orange",
+        "blue",
+        "brown",
+        "light gold"
+      ],
+      "after_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "naturalistic setting",
+        "vine",
+        "stalks",
+        "shoots",
+        "pink",
+        "red-orange",
+        "blue",
+        "brown",
+        "light gold",
+        "even lighting",
+        "foliage",
+        "flower",
+        "green"
+      ],
+      "added_tags": [
+        "even lighting",
+        "foliage",
+        "flower",
+        "green"
+      ],
+      "removed_tags": [
+        "artwork",
+        "even",
+        "plants",
+        "flowers",
+        "leaves",
+        "dark green"
+      ]
+    },
+    {
+      "eagle_id": "LYQY00DFCVE7E",
+      "before_count": 12,
+      "after_count": 10,
+      "add_count": 4,
+      "remove_count": 6,
+      "net_change": -2,
+      "before_tags": [
+        "Gerhard Richter",
+        "Color",
+        "photo",
+        "mid-shot",
+        "diffused",
+        "motion blur",
+        "dark",
+        "light",
+        "figures",
+        "skin",
+        "limbs",
+        "shapes"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "photo",
+        "mid-shot",
+        "motion blur",
+        "skin",
+        "limbs",
+        "soft lighting",
+        "dark palette",
+        "character",
+        "shape"
+      ],
+      "added_tags": [
+        "soft lighting",
+        "dark palette",
+        "character",
+        "shape"
+      ],
+      "removed_tags": [
+        "Color",
+        "diffused",
+        "dark",
+        "light",
+        "figures",
+        "shapes"
+      ]
+    },
+    {
+      "eagle_id": "LYQY00DFERXXY",
+      "before_count": 14,
+      "after_count": 12,
+      "add_count": 4,
+      "remove_count": 6,
+      "net_change": -2,
+      "before_tags": [
+        "Gerhard Richter",
+        "Color",
+        "painting",
+        "figures",
+        "background",
+        "garments",
+        "book",
+        "light",
+        "indoor",
+        "bright",
+        "red",
+        "white",
+        "dark",
+        "golden"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "painting",
+        "background",
+        "garments",
+        "book",
+        "indoor",
+        "red",
+        "white",
+        "character",
+        "bright lighting",
+        "dark palette",
+        "yellow"
+      ],
+      "added_tags": [
+        "character",
+        "bright lighting",
+        "dark palette",
+        "yellow"
+      ],
+      "removed_tags": [
+        "Color",
+        "figures",
+        "light",
+        "bright",
+        "dark",
+        "golden"
+      ]
+    },
+    {
+      "eagle_id": "LYQY00DFW7K1B",
+      "before_count": 13,
+      "after_count": 11,
+      "add_count": 4,
+      "remove_count": 6,
+      "net_change": -2,
+      "before_tags": [
+        "Gerhard Richter",
+        "Color",
+        "photo",
+        "diffused",
+        "soft",
+        "blurry",
+        "out of focus",
+        "red",
+        "purple",
+        "light",
+        "dark",
+        "shapes",
+        "surface"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "photo",
+        "soft",
+        "blurry",
+        "out of focus",
+        "red",
+        "purple",
+        "soft lighting",
+        "dark palette",
+        "shape",
+        "texture"
+      ],
+      "added_tags": [
+        "soft lighting",
+        "dark palette",
+        "shape",
+        "texture"
+      ],
+      "removed_tags": [
+        "Color",
+        "diffused",
+        "light",
+        "dark",
+        "shapes",
+        "surface"
+      ]
+    },
+    {
+      "eagle_id": "LO252WHH7MH9E",
+      "before_count": 18,
+      "after_count": 17,
+      "add_count": 4,
+      "remove_count": 5,
+      "net_change": -1,
+      "before_tags": [
+        "Prison Planet",
+        "illustration",
+        "architectural",
+        "labyrinthine",
+        "indoor",
+        "chiaroscuro",
+        "dark",
+        "dramatic",
+        "etching",
+        "complex",
+        "intricate",
+        "light",
+        "arches",
+        "bridges",
+        "platforms",
+        "pillars",
+        "windows",
+        "stairs"
+      ],
+      "after_tags": [
+        "Prison Planet",
+        "illustration",
+        "architectural",
+        "labyrinthine",
+        "indoor",
+        "chiaroscuro",
+        "etching",
+        "complex",
+        "intricate",
+        "arches",
+        "bridges",
+        "pillars",
+        "stairs",
+        "dark palette",
+        "dramatic lighting",
+        "platform",
+        "window"
+      ],
+      "added_tags": [
+        "dark palette",
+        "dramatic lighting",
+        "platform",
+        "window"
+      ],
+      "removed_tags": [
+        "dark",
+        "dramatic",
+        "light",
+        "platforms",
+        "windows"
+      ]
+    },
+    {
+      "eagle_id": "LO273IB3WT1AP",
+      "before_count": 14,
+      "after_count": 13,
+      "add_count": 4,
+      "remove_count": 5,
+      "net_change": -1,
+      "before_tags": [
+        "Digital Beauties",
+        "render",
+        "stage",
+        "cool",
+        "digital",
+        "figures",
+        "tops",
+        "skirts",
+        "suit",
+        "squares",
+        "blue",
+        "orange",
+        "dark",
+        "metallic"
+      ],
+      "after_tags": [
+        "Digital Beauties",
+        "render",
+        "stage",
+        "tops",
+        "skirts",
+        "suit",
+        "squares",
+        "blue",
+        "orange",
+        "digital art",
+        "character",
+        "dark palette",
+        "metal"
+      ],
+      "added_tags": [
+        "digital art",
+        "character",
+        "dark palette",
+        "metal"
+      ],
+      "removed_tags": [
+        "cool",
+        "digital",
+        "figures",
+        "dark",
+        "metallic"
+      ]
+    },
+    {
+      "eagle_id": "LWONN91C5B4H0",
+      "before_count": 14,
+      "after_count": 13,
+      "add_count": 4,
+      "remove_count": 5,
+      "net_change": -1,
+      "before_tags": [
+        "Installation Art",
+        "Media Art",
+        "photo",
+        "indoor",
+        "front",
+        "gray",
+        "dark gray",
+        "reddish-brown",
+        "colorful",
+        "television monitor",
+        "sculpture",
+        "screen",
+        "image",
+        "rocks"
+      ],
+      "after_tags": [
+        "Installation Art",
+        "Media Art",
+        "photo",
+        "indoor",
+        "front",
+        "television monitor",
+        "sculpture",
+        "screen",
+        "rocks",
+        "grey",
+        "dark grey",
+        "brown",
+        "saturated"
+      ],
+      "added_tags": [
+        "grey",
+        "dark grey",
+        "brown",
+        "saturated"
+      ],
+      "removed_tags": [
+        "gray",
+        "dark gray",
+        "reddish-brown",
+        "colorful",
+        "image"
+      ]
+    },
+    {
+      "eagle_id": "LX2N7E00FGGEU",
+      "before_count": 17,
+      "after_count": 16,
+      "add_count": 4,
+      "remove_count": 5,
+      "net_change": -1,
+      "before_tags": [
+        "Gerhard Richter",
+        "Lighting and Color",
+        "Painting",
+        "Textural",
+        "photo",
+        "outdoor",
+        "muted",
+        "red",
+        "white",
+        "green",
+        "brown",
+        "gray",
+        "railroad tracks",
+        "paint streaks",
+        "building",
+        "metal structure",
+        "trees"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Painting",
+        "photo",
+        "outdoor",
+        "muted",
+        "red",
+        "white",
+        "green",
+        "brown",
+        "railroad tracks",
+        "paint streaks",
+        "metal structure",
+        "texture",
+        "grey",
+        "architecture",
+        "tree"
+      ],
+      "added_tags": [
+        "texture",
+        "grey",
+        "architecture",
+        "tree"
+      ],
+      "removed_tags": [
+        "Lighting and Color",
+        "Textural",
+        "gray",
+        "building",
+        "trees"
+      ]
+    },
+    {
+      "eagle_id": "LYFXYPW5LOT7B",
+      "before_count": 13,
+      "after_count": 9,
+      "add_count": 3,
+      "remove_count": 6,
+      "net_change": -4,
+      "before_tags": [
+        "Textures",
+        "photo",
+        "textural",
+        "abstract",
+        "dark green",
+        "light blue-green",
+        "brown",
+        "even",
+        "surface",
+        "areas",
+        "variations",
+        "color",
+        "texture"
+      ],
+      "after_tags": [
+        "photo",
+        "abstract",
+        "light blue-green",
+        "brown",
+        "areas",
+        "variations",
+        "texture",
+        "green",
+        "even lighting"
+      ],
+      "added_tags": [
+        "texture",
+        "green",
+        "even lighting"
+      ],
+      "removed_tags": [
+        "Textures",
+        "Textural",
+        "dark green",
+        "even",
+        "surface",
+        "Color"
+      ]
+    },
+    {
+      "eagle_id": "LYGYGYN8Z8U2R",
+      "before_count": 13,
+      "after_count": 12,
+      "add_count": 4,
+      "remove_count": 5,
+      "net_change": -1,
+      "before_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "art nouveau",
+        "floral",
+        "flowers",
+        "leaves",
+        "stems",
+        "tendrils",
+        "yellow",
+        "light green",
+        "dark gray",
+        "light",
+        "contrast"
+      ],
+      "after_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "art nouveau",
+        "floral",
+        "stems",
+        "tendrils",
+        "yellow",
+        "contrast",
+        "flower",
+        "foliage",
+        "green",
+        "dark grey"
+      ],
+      "added_tags": [
+        "flower",
+        "foliage",
+        "green",
+        "dark grey"
+      ],
+      "removed_tags": [
+        "flowers",
+        "leaves",
+        "light green",
+        "dark gray",
+        "light"
+      ]
+    },
+    {
+      "eagle_id": "LZOOROF0J0271",
+      "before_count": 16,
+      "after_count": 15,
+      "add_count": 4,
+      "remove_count": 5,
+      "net_change": -1,
+      "before_tags": [
+        "Sculptural",
+        "Textural",
+        "painting",
+        "indoor",
+        "even",
+        "conceptual art",
+        "translucent",
+        "beige",
+        "white",
+        "dark",
+        "light",
+        "wooden",
+        "paintings",
+        "plastic sheeting",
+        "ropes",
+        "frames"
+      ],
+      "after_tags": [
+        "Sculptural",
+        "painting",
+        "indoor",
+        "conceptual art",
+        "translucent",
+        "white",
+        "wooden",
+        "paintings",
+        "plastic sheeting",
+        "ropes",
+        "frames",
+        "texture",
+        "even lighting",
+        "brown",
+        "dark palette"
+      ],
+      "added_tags": [
+        "texture",
+        "even lighting",
+        "brown",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "Textural",
+        "even",
+        "beige",
+        "dark",
+        "light"
+      ]
+    },
+    {
+      "eagle_id": "LO2401K98MPJ4",
+      "before_count": 14,
+      "after_count": 12,
+      "add_count": 3,
+      "remove_count": 5,
+      "net_change": -2,
+      "before_tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "diffused",
+        "dark",
+        "light",
+        "purple",
+        "white",
+        "textured elements",
+        "holes",
+        "ridges",
+        "band",
+        "bumps",
+        "surface"
+      ],
+      "after_tags": [
+        "Sculptural",
+        "photo",
+        "purple",
+        "white",
+        "textured elements",
+        "holes",
+        "ridges",
+        "band",
+        "bumps",
+        "texture",
+        "soft lighting",
+        "dark palette"
+      ],
+      "added_tags": [
+        "texture",
+        "soft lighting",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "Textural",
+        "diffused",
+        "dark",
+        "light",
+        "surface"
+      ]
+    }
+  ],
+  "review_gate": {
+    "real_apply_ready": false,
+    "suggested_preview_only": true,
+    "blocker_count": 1,
+    "review_warning_count": 7,
+    "required_actions": [
+      {
+        "code": "replace_suggested_preview",
+        "status": "required",
+        "action": "Create a human-reviewed cleanup plan from deliberate edits before any real cleanup write."
+      },
+      {
+        "code": "resolve_blockers",
+        "status": "required",
+        "action": "Resolve 1 blocker warning(s) before cleanup-apply --apply."
+      },
+      {
+        "code": "review_broad_changes",
+        "status": "review",
+        "action": "Review 7 broad tag change warning(s), especially additions/removals affecting 20+ items."
+      }
+    ]
+  },
+  "review_checklist": [
+    {
+      "priority": "blocker",
+      "code": "suggested_preview_only",
+      "item": "This is a suggested preview, not a human-reviewed cleanup plan. Real cleanup writes must refuse it."
+    },
+    {
+      "priority": "review",
+      "code": "broad_additions",
+      "item": "Confirm broad additions: creature (47), creature clothing (47), fashion (47), dark palette (29)."
+    },
+    {
+      "priority": "review",
+      "code": "broad_removals",
+      "item": "Confirm broad removals: Creature/Clothing (47), light (30), dark (29)."
+    },
+    {
+      "priority": "review",
+      "code": "highest_churn_items",
+      "item": "Spot-check highest-churn items before approving a cleanup plan."
+    },
+    {
+      "priority": "review",
+      "code": "human_reviewed_plan",
+      "item": "Use a non-suggested, human-reviewed cleanup plan path for any real cleanup write."
+    }
+  ],
+  "warnings": [
+    {
+      "severity": "blocker",
+      "code": "suggested_preview_only",
+      "message": "This is a suggested preview, not a human-reviewed cleanup plan. Real cleanup writes must refuse it."
+    },
+    {
+      "severity": "review",
+      "code": "broad_addition",
+      "tag": "creature",
+      "count": 47,
+      "message": "Suggested cleanup would add \"creature\" to 47 items."
+    },
+    {
+      "severity": "review",
+      "code": "broad_addition",
+      "tag": "creature clothing",
+      "count": 47,
+      "message": "Suggested cleanup would add \"creature clothing\" to 47 items."
+    },
+    {
+      "severity": "review",
+      "code": "broad_addition",
+      "tag": "fashion",
+      "count": 47,
+      "message": "Suggested cleanup would add \"fashion\" to 47 items."
+    },
+    {
+      "severity": "review",
+      "code": "broad_addition",
+      "tag": "dark palette",
+      "count": 29,
+      "message": "Suggested cleanup would add \"dark palette\" to 29 items."
+    },
+    {
+      "severity": "review",
+      "code": "broad_removal",
+      "tag": "Creature/Clothing",
+      "count": 47,
+      "message": "Suggested cleanup would remove \"Creature/Clothing\" from 47 items."
+    },
+    {
+      "severity": "review",
+      "code": "broad_removal",
+      "tag": "light",
+      "count": 30,
+      "message": "Suggested cleanup would remove \"light\" from 30 items."
+    },
+    {
+      "severity": "review",
+      "code": "broad_removal",
+      "tag": "dark",
+      "count": 29,
+      "message": "Suggested cleanup would remove \"dark\" from 29 items."
+    }
+  ],
+  "notes": [
+    "This report is read-only and writes nothing to Eagle or Supabase.",
+    "Use it to review the impact of cleanup decisions before creating a human-approved cleanup plan."
+  ]
+}

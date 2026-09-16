@@ -1,0 +1,5353 @@
+{
+  "kind": "audit",
+  "rows": {
+    "eagle_metadata_snapshots": [
+      {
+        "snapshot_type": "baseline",
+        "source": "supabase:eagle_items",
+        "taxonomy_slug": "default",
+        "taxonomy_version": "0.3.0",
+        "item_count": 7973,
+        "artifact_path": "reports/eagle-baseline-snapshot-2026-05-23T05-07-00-562Z.json",
+        "summary": {
+          "generated_at": "2026-05-23T05:07:02.149Z",
+          "row_count": 7973,
+          "sha256": "613d732972ebc08af1af942e6427ffbe9a24f8d21473082b25bf740f6708cdbb",
+          "bytes": 29107259
+        },
+        "snapshot": {
+          "generated_at": "2026-05-23T05:07:02.149Z",
+          "source": "supabase:eagle_items",
+          "row_count": 7973,
+          "sha256": "613d732972ebc08af1af942e6427ffbe9a24f8d21473082b25bf740f6708cdbb",
+          "artifact_path": "reports/eagle-baseline-snapshot-2026-05-23T05-07-00-562Z.json"
+        },
+        "metadata": {
+          "storage": "local-artifact",
+          "note": "Full baseline snapshot remains in the artifact file; Supabase stores a checksum and summary to avoid a very large jsonb row."
+        }
+      }
+    ],
+    "eagle_metadata_audits": [
+      {
+        "taxonomy_slug": "default",
+        "taxonomy_version": "0.3.0",
+        "artifact_path": "reports/eagle-metadata-audit-2026-05-23T05-07-00-562Z.json",
+        "summary": {
+          "generated_at": "2026-05-23T05:07:02.235Z",
+          "taxonomy_version": "0.3.0",
+          "total_rows": 7973,
+          "active_items": 7973,
+          "average_score": 70,
+          "tagged_items": 6977,
+          "untagged_items": 996,
+          "missing_description_items": 1165,
+          "issue_counts": {
+            "below_minimum_tags": 290,
+            "blocked_or_vague_tags": 678,
+            "missing_core_facets": 7973,
+            "missing_description": 1165,
+            "normalization_candidates": 6237,
+            "prefixed_or_review_tags": 357,
+            "thin_tags": 312,
+            "unmapped_tags": 6921,
+            "untagged": 996
+          },
+          "tag_action_counts": {
+            "blocked": 720,
+            "keep": 33083,
+            "normalize": 16796,
+            "review": 363,
+            "unmapped": 42847
+          },
+          "top_tags": [
+            {
+              "value": "white",
+              "count": 2738
+            },
+            {
+              "value": "blue",
+              "count": 2177
+            },
+            {
+              "value": "red",
+              "count": 2048
+            },
+            {
+              "value": "green",
+              "count": 1998
+            },
+            {
+              "value": "dark",
+              "count": 1892
+            },
+            {
+              "value": "photo",
+              "count": 1754
+            },
+            {
+              "value": "illustration",
+              "count": 1645
+            },
+            {
+              "value": "render",
+              "count": 1574
+            },
+            {
+              "value": "indoor",
+              "count": 1508
+            },
+            {
+              "value": "black",
+              "count": 1461
+            },
+            {
+              "value": "yellow",
+              "count": 1298
+            },
+            {
+              "value": "even",
+              "count": 987
+            },
+            {
+              "value": "bright",
+              "count": 948
+            },
+            {
+              "value": "orange",
+              "count": 906
+            },
+            {
+              "value": "purple",
+              "count": 884
+            },
+            {
+              "value": "outdoor",
+              "count": 866
+            },
+            {
+              "value": "brown",
+              "count": 857
+            },
+            {
+              "value": "pink",
+              "count": 812
+            },
+            {
+              "value": "screenshot",
+              "count": 798
+            },
+            {
+              "value": "gray",
+              "count": 769
+            },
+            {
+              "value": "painting",
+              "count": 613
+            },
+            {
+              "value": "abstract",
+              "count": 555
+            },
+            {
+              "value": "architecture",
+              "count": 536
+            },
+            {
+              "value": "winamp",
+              "count": 487
+            },
+            {
+              "value": "dim",
+              "count": 449
+            },
+            {
+              "value": "environments",
+              "count": 415
+            },
+            {
+              "value": "sky",
+              "count": 402
+            },
+            {
+              "value": "figure",
+              "count": 399
+            },
+            {
+              "value": "set design",
+              "count": 384
+            },
+            {
+              "value": "buildings",
+              "count": 382
+            },
+            {
+              "value": "sculptural",
+              "count": 373
+            },
+            {
+              "value": "light",
+              "count": 369
+            },
+            {
+              "value": "soft",
+              "count": 368
+            },
+            {
+              "value": "dramatic",
+              "count": 358
+            },
+            {
+              "value": "figures",
+              "count": 356
+            },
+            {
+              "value": "playlist",
+              "count": 344
+            },
+            {
+              "value": "creature/clothing",
+              "count": 340
+            },
+            {
+              "value": "light blue",
+              "count": 328
+            },
+            {
+              "value": "equalizer",
+              "count": 322
+            },
+            {
+              "value": "person",
+              "count": 322
+            }
+          ],
+          "top_normalization_candidates": [
+            {
+              "value": "dark -> dark palette",
+              "count": 1892
+            },
+            {
+              "value": "even -> even lighting",
+              "count": 987
+            },
+            {
+              "value": "bright -> bright lighting",
+              "count": 948
+            },
+            {
+              "value": "gray -> grey",
+              "count": 769
+            },
+            {
+              "value": "Winamp -> UI design",
+              "count": 487
+            },
+            {
+              "value": "dim -> low key",
+              "count": 449
+            },
+            {
+              "value": "Environments -> environment",
+              "count": 415
+            },
+            {
+              "value": "figure -> character",
+              "count": 399
+            },
+            {
+              "value": "buildings -> architecture",
+              "count": 382
+            },
+            {
+              "value": "Set Design -> production design",
+              "count": 382
+            },
+            {
+              "value": "dramatic -> dramatic lighting",
+              "count": 358
+            },
+            {
+              "value": "figures -> character",
+              "count": 356
+            },
+            {
+              "value": "light blue -> blue",
+              "count": 322
+            },
+            {
+              "value": "person -> human",
+              "count": 322
+            },
+            {
+              "value": "trees -> tree",
+              "count": 319
+            },
+            {
+              "value": "gold -> yellow",
+              "count": 309
+            },
+            {
+              "value": "building -> architecture",
+              "count": 305
+            },
+            {
+              "value": "diffused -> soft lighting",
+              "count": 286
+            },
+            {
+              "value": "dark blue -> blue",
+              "count": 282
+            },
+            {
+              "value": "flowers -> flower",
+              "count": 278
+            },
+            {
+              "value": "film_still -> screenshot",
+              "count": 268
+            },
+            {
+              "value": "windows -> window",
+              "count": 266
+            },
+            {
+              "value": "brightly lit -> bright lighting",
+              "count": 264
+            },
+            {
+              "value": "water -> liquid",
+              "count": 246
+            },
+            {
+              "value": "leaves -> foliage",
+              "count": 243
+            },
+            {
+              "value": "CGI Environments -> rendered environment",
+              "count": 239
+            },
+            {
+              "value": "structures -> architecture",
+              "count": 235
+            },
+            {
+              "value": "structure -> architecture",
+              "count": 232
+            },
+            {
+              "value": "dimly lit -> low key",
+              "count": 223
+            },
+            {
+              "value": "shapes -> shape",
+              "count": 223
+            },
+            {
+              "value": "Interiors -> interior",
+              "count": 214
+            },
+            {
+              "value": "Cinema -> film",
+              "count": 213
+            },
+            {
+              "value": "light-colored -> light palette",
+              "count": 200
+            },
+            {
+              "value": "Winamp skin -> UI design",
+              "count": 200
+            },
+            {
+              "value": "street -> urban",
+              "count": 190
+            },
+            {
+              "value": "Textures -> texture",
+              "count": 181
+            },
+            {
+              "value": "lines -> line",
+              "count": 175
+            },
+            {
+              "value": "dark green -> green",
+              "count": 168
+            },
+            {
+              "value": "buttons -> button",
+              "count": 166
+            },
+            {
+              "value": "beige -> brown",
+              "count": 165
+            }
+          ],
+          "top_generic_tags": [],
+          "top_blocked_tags": [
+            {
+              "value": "light",
+              "count": 369
+            },
+            {
+              "value": "lighting and color",
+              "count": 161
+            },
+            {
+              "value": "textural",
+              "count": 90
+            },
+            {
+              "value": "cool",
+              "count": 35
+            },
+            {
+              "value": "color",
+              "count": 34
+            },
+            {
+              "value": "design",
+              "count": 12
+            },
+            {
+              "value": "image",
+              "count": 7
+            },
+            {
+              "value": "art",
+              "count": 6
+            },
+            {
+              "value": "lighting",
+              "count": 6
+            }
+          ],
+          "top_unmapped_tags": [
+            {
+              "value": "fantasy art",
+              "count": 311
+            },
+            {
+              "value": "surface",
+              "count": 278
+            },
+            {
+              "value": "night",
+              "count": 244
+            },
+            {
+              "value": "woman",
+              "count": 243
+            },
+            {
+              "value": "touhou",
+              "count": 227
+            },
+            {
+              "value": "cityscape",
+              "count": 205
+            },
+            {
+              "value": "digital",
+              "count": 202
+            },
+            {
+              "value": "anime",
+              "count": 201
+            },
+            {
+              "value": "n64",
+              "count": 201
+            },
+            {
+              "value": "man",
+              "count": 200
+            },
+            {
+              "value": "uniform",
+              "count": 184
+            },
+            {
+              "value": "video game graphic design",
+              "count": 178
+            },
+            {
+              "value": "shadows",
+              "count": 172
+            },
+            {
+              "value": "digital beauties",
+              "count": 169
+            },
+            {
+              "value": "glowing",
+              "count": 163
+            },
+            {
+              "value": "floor",
+              "count": 158
+            },
+            {
+              "value": "dark gray",
+              "count": 157
+            },
+            {
+              "value": "wall",
+              "count": 156
+            },
+            {
+              "value": "room",
+              "count": 141
+            },
+            {
+              "value": "collage",
+              "count": 140
+            },
+            {
+              "value": "enchanted forest",
+              "count": 136
+            },
+            {
+              "value": "golden",
+              "count": 136
+            },
+            {
+              "value": "light gray",
+              "count": 136
+            },
+            {
+              "value": "patterns",
+              "count": 136
+            },
+            {
+              "value": "digital art",
+              "count": 133
+            },
+            {
+              "value": "lights",
+              "count": 132
+            },
+            {
+              "value": "walls",
+              "count": 132
+            },
+            {
+              "value": "metallic",
+              "count": 129
+            },
+            {
+              "value": "warm",
+              "count": 129
+            },
+            {
+              "value": "light brown",
+              "count": 127
+            },
+            {
+              "value": "colorful",
+              "count": 126
+            },
+            {
+              "value": "screen",
+              "count": 125
+            },
+            {
+              "value": "overcast",
+              "count": 124
+            },
+            {
+              "value": "video game art",
+              "count": 124
+            },
+            {
+              "value": "light green",
+              "count": 122
+            },
+            {
+              "value": "pixelated",
+              "count": 122
+            },
+            {
+              "value": "artwork",
+              "count": 115
+            },
+            {
+              "value": "dark brown",
+              "count": 114
+            },
+            {
+              "value": "gerhard richter",
+              "count": 114
+            },
+            {
+              "value": "sliders",
+              "count": 114
+            },
+            {
+              "value": "reddish brown",
+              "count": 113
+            },
+            {
+              "value": "sci fi",
+              "count": 112
+            },
+            {
+              "value": "platform",
+              "count": 110
+            },
+            {
+              "value": "wings",
+              "count": 107
+            },
+            {
+              "value": "eyes",
+              "count": 106
+            },
+            {
+              "value": "table",
+              "count": 106
+            },
+            {
+              "value": "black and white",
+              "count": 104
+            },
+            {
+              "value": "pelham puppet",
+              "count": 100
+            },
+            {
+              "value": "cartoon",
+              "count": 98
+            },
+            {
+              "value": "illuminated",
+              "count": 96
+            },
+            {
+              "value": "castle",
+              "count": 94
+            },
+            {
+              "value": "highlights",
+              "count": 93
+            },
+            {
+              "value": "stage",
+              "count": 92
+            },
+            {
+              "value": "media player skins",
+              "count": 91
+            },
+            {
+              "value": "daytime",
+              "count": 89
+            },
+            {
+              "value": "panels",
+              "count": 89
+            },
+            {
+              "value": "florist",
+              "count": 87
+            },
+            {
+              "value": "characters",
+              "count": 86
+            },
+            {
+              "value": "architectural",
+              "count": 85
+            },
+            {
+              "value": "ground",
+              "count": 85
+            }
+          ],
+          "facet_coverage": {
+            "character_type": 674,
+            "color": 19929,
+            "composition": 273,
+            "content_type": 1357,
+            "domain": 2731,
+            "era": 223,
+            "lighting": 3826,
+            "material": 1551,
+            "medium": 7604,
+            "mood": 56,
+            "notable_object": 3729,
+            "room_type": 253,
+            "setting": 3160,
+            "style": 1918,
+            "subject": 2120,
+            "surface_quality": 472
+          },
+          "sha256": "e5994505e998ed69b9ce0e31f2e43b5a5d516a6ae12bd5600867c3bc936364cc",
+          "bytes": 26843997
+        },
+        "weak_items": [
+          {
+            "eagle_id": "MPGJ1R1KTQXC0",
+            "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI5HSB6X10",
+            "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI5HQ3ELJG",
+            "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PG4J83F8P",
+            "name": "@_GVNTHER_ Excalibur (1981)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PHQ9RW6NB",
+            "name": "@_narwhal____",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DCEHEAID4",
+            "name": "@_narwhal____",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PI2566OKC",
+            "name": "@_narwhal____ (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MM7OQH878DOLO",
+            "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DBQM2UVHC",
+            "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PMM2PAJOX",
+            "name": "@_Strange_House",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PGG5BM7PV",
+            "name": "@03459k",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PLM35LI7P",
+            "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PKSNDTPBW",
+            "name": "@0zmnds",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PKSQFPHB8",
+            "name": "@0zmnds (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DC5FM8PKL",
+            "name": "@0zmnds Chris Foss",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DEYQKHAE9",
+            "name": "@4kydg That post reminded me of the HeroQuest.",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1PV3TEOAG",
+            "name": "@70sscifi Alex Nino, 1983",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1RAO42VU1",
+            "name": "@aerithisabellaa Masquerade Madness 3 Chelsea repaint ~",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PPPISXTFJ",
+            "name": "@aesthetics_40",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI5JQKA7YQ",
+            "name": "@afrocosmist logging on. album art for Takumi Yoneyamas Im on the Computer Now Relaxation Music for Your Computer Life (1997)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PM8AW9K2I",
+            "name": "@aletiune Ive felt better times,,",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PFYHWVBCV",
+            "name": "@AlexeyGorboot Adventures in dark dungeons may lead to encounters with monstrous creatures! Illustration for Dverghold, an old-s",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MM7OQH0TSH2CP",
+            "name": "@amalgamatomaton",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PQDZ03BT7",
+            "name": "@AmiriKing Happy birthday, kid.Best of luck. You are gonna need it.",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30POGDOIPZW",
+            "name": "@ancilladominii",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI56AQE8NE",
+            "name": "@antatowataC レトロサンリオ春ファンシーこんな包装紙に包んでもらってプレミアムマスコット付けてもらったら心ウキウキに決まってます",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI5S83LYYY",
+            "name": "@ariafairyx strawberry shortcake comics of the 1980s",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI5R7HRQG4",
+            "name": "@ariafairyx strawberry shortcake comics of the 1980s  (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PN4BES8PC",
+            "name": "@arisakaox",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DDN6XUIY2",
+            "name": "@ArtorOtherThing Death of the Dragon (Evelyn De Morgan, 1914)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MM7OQHHHCWMYK",
+            "name": "@asahigaokaeri",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DF6HXWSK1",
+            "name": "@Atelier_Sentate its 2006 again",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DF7UOPWUR",
+            "name": "@azure_meraki man I love .hack",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DF0HIU0DJ",
+            "name": "@bag_of_hats Roguecraft is a cozy-but-deadly turn-based dungeon crawler Originally released on the Amiga in 2024, now heading",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PL7KCAA0W",
+            "name": "@batmancurated background art for batman the animated series (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PL7KDUD1A",
+            "name": "@batmancurated background art for batman the animated series (3)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PPF3P0OV0",
+            "name": "@batmancurated background art for batman the animated series (4)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1QUYZJ8R0",
+            "name": "@bckomix Greg Irons, Slow Death Funnies 1 (1970)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1TLP32AI8",
+            "name": "@bckomix Yokai sticker sheet",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PIOTQYC7W",
+            "name": "@Beefstrong",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1UM4TLGEU",
+            "name": "@beigepilled Visited the Islamic Arts Museum in Kuala Lumpur last year and they had version after version of these insanely orna",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DE0HL4RCJ",
+            "name": "@benjaminbardou When the Net Was OursImages from the Internet of the 1990s–2000s carry a promise within them.That of a space",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DE5FDJZCC",
+            "name": "@benjaminbardou When the Net Was OursImages from the Internet of the 1990s–2000s carry a promise within them.That of a space",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DE61XYLHZ",
+            "name": "@benjaminbardou When the Net Was OursImages from the Internet of the 1990s–2000s carry a promise within them.That of a space",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DBY3UYAS2",
+            "name": "@Bgdr_84 柱とタイルがかっこいい liminalspace 微風ゾーン",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DBY3KTIQY",
+            "name": "@Bgdr_84 柱とタイルがかっこいい liminalspace 微風ゾーン (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PHLBVA6J8",
+            "name": "@Bifuu_ZONE 微風ゾーン",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMA13LYEVX4VX",
+            "name": "@binko609",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI51F4R2FK",
+            "name": "@binzipi",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MMAJI5RAL7E5X",
+            "name": "@binzipi (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1UM3V0ZFS",
+            "name": "@binzipi (3)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1QJCC7O9P",
+            "name": "@binzipi Cute",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1QKYFHM81",
+            "name": "@binzipi Cute (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1RBSF2DYZ",
+            "name": "@binzipi Cute (3)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PIOQG6L0E",
+            "name": "@bookscovers The Fifth Head of Cerberus, Gene Wolfe",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DBWLM3T1V",
+            "name": "@boovie3 Just some mushroom picking in the forests of Underkeeppixelart dungeoncrawler turnbased retrogaming rpg screenshotsatu",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PKHN39OFQ",
+            "name": "@briangonnet3 still in the process of remodelling",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PJOFY0WBB",
+            "name": "@briangonnet3 Taking some time off work",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8H6DR1ZFVD",
+            "name": "@briscoepark My photo book, Arcana, is now live. Link in bio. It brings together complete collections from the past six years in",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8H6EZL2KCO",
+            "name": "@briscoepark My photo book, Arcana, is now live. Link in bio. It brings together complete collections from the past six years in",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8H6EZL5X22",
+            "name": "@briscoepark My photo book, Arcana, is now live. Link in bio. It brings together complete collections from the past six years in",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PJRGGQHQ8",
+            "name": "@CalderMoore_ My World is Dark",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PJRHAAM5K",
+            "name": "@CalderMoore_ My World is Dark (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PKVW96A3V",
+            "name": "@CalderMoore_ My World is Dark (3)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PKS6BHMD0",
+            "name": "@CalderMoore_ My World is Dark (4)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PM2GXM7O0",
+            "name": "@CalderMoore_ My World is Dark (5)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PM5URJVK6",
+            "name": "@CalderMoore_ My World is Dark (6)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PMF5D1UZI",
+            "name": "@CalderMoore_ My World is Dark (7)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PMF58WEYV",
+            "name": "@CalderMoore_ My World is Dark (8)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PLQAG99Q6",
+            "name": "@canvasoul_ we are so lightly here",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PLVE5MCD5",
+            "name": "@canvasoul_ we are so lightly here (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PMP10QKUB",
+            "name": "@canvasoul_ we are so lightly here (3)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PMV26ZKOX",
+            "name": "@canvasoul_ we are so lightly here (4)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PKPGMFUBR",
+            "name": "@cartographer_s",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PP3IIYF1W",
+            "name": "@cartographer_s (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PO04KU2FF",
+            "name": "@cartographer_s Alexei Timoshenko",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PGNX2V15X",
+            "name": "@cartographer_s Ceasars Universe - Robert McCall, 1978",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PGCM5TSEI",
+            "name": "@cartographer_s Cirith Ungol - Tim Hildebrandt",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DEYGCVD6K",
+            "name": "@cartographer_s Conquest of Kazan in 1552",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DCO0HPIL4",
+            "name": "@cartographer_s Stephen Youll",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PO21UTAUM",
+            "name": "@cartographer_s The Benevento Walnut Tree - Giuseppe Pietro Bagetti, 1826",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DDZPFSZHI",
+            "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DE0E9FH6F",
+            "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DE4X9C2SL",
+            "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DEYJL3TKK",
+            "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8H9IES4J5W",
+            "name": "@chimesatmidnite The Four Elements, by Peter Proksch.",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DEUJJT6SR",
+            "name": "@chimesatmidnite The Moon Pearl, by Johfra Bosschart",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PLM3ONC34",
+            "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PLOAPW6V5",
+            "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PMP1E4VQ1",
+            "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos (3)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PMP17EN3D",
+            "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos (4)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1RCJO4PCH",
+            "name": "@ChorilateLight QRT with your skull art",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1RUF2H46P",
+            "name": "@ChorilateLight QRT with your skull art (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MPGJ1T3O2L01L",
+            "name": "@ChorilateLight QRT with your skull art (3)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PHE50W1VB",
+            "name": "@cimerians art by Bruce Timm horrorart",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PKFFRC1YY",
+            "name": "@cimerians Lord of the Dragons by Max Henkl (1995)fantasyart",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8DE9DB8M08",
+            "name": "@CINEMAGEMS All That Heaven Allows (1955)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8H8HWX5X6J",
+            "name": "@cinemetary i just think snow in horror films is so divine",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MLH8H8E35Y8A7",
+            "name": "@cinemetary i just think snow in horror films is so divine  (2)",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          },
+          {
+            "eagle_id": "MI30PHJR0C2CI",
+            "name": "@ckendallgarrett apple cider vinegar and film experiment",
+            "score": 33,
+            "issues": [
+              "untagged",
+              "missing_description",
+              "missing_core_facets"
+            ],
+            "tags": [],
+            "missing_facets": [
+              "subject",
+              "medium",
+              "domain",
+              "style",
+              "lighting",
+              "color",
+              "composition"
+            ]
+          }
+        ],
+        "report": {
+          "summary": {
+            "generated_at": "2026-05-23T05:07:02.235Z",
+            "taxonomy_version": "0.3.0",
+            "total_rows": 7973,
+            "active_items": 7973,
+            "average_score": 70,
+            "tagged_items": 6977,
+            "untagged_items": 996,
+            "missing_description_items": 1165,
+            "issue_counts": {
+              "below_minimum_tags": 290,
+              "blocked_or_vague_tags": 678,
+              "missing_core_facets": 7973,
+              "missing_description": 1165,
+              "normalization_candidates": 6237,
+              "prefixed_or_review_tags": 357,
+              "thin_tags": 312,
+              "unmapped_tags": 6921,
+              "untagged": 996
+            },
+            "tag_action_counts": {
+              "blocked": 720,
+              "keep": 33083,
+              "normalize": 16796,
+              "review": 363,
+              "unmapped": 42847
+            },
+            "top_tags": [
+              {
+                "value": "white",
+                "count": 2738
+              },
+              {
+                "value": "blue",
+                "count": 2177
+              },
+              {
+                "value": "red",
+                "count": 2048
+              },
+              {
+                "value": "green",
+                "count": 1998
+              },
+              {
+                "value": "dark",
+                "count": 1892
+              },
+              {
+                "value": "photo",
+                "count": 1754
+              },
+              {
+                "value": "illustration",
+                "count": 1645
+              },
+              {
+                "value": "render",
+                "count": 1574
+              },
+              {
+                "value": "indoor",
+                "count": 1508
+              },
+              {
+                "value": "black",
+                "count": 1461
+              },
+              {
+                "value": "yellow",
+                "count": 1298
+              },
+              {
+                "value": "even",
+                "count": 987
+              },
+              {
+                "value": "bright",
+                "count": 948
+              },
+              {
+                "value": "orange",
+                "count": 906
+              },
+              {
+                "value": "purple",
+                "count": 884
+              },
+              {
+                "value": "outdoor",
+                "count": 866
+              },
+              {
+                "value": "brown",
+                "count": 857
+              },
+              {
+                "value": "pink",
+                "count": 812
+              },
+              {
+                "value": "screenshot",
+                "count": 798
+              },
+              {
+                "value": "gray",
+                "count": 769
+              },
+              {
+                "value": "painting",
+                "count": 613
+              },
+              {
+                "value": "abstract",
+                "count": 555
+              },
+              {
+                "value": "architecture",
+                "count": 536
+              },
+              {
+                "value": "winamp",
+                "count": 487
+              },
+              {
+                "value": "dim",
+                "count": 449
+              },
+              {
+                "value": "environments",
+                "count": 415
+              },
+              {
+                "value": "sky",
+                "count": 402
+              },
+              {
+                "value": "figure",
+                "count": 399
+              },
+              {
+                "value": "set design",
+                "count": 384
+              },
+              {
+                "value": "buildings",
+                "count": 382
+              },
+              {
+                "value": "sculptural",
+                "count": 373
+              },
+              {
+                "value": "light",
+                "count": 369
+              },
+              {
+                "value": "soft",
+                "count": 368
+              },
+              {
+                "value": "dramatic",
+                "count": 358
+              },
+              {
+                "value": "figures",
+                "count": 356
+              },
+              {
+                "value": "playlist",
+                "count": 344
+              },
+              {
+                "value": "creature/clothing",
+                "count": 340
+              },
+              {
+                "value": "light blue",
+                "count": 328
+              },
+              {
+                "value": "equalizer",
+                "count": 322
+              },
+              {
+                "value": "person",
+                "count": 322
+              }
+            ],
+            "top_normalization_candidates": [
+              {
+                "value": "dark -> dark palette",
+                "count": 1892
+              },
+              {
+                "value": "even -> even lighting",
+                "count": 987
+              },
+              {
+                "value": "bright -> bright lighting",
+                "count": 948
+              },
+              {
+                "value": "gray -> grey",
+                "count": 769
+              },
+              {
+                "value": "Winamp -> UI design",
+                "count": 487
+              },
+              {
+                "value": "dim -> low key",
+                "count": 449
+              },
+              {
+                "value": "Environments -> environment",
+                "count": 415
+              },
+              {
+                "value": "figure -> character",
+                "count": 399
+              },
+              {
+                "value": "buildings -> architecture",
+                "count": 382
+              },
+              {
+                "value": "Set Design -> production design",
+                "count": 382
+              },
+              {
+                "value": "dramatic -> dramatic lighting",
+                "count": 358
+              },
+              {
+                "value": "figures -> character",
+                "count": 356
+              },
+              {
+                "value": "light blue -> blue",
+                "count": 322
+              },
+              {
+                "value": "person -> human",
+                "count": 322
+              },
+              {
+                "value": "trees -> tree",
+                "count": 319
+              },
+              {
+                "value": "gold -> yellow",
+                "count": 309
+              },
+              {
+                "value": "building -> architecture",
+                "count": 305
+              },
+              {
+                "value": "diffused -> soft lighting",
+                "count": 286
+              },
+              {
+                "value": "dark blue -> blue",
+                "count": 282
+              },
+              {
+                "value": "flowers -> flower",
+                "count": 278
+              },
+              {
+                "value": "film_still -> screenshot",
+                "count": 268
+              },
+              {
+                "value": "windows -> window",
+                "count": 266
+              },
+              {
+                "value": "brightly lit -> bright lighting",
+                "count": 264
+              },
+              {
+                "value": "water -> liquid",
+                "count": 246
+              },
+              {
+                "value": "leaves -> foliage",
+                "count": 243
+              },
+              {
+                "value": "CGI Environments -> rendered environment",
+                "count": 239
+              },
+              {
+                "value": "structures -> architecture",
+                "count": 235
+              },
+              {
+                "value": "structure -> architecture",
+                "count": 232
+              },
+              {
+                "value": "dimly lit -> low key",
+                "count": 223
+              },
+              {
+                "value": "shapes -> shape",
+                "count": 223
+              },
+              {
+                "value": "Interiors -> interior",
+                "count": 214
+              },
+              {
+                "value": "Cinema -> film",
+                "count": 213
+              },
+              {
+                "value": "light-colored -> light palette",
+                "count": 200
+              },
+              {
+                "value": "Winamp skin -> UI design",
+                "count": 200
+              },
+              {
+                "value": "street -> urban",
+                "count": 190
+              },
+              {
+                "value": "Textures -> texture",
+                "count": 181
+              },
+              {
+                "value": "lines -> line",
+                "count": 175
+              },
+              {
+                "value": "dark green -> green",
+                "count": 168
+              },
+              {
+                "value": "buttons -> button",
+                "count": 166
+              },
+              {
+                "value": "beige -> brown",
+                "count": 165
+              }
+            ],
+            "top_generic_tags": [],
+            "top_blocked_tags": [
+              {
+                "value": "light",
+                "count": 369
+              },
+              {
+                "value": "lighting and color",
+                "count": 161
+              },
+              {
+                "value": "textural",
+                "count": 90
+              },
+              {
+                "value": "cool",
+                "count": 35
+              },
+              {
+                "value": "color",
+                "count": 34
+              },
+              {
+                "value": "design",
+                "count": 12
+              },
+              {
+                "value": "image",
+                "count": 7
+              },
+              {
+                "value": "art",
+                "count": 6
+              },
+              {
+                "value": "lighting",
+                "count": 6
+              }
+            ],
+            "top_unmapped_tags": [
+              {
+                "value": "fantasy art",
+                "count": 311
+              },
+              {
+                "value": "surface",
+                "count": 278
+              },
+              {
+                "value": "night",
+                "count": 244
+              },
+              {
+                "value": "woman",
+                "count": 243
+              },
+              {
+                "value": "touhou",
+                "count": 227
+              },
+              {
+                "value": "cityscape",
+                "count": 205
+              },
+              {
+                "value": "digital",
+                "count": 202
+              },
+              {
+                "value": "anime",
+                "count": 201
+              },
+              {
+                "value": "n64",
+                "count": 201
+              },
+              {
+                "value": "man",
+                "count": 200
+              },
+              {
+                "value": "uniform",
+                "count": 184
+              },
+              {
+                "value": "video game graphic design",
+                "count": 178
+              },
+              {
+                "value": "shadows",
+                "count": 172
+              },
+              {
+                "value": "digital beauties",
+                "count": 169
+              },
+              {
+                "value": "glowing",
+                "count": 163
+              },
+              {
+                "value": "floor",
+                "count": 158
+              },
+              {
+                "value": "dark gray",
+                "count": 157
+              },
+              {
+                "value": "wall",
+                "count": 156
+              },
+              {
+                "value": "room",
+                "count": 141
+              },
+              {
+                "value": "collage",
+                "count": 140
+              },
+              {
+                "value": "enchanted forest",
+                "count": 136
+              },
+              {
+                "value": "golden",
+                "count": 136
+              },
+              {
+                "value": "light gray",
+                "count": 136
+              },
+              {
+                "value": "patterns",
+                "count": 136
+              },
+              {
+                "value": "digital art",
+                "count": 133
+              },
+              {
+                "value": "lights",
+                "count": 132
+              },
+              {
+                "value": "walls",
+                "count": 132
+              },
+              {
+                "value": "metallic",
+                "count": 129
+              },
+              {
+                "value": "warm",
+                "count": 129
+              },
+              {
+                "value": "light brown",
+                "count": 127
+              },
+              {
+                "value": "colorful",
+                "count": 126
+              },
+              {
+                "value": "screen",
+                "count": 125
+              },
+              {
+                "value": "overcast",
+                "count": 124
+              },
+              {
+                "value": "video game art",
+                "count": 124
+              },
+              {
+                "value": "light green",
+                "count": 122
+              },
+              {
+                "value": "pixelated",
+                "count": 122
+              },
+              {
+                "value": "artwork",
+                "count": 115
+              },
+              {
+                "value": "dark brown",
+                "count": 114
+              },
+              {
+                "value": "gerhard richter",
+                "count": 114
+              },
+              {
+                "value": "sliders",
+                "count": 114
+              },
+              {
+                "value": "reddish brown",
+                "count": 113
+              },
+              {
+                "value": "sci fi",
+                "count": 112
+              },
+              {
+                "value": "platform",
+                "count": 110
+              },
+              {
+                "value": "wings",
+                "count": 107
+              },
+              {
+                "value": "eyes",
+                "count": 106
+              },
+              {
+                "value": "table",
+                "count": 106
+              },
+              {
+                "value": "black and white",
+                "count": 104
+              },
+              {
+                "value": "pelham puppet",
+                "count": 100
+              },
+              {
+                "value": "cartoon",
+                "count": 98
+              },
+              {
+                "value": "illuminated",
+                "count": 96
+              },
+              {
+                "value": "castle",
+                "count": 94
+              },
+              {
+                "value": "highlights",
+                "count": 93
+              },
+              {
+                "value": "stage",
+                "count": 92
+              },
+              {
+                "value": "media player skins",
+                "count": 91
+              },
+              {
+                "value": "daytime",
+                "count": 89
+              },
+              {
+                "value": "panels",
+                "count": 89
+              },
+              {
+                "value": "florist",
+                "count": 87
+              },
+              {
+                "value": "characters",
+                "count": 86
+              },
+              {
+                "value": "architectural",
+                "count": 85
+              },
+              {
+                "value": "ground",
+                "count": 85
+              }
+            ],
+            "facet_coverage": {
+              "character_type": 674,
+              "color": 19929,
+              "composition": 273,
+              "content_type": 1357,
+              "domain": 2731,
+              "era": 223,
+              "lighting": 3826,
+              "material": 1551,
+              "medium": 7604,
+              "mood": 56,
+              "notable_object": 3729,
+              "room_type": 253,
+              "setting": 3160,
+              "style": 1918,
+              "subject": 2120,
+              "surface_quality": 472
+            }
+          },
+          "weak_items": [
+            {
+              "eagle_id": "MPGJ1R1KTQXC0",
+              "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI5HSB6X10",
+              "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI5HQ3ELJG",
+              "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PG4J83F8P",
+              "name": "@_GVNTHER_ Excalibur (1981)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PHQ9RW6NB",
+              "name": "@_narwhal____",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DCEHEAID4",
+              "name": "@_narwhal____",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PI2566OKC",
+              "name": "@_narwhal____ (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MM7OQH878DOLO",
+              "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DBQM2UVHC",
+              "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PMM2PAJOX",
+              "name": "@_Strange_House",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PGG5BM7PV",
+              "name": "@03459k",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PLM35LI7P",
+              "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PKSNDTPBW",
+              "name": "@0zmnds",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PKSQFPHB8",
+              "name": "@0zmnds (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DC5FM8PKL",
+              "name": "@0zmnds Chris Foss",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DEYQKHAE9",
+              "name": "@4kydg That post reminded me of the HeroQuest.",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1PV3TEOAG",
+              "name": "@70sscifi Alex Nino, 1983",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1RAO42VU1",
+              "name": "@aerithisabellaa Masquerade Madness 3 Chelsea repaint ~",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PPPISXTFJ",
+              "name": "@aesthetics_40",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI5JQKA7YQ",
+              "name": "@afrocosmist logging on. album art for Takumi Yoneyamas Im on the Computer Now Relaxation Music for Your Computer Life (1997)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PM8AW9K2I",
+              "name": "@aletiune Ive felt better times,,",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PFYHWVBCV",
+              "name": "@AlexeyGorboot Adventures in dark dungeons may lead to encounters with monstrous creatures! Illustration for Dverghold, an old-s",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MM7OQH0TSH2CP",
+              "name": "@amalgamatomaton",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PQDZ03BT7",
+              "name": "@AmiriKing Happy birthday, kid.Best of luck. You are gonna need it.",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30POGDOIPZW",
+              "name": "@ancilladominii",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI56AQE8NE",
+              "name": "@antatowataC レトロサンリオ春ファンシーこんな包装紙に包んでもらってプレミアムマスコット付けてもらったら心ウキウキに決まってます",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI5S83LYYY",
+              "name": "@ariafairyx strawberry shortcake comics of the 1980s",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI5R7HRQG4",
+              "name": "@ariafairyx strawberry shortcake comics of the 1980s  (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PN4BES8PC",
+              "name": "@arisakaox",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DDN6XUIY2",
+              "name": "@ArtorOtherThing Death of the Dragon (Evelyn De Morgan, 1914)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MM7OQHHHCWMYK",
+              "name": "@asahigaokaeri",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DF6HXWSK1",
+              "name": "@Atelier_Sentate its 2006 again",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DF7UOPWUR",
+              "name": "@azure_meraki man I love .hack",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DF0HIU0DJ",
+              "name": "@bag_of_hats Roguecraft is a cozy-but-deadly turn-based dungeon crawler Originally released on the Amiga in 2024, now heading",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PL7KCAA0W",
+              "name": "@batmancurated background art for batman the animated series (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PL7KDUD1A",
+              "name": "@batmancurated background art for batman the animated series (3)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PPF3P0OV0",
+              "name": "@batmancurated background art for batman the animated series (4)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1QUYZJ8R0",
+              "name": "@bckomix Greg Irons, Slow Death Funnies 1 (1970)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1TLP32AI8",
+              "name": "@bckomix Yokai sticker sheet",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PIOTQYC7W",
+              "name": "@Beefstrong",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1UM4TLGEU",
+              "name": "@beigepilled Visited the Islamic Arts Museum in Kuala Lumpur last year and they had version after version of these insanely orna",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DE0HL4RCJ",
+              "name": "@benjaminbardou When the Net Was OursImages from the Internet of the 1990s–2000s carry a promise within them.That of a space",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DE5FDJZCC",
+              "name": "@benjaminbardou When the Net Was OursImages from the Internet of the 1990s–2000s carry a promise within them.That of a space",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DE61XYLHZ",
+              "name": "@benjaminbardou When the Net Was OursImages from the Internet of the 1990s–2000s carry a promise within them.That of a space",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DBY3UYAS2",
+              "name": "@Bgdr_84 柱とタイルがかっこいい liminalspace 微風ゾーン",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DBY3KTIQY",
+              "name": "@Bgdr_84 柱とタイルがかっこいい liminalspace 微風ゾーン (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PHLBVA6J8",
+              "name": "@Bifuu_ZONE 微風ゾーン",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMA13LYEVX4VX",
+              "name": "@binko609",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI51F4R2FK",
+              "name": "@binzipi",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MMAJI5RAL7E5X",
+              "name": "@binzipi (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1UM3V0ZFS",
+              "name": "@binzipi (3)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1QJCC7O9P",
+              "name": "@binzipi Cute",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1QKYFHM81",
+              "name": "@binzipi Cute (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1RBSF2DYZ",
+              "name": "@binzipi Cute (3)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PIOQG6L0E",
+              "name": "@bookscovers The Fifth Head of Cerberus, Gene Wolfe",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DBWLM3T1V",
+              "name": "@boovie3 Just some mushroom picking in the forests of Underkeeppixelart dungeoncrawler turnbased retrogaming rpg screenshotsatu",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PKHN39OFQ",
+              "name": "@briangonnet3 still in the process of remodelling",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PJOFY0WBB",
+              "name": "@briangonnet3 Taking some time off work",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8H6DR1ZFVD",
+              "name": "@briscoepark My photo book, Arcana, is now live. Link in bio. It brings together complete collections from the past six years in",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8H6EZL2KCO",
+              "name": "@briscoepark My photo book, Arcana, is now live. Link in bio. It brings together complete collections from the past six years in",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8H6EZL5X22",
+              "name": "@briscoepark My photo book, Arcana, is now live. Link in bio. It brings together complete collections from the past six years in",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PJRGGQHQ8",
+              "name": "@CalderMoore_ My World is Dark",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PJRHAAM5K",
+              "name": "@CalderMoore_ My World is Dark (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PKVW96A3V",
+              "name": "@CalderMoore_ My World is Dark (3)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PKS6BHMD0",
+              "name": "@CalderMoore_ My World is Dark (4)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PM2GXM7O0",
+              "name": "@CalderMoore_ My World is Dark (5)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PM5URJVK6",
+              "name": "@CalderMoore_ My World is Dark (6)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PMF5D1UZI",
+              "name": "@CalderMoore_ My World is Dark (7)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PMF58WEYV",
+              "name": "@CalderMoore_ My World is Dark (8)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PLQAG99Q6",
+              "name": "@canvasoul_ we are so lightly here",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PLVE5MCD5",
+              "name": "@canvasoul_ we are so lightly here (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PMP10QKUB",
+              "name": "@canvasoul_ we are so lightly here (3)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PMV26ZKOX",
+              "name": "@canvasoul_ we are so lightly here (4)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PKPGMFUBR",
+              "name": "@cartographer_s",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PP3IIYF1W",
+              "name": "@cartographer_s (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PO04KU2FF",
+              "name": "@cartographer_s Alexei Timoshenko",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PGNX2V15X",
+              "name": "@cartographer_s Ceasars Universe - Robert McCall, 1978",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PGCM5TSEI",
+              "name": "@cartographer_s Cirith Ungol - Tim Hildebrandt",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DEYGCVD6K",
+              "name": "@cartographer_s Conquest of Kazan in 1552",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DCO0HPIL4",
+              "name": "@cartographer_s Stephen Youll",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PO21UTAUM",
+              "name": "@cartographer_s The Benevento Walnut Tree - Giuseppe Pietro Bagetti, 1826",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DDZPFSZHI",
+              "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DE0E9FH6F",
+              "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DE4X9C2SL",
+              "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DEYJL3TKK",
+              "name": "@cartographer_s The entry points along Chinas land borders usually have rather imposing gates, which are fitting for entering th",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8H9IES4J5W",
+              "name": "@chimesatmidnite The Four Elements, by Peter Proksch.",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DEUJJT6SR",
+              "name": "@chimesatmidnite The Moon Pearl, by Johfra Bosschart",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PLM3ONC34",
+              "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PLOAPW6V5",
+              "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PMP1E4VQ1",
+              "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos (3)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PMP17EN3D",
+              "name": "@ChorilateLight Been inktobering with a slight spooky vibe, here are some of my boyos (4)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1RCJO4PCH",
+              "name": "@ChorilateLight QRT with your skull art",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1RUF2H46P",
+              "name": "@ChorilateLight QRT with your skull art (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MPGJ1T3O2L01L",
+              "name": "@ChorilateLight QRT with your skull art (3)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PHE50W1VB",
+              "name": "@cimerians art by Bruce Timm horrorart",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PKFFRC1YY",
+              "name": "@cimerians Lord of the Dragons by Max Henkl (1995)fantasyart",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8DE9DB8M08",
+              "name": "@CINEMAGEMS All That Heaven Allows (1955)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8H8HWX5X6J",
+              "name": "@cinemetary i just think snow in horror films is so divine",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MLH8H8E35Y8A7",
+              "name": "@cinemetary i just think snow in horror films is so divine  (2)",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            },
+            {
+              "eagle_id": "MI30PHJR0C2CI",
+              "name": "@ckendallgarrett apple cider vinegar and film experiment",
+              "score": 33,
+              "issues": [
+                "untagged",
+                "missing_description",
+                "missing_core_facets"
+              ],
+              "tags": [],
+              "missing_facets": [
+                "subject",
+                "medium",
+                "domain",
+                "style",
+                "lighting",
+                "color",
+                "composition"
+              ]
+            }
+          ],
+          "artifact_path": "reports/eagle-metadata-audit-2026-05-23T05-07-00-562Z.json",
+          "sha256": "e5994505e998ed69b9ce0e31f2e43b5a5d516a6ae12bd5600867c3bc936364cc",
+          "item_count": 7973
+        }
+      }
+    ],
+    "eagle_metadata_audit_items": []
+  }
+}

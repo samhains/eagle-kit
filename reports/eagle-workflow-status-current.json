@@ -1,0 +1,683 @@
+{
+  "generated_at": "2026-05-26T04:47:21.394Z",
+  "report_dir": "reports",
+  "doctor": {
+    "generated_at": "2026-05-26T04:47:21.147Z",
+    "eagle": {
+      "base_url": "http://localhost:41595",
+      "app_info": {
+        "ok": true,
+        "status": 200,
+        "error": null,
+        "shape": {
+          "data_type": "object",
+          "top_level_keys": [
+            "status",
+            "data"
+          ],
+          "status": "success",
+          "payload_type": "object",
+          "payload_keys": [
+            "version",
+            "prereleaseVersion",
+            "buildVersion",
+            "platform"
+          ]
+        }
+      },
+      "item_count": {
+        "ok": true,
+        "status": 200,
+        "error": null,
+        "shape": {
+          "data_type": "object",
+          "top_level_keys": [
+            "status",
+            "data"
+          ],
+          "status": "success",
+          "payload_type": "number"
+        }
+      },
+      "ready": true,
+      "reachable": true,
+      "response_shape_ok": true,
+      "count": 9556,
+      "version": "4.0.0",
+      "diagnosis": {
+        "code": "web_api_v2_ready",
+        "message": "Eagle Web API V2 returned the documented response shape."
+      },
+      "candidates": [],
+      "recommended_base_url": "http://localhost:41595"
+    },
+    "library": {
+      "configured": true,
+      "ready": true,
+      "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library",
+      "images_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images",
+      "item_info_dirs": 9558
+    },
+    "supabase": {
+      "generated_at": "2026-05-26T04:47:21.124Z",
+      "supabase_configured": true,
+      "report_dir_present": true,
+      "tables": [
+        {
+          "table": "eagle_items",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "table": "eagle_taxonomies",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_images'\",\"message\":\"Could not find the table 'public.eagle_taxonomies' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_metadata_snapshots",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.image_generation_results'\",\"message\":\"Could not find the table 'public.eagle_metadata_snapshots' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_metadata_audits",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_items'\",\"message\":\"Could not find the table 'public.eagle_metadata_audits' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_metadata_audit_items",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_items'\",\"message\":\"Could not find the table 'public.eagle_metadata_audit_items' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_ai_proposal_runs",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_images'\",\"message\":\"Could not find the table 'public.eagle_ai_proposal_runs' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_ai_proposals",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_items'\",\"message\":\"Could not find the table 'public.eagle_ai_proposals' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_ai_proposal_tags",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_items'\",\"message\":\"Could not find the table 'public.eagle_ai_proposal_tags' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_apply_logs",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_clusters'\",\"message\":\"Could not find the table 'public.eagle_apply_logs' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_item_facets",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_items'\",\"message\":\"Could not find the table 'public.eagle_item_facets' in the schema cache\"}"
+        },
+        {
+          "table": "eagle_item_search",
+          "ok": false,
+          "status": 404,
+          "missing": true,
+          "detail": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":\"Perhaps you meant the table 'public.eagle_items'\",\"message\":\"Could not find the table 'public.eagle_item_search' in the schema cache\"}"
+        }
+      ]
+    },
+    "schema_apply": {
+      "migration_path": "supabase/migrations/20260523052815_eagle_metadata_workflow.sql",
+      "migration_exists": true,
+      "migration_matches_generated_schema": true,
+      "schema_safety": {
+        "ready": true,
+        "table_count": 9,
+        "rls_enabled_count": 9,
+        "missing_rls_tables": [],
+        "view_count": 2,
+        "security_invoker_view_count": 2,
+        "missing_security_invoker_views": [],
+        "security_definer_count": 0,
+        "policy_count": 0
+      },
+      "psql_bin": "psql",
+      "db_url_env": "SUPABASE_DB_URL",
+      "db_url_configured": false,
+      "db_target": "",
+      "can_apply": false,
+      "ready_reasons": [
+        "missing_SUPABASE_DB_URL"
+      ]
+    },
+    "artifacts": {
+      "report_dir": "reports",
+      "ready": true,
+      "audit_path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+      "snapshot_path": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json",
+      "proposal_path": "reports/eagle-ai-proposal-run-description-gaps-executed.json"
+    },
+    "ai": {
+      "provider": "openrouter",
+      "model": "google/gemini-3.5-flash",
+      "configured": false,
+      "ready": false,
+      "key_env": "OPENROUTER_API_KEY",
+      "available_providers": {
+        "gemini": {
+          "model": "gemini-3.5-flash",
+          "configured": false,
+          "key_env": "GEMINI_API_KEY"
+        },
+        "openrouter": {
+          "model": "google/gemini-3.5-flash",
+          "configured": false,
+          "key_env": "OPENROUTER_API_KEY"
+        }
+      }
+    },
+    "readiness": {
+      "can_audit": true,
+      "can_use_local_fallback": true,
+      "can_prepare_proposals": true,
+      "can_execute_ai": false,
+      "can_apply_schema": false,
+      "can_publish_workflow": false,
+      "can_apply_to_eagle": true
+    }
+  },
+  "artifacts": {
+    "snapshot": {
+      "path": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:15.942Z",
+        "source": "supabase:eagle_items",
+        "row_count": 7973,
+        "active_rows": 7973
+      }
+    },
+    "audit": {
+      "path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:16.029Z",
+        "taxonomy_version": "0.3.4",
+        "active_items": 7973,
+        "average_score": 71,
+        "tagged_items": 6977,
+        "untagged_items": 996,
+        "missing_description_items": 1165,
+        "missing_core_facets": 7972,
+        "top_missing_facets": [
+          {
+            "facet": "composition",
+            "count": 7716
+          },
+          {
+            "facet": "subject",
+            "count": 6099
+          },
+          {
+            "facet": "domain",
+            "count": 5571
+          },
+          {
+            "facet": "style",
+            "count": 5501
+          },
+          {
+            "facet": "lighting",
+            "count": 3916
+          }
+        ],
+        "top_issues": [
+          {
+            "issue": "missing_core_facets",
+            "count": 7972
+          },
+          {
+            "issue": "unmapped_tags",
+            "count": 6893
+          },
+          {
+            "issue": "normalization_candidates",
+            "count": 6458
+          },
+          {
+            "issue": "missing_description",
+            "count": 1165
+          },
+          {
+            "issue": "untagged",
+            "count": 996
+          },
+          {
+            "issue": "blocked_or_vague_tags",
+            "count": 678
+          }
+        ]
+      }
+    },
+    "drift": {
+      "path": "reports/eagle-sync-diff-api-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:20.272Z",
+        "active_only": true,
+        "added_count": 0,
+        "removed_count": 8,
+        "changed_count": 1,
+        "unchanged_count": 7964
+      }
+    },
+    "drift_review": {
+      "path": "reports/eagle-drift-review-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T01:15:31.830Z",
+        "source_diff_path": "reports/eagle-sync-diff-api-current.json",
+        "review_item_count": 9,
+        "pending_decision_count": 0,
+        "high_risk_count": 8,
+        "safe_suggestion_count": 0,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false
+      }
+    },
+    "taxonomy_suggestions": {
+      "path": "reports/eagle-taxonomy-candidates-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:25.555Z",
+        "taxonomy_version": "0.3.4",
+        "normalization": 50,
+        "blocked_or_vague": 2,
+        "split_or_prefixed": 1,
+        "promote_or_map": 0,
+        "review_or_ignore": 4
+      }
+    },
+    "tag_inventory": {
+      "path": "reports/eagle-tag-inventory-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:49.187Z",
+        "source_audit_path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+        "taxonomy_version": "0.3.4",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "unique_tag_count": 9755,
+        "total_tag_assignments": 93809,
+        "review_queue_unique_count": 9565,
+        "review_queue_assignment_count": 57693,
+        "untagged_items": 996
+      }
+    },
+    "description_audit": {
+      "path": "reports/eagle-description-audit-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:49.339Z",
+        "source_snapshot_path": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json",
+        "source_audit_path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "active_items": 7973,
+        "with_description_count": 6808,
+        "missing_description_count": 1165,
+        "weak_description_count": 1323,
+        "usable_description_count": 6650
+      }
+    },
+    "enrichment_plan": {
+      "path": "reports/eagle-enrichment-plan-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:59.312Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "batch_count": 7,
+        "proposal_batch_count": 6,
+        "missing_description_count": 1165,
+        "weak_description_count": 1323,
+        "search_eval_warning_count": 0,
+        "top_proposal_batch": {
+          "id": "description-gaps",
+          "label": "Generate missing visual descriptions",
+          "rank": 1,
+          "item_count": 50,
+          "prepare_command": "node bin/eagle-kit.js propose --ids MPGJ1R1KTQXC0,MMAJI5HSB6X10,MMAJI5HQ3ELJG,MI30PG4J83F8P,MI30PHQ9RW6NB,MLH8DCEHEAID4,MI30PI2566OKC,MM7OQH878DOLO,MLH8DBQM2UVHC,MI30PMM2PAJOX,MI30PGG5BM7PV,MI30PLM35LI7P --include-images --limit 12 --out reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+          "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-description-gaps-prepared.json"
+        }
+      }
+    },
+    "cleanup_plan": {
+      "path": "reports/eagle-cleanup-plan-suggested-preview.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:28.414Z",
+        "taxonomy_version": "0.3.4",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "suggested_review_only": true,
+        "review_required": true,
+        "candidate_item_count": 6542,
+        "item_count": 100,
+        "operation_count": 303,
+        "add_tag_count": 317,
+        "remove_tag_count": 303,
+        "low_risk_operation_count": 169,
+        "manual_review_operation_count": 134,
+        "destructive_review_count": 134,
+        "approved_operation_count": 254,
+        "edited_operation_count": 49,
+        "rejected_operation_count": 0,
+        "pending_decision_count": 0
+      }
+    },
+    "cleanup_review": {
+      "path": "reports/eagle-cleanup-review-groups-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:15.287Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "group_count": 12,
+        "pending_operation_count": 134,
+        "destructive_review_count": 134,
+        "review_warning_count": 5,
+        "broad_change_group_count": 2,
+        "sample_count": 59,
+        "sample_image_count": 59
+      }
+    },
+    "cleanup_impact": {
+      "path": "reports/eagle-cleanup-impact-suggested-preview.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:38.320Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "suggested_review_only": true,
+        "planned_count": 100,
+        "net_tag_change": 7,
+        "warnings_count": 8,
+        "blocker_count": 1,
+        "review_warning_count": 7
+      }
+    },
+    "cleanup_apply": {
+      "path": "reports/eagle-cleanup-apply-plan-suggested-preview.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:34.424Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "suggested_review_only": true,
+        "planned_count": 100,
+        "skipped_count": 0,
+        "applied_count": 0
+      }
+    },
+    "proposal": {
+      "path": "reports/eagle-ai-proposal-run-description-gaps-executed.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:21:14.629Z",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "status": "completed",
+        "item_count": 12,
+        "executed_count": 12,
+        "prepared_count": 0,
+        "status_counts": {
+          "pending": 12
+        },
+        "safe_tag_count": 30,
+        "review_tag_count": 110,
+        "blocked_tag_count": 0,
+        "selection": {
+          "limit": 12,
+          "issue": null,
+          "missing_facets": [],
+          "ids": [
+            "MPGJ1R1KTQXC0",
+            "MMAJI5HSB6X10",
+            "MMAJI5HQ3ELJG",
+            "MI30PG4J83F8P",
+            "MI30PHQ9RW6NB",
+            "MLH8DCEHEAID4",
+            "MI30PI2566OKC",
+            "MM7OQH878DOLO",
+            "MLH8DBQM2UVHC",
+            "MI30PMM2PAJOX",
+            "MI30PGG5BM7PV",
+            "MI30PLM35LI7P"
+          ]
+        }
+      }
+    },
+    "prepared_proposal": {
+      "path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:21:14.629Z",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "status": "prepared",
+        "item_count": 12,
+        "executed_count": 0,
+        "prepared_count": 12,
+        "status_counts": {
+          "prepared": 12
+        },
+        "safe_tag_count": 0,
+        "review_tag_count": 0,
+        "blocked_tag_count": 0,
+        "selection": {
+          "limit": 12,
+          "issue": null,
+          "missing_facets": [],
+          "ids": [
+            "MPGJ1R1KTQXC0",
+            "MMAJI5HSB6X10",
+            "MMAJI5HQ3ELJG",
+            "MI30PG4J83F8P",
+            "MI30PHQ9RW6NB",
+            "MLH8DCEHEAID4",
+            "MI30PI2566OKC",
+            "MM7OQH878DOLO",
+            "MLH8DBQM2UVHC",
+            "MI30PMM2PAJOX",
+            "MI30PGG5BM7PV",
+            "MI30PLM35LI7P"
+          ]
+        }
+      }
+    },
+    "proposal_manifest": {
+      "path": "reports/eagle-proposal-manifest-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:21:20.406Z",
+        "source_proposal_path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "run_status": "prepared",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "item_count": 12,
+        "prompt_count": 12,
+        "image_requested_count": 12,
+        "image_available_count": 12,
+        "image_missing_count": 0,
+        "model_calls_made": false
+      }
+    },
+    "proposal_execution_plan": {
+      "path": "reports/eagle-proposal-execution-plan-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T04:47:20.073Z",
+        "prepared_run_path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+        "manifest_path": "reports/eagle-proposal-manifest-current.json",
+        "output_path": "reports/eagle-ai-proposal-run-description-gaps-executed.json",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "model_calls_made": false,
+        "ready": false,
+        "blocker_count": 1,
+        "blockers": [
+          {
+            "id": "missing_ai_key",
+            "message": "Missing OPENROUTER_API_KEY"
+          }
+        ],
+        "item_count": 12,
+        "manifest_valid": true,
+        "prepared_run_valid": true,
+        "pending_drift_decision_count": 0
+      }
+    },
+    "proposal_quality": {
+      "path": "reports/eagle-proposal-quality-description-gaps-executed.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T03:45:20.583Z",
+        "run_status": "completed",
+        "item_count": 12,
+        "ready_for_apply_count": 0,
+        "human_review_count": 12,
+        "error_item_count": 0,
+        "recommended_action_counts": {
+          "human_review": 12
+        }
+      }
+    },
+    "review_packet": {
+      "path": "reports/eagle-review-packet-description-gaps-executed.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T04:15:00.741Z",
+        "item_count": 12,
+        "edit_count": 12,
+        "issue_count": 12,
+        "status_counts": {
+          "pending": 12
+        }
+      }
+    },
+    "apply_plan": {
+      "path": "",
+      "present": false,
+      "read_error": null,
+      "summary": null
+    },
+    "search_index": {
+      "path": "reports/eagle-search-index-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:54.197Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "document_count": 7973,
+        "with_enriched_tags_count": 19,
+        "with_safe_tags_count": 19,
+        "with_review_tags_count": 2,
+        "with_descriptions_count": 6821,
+        "with_facets_count": 6718,
+        "unique_eagle_tag_count": 9755,
+        "unique_enriched_tag_count": 128
+      }
+    },
+    "search_eval": {
+      "path": "reports/eagle-search-eval-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:59.170Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "document_count": 7973,
+        "query_count": 8,
+        "pass_count": 8,
+        "observed_count": 0,
+        "low_recall_count": 0,
+        "zero_result_count": 0,
+        "warning_count": 0
+      }
+    }
+  },
+  "next_actions": [
+    {
+      "id": "review-suggested-cleanup",
+      "label": "Review cleanup impact and image-backed cleanup sheet before any real apply",
+      "command": "open reports/eagle-cleanup-impact-suggested-preview.md reports/eagle-cleanup-review-groups-current.md",
+      "reason": "Impact report has 8 warnings, including 1 blocker warnings for preview-only state. Also inspect the image-backed grouped review sheet with 59/59 sample images and 5 in-sheet review warnings across 2 broad-change groups, edit reports/eagle-cleanup-review-groups-current.json, then validate with cleanup-plan --approve-low-risk --edits reports/eagle-cleanup-review-groups-current.json.",
+      "blocked_by": [],
+      "ready": true
+    },
+    {
+      "id": "human-review",
+      "label": "Review and feed back curated edits",
+      "command": "node bin/eagle-kit.js review --proposals reports/eagle-ai-proposal-run-description-gaps-executed.json --edits reports/eagle-review-packet-description-gaps-executed.json",
+      "reason": "Apply only reads curated safe_auto_tags from reviewed proposals.",
+      "blocked_by": [],
+      "ready": true
+    },
+    {
+      "id": "schema-apply",
+      "label": "Apply the Supabase workflow schema",
+      "command": "node bin/eagle-kit.js schema-apply --apply",
+      "reason": "Workflow tables/views are required before publish --write can store audits, proposals, and apply logs.",
+      "blocked_by": [
+        "Missing SUPABASE_DB_URL"
+      ],
+      "ready": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "source": "codex-visual-review",
+  "observations": [
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "response": {
+        "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+        "primary_subject": "interior",
+        "secondary_subjects": ["architecture"],
+        "content_type": "environment",
+        "medium": "render",
+        "domain": ["film", "worldbuilding", "reference"],
+        "setting": ["hallway", "industrial interior"],
+        "style": ["industrial", "cinematic"],
+        "materials": ["glass", "metal", "stone"],
+        "surface_quality": ["rough", "reflective"],
+        "lighting": ["warm lighting", "low key"],
+        "color": ["orange", "brown", "black", "warm palette"],
+        "composition": ["wide shot", "symmetrical", "centered", "eye level"],
+        "mood": ["mysterious", "immersive"],
+        "utility": ["environment reference", "lighting reference", "material reference", "composition reference"],
+        "notable_objects": ["corridor", "glass panels", "metal frame"],
+        "search_tags": [
+          "interior",
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "environment",
+          "render",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "warm lighting",
+          "low key",
+          "orange",
+          "wide shot",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "cleanup_suggestions": [
+          {
+            "tag": "Lighting and Color",
+            "action": "split",
+            "reason": "Use specific lighting and color tags instead of a combined facet label."
+          },
+          {
+            "tag": "Cinema",
+            "action": "normalize",
+            "reason": "Use film or cinematic depending on whether the tag is domain or style."
+          }
+        ],
+        "confidence": 0.88,
+        "review_needed": true,
+        "metadata_source": "codex:eagle-kit"
+      }
+    }
+  ]
+}

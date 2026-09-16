@@ -1,0 +1,232 @@
+{
+  "source": "codex-visual-batch-001",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "notes": "Three weak untagged items inspected visually by Codex. Observations are proposal-only and require review before any Eagle apply.",
+  "observations": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "response": {
+        "description": "A photographed construction wall mural with repeated ducks, blue water bands, splash motifs, reeds, and flowers in an outdoor park setting.",
+        "primary_subject": "graphic",
+        "content_type": "environment",
+        "medium": "illustration",
+        "domain": [
+          "reference",
+          "worldbuilding"
+        ],
+        "setting": [
+          "outdoor",
+          "urban"
+        ],
+        "style": [
+          "playful",
+          "stylized"
+        ],
+        "materials": [
+          "foliage"
+        ],
+        "surface_quality": [
+          "smooth"
+        ],
+        "lighting": [
+          "natural light",
+          "even lighting"
+        ],
+        "color": [
+          "blue",
+          "cyan",
+          "green",
+          "white",
+          "saturated"
+        ],
+        "composition": [
+          "wide shot",
+          "side view",
+          "repeating pattern"
+        ],
+        "mood": [
+          "playful"
+        ],
+        "utility": [
+          "color reference",
+          "composition reference",
+          "mood reference"
+        ],
+        "notable_objects": [
+          "duck",
+          "water",
+          "flower",
+          "tree",
+          "construction wall"
+        ],
+        "search_tags": [
+          "graphic",
+          "illustration",
+          "mural",
+          "duck",
+          "water",
+          "blue",
+          "cyan",
+          "outdoor",
+          "urban",
+          "natural light",
+          "wide shot",
+          "playful",
+          "pattern",
+          "color reference"
+        ],
+        "confidence": 0.87,
+        "review_needed": true,
+        "metadata_source": "ai:eagle-kit"
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "response": {
+        "description": "A photographic collage of ornate white and black metal balcony railings and gates, focused on scrollwork, geometric patterns, and residential facade details.",
+        "primary_subject": "architecture",
+        "content_type": "object",
+        "medium": [
+          "photo",
+          "collage"
+        ],
+        "domain": [
+          "architecture",
+          "reference",
+          "product design"
+        ],
+        "setting": [
+          "urban",
+          "residential"
+        ],
+        "style": [
+          "ornamental"
+        ],
+        "materials": [
+          "metal"
+        ],
+        "surface_quality": [
+          "worn",
+          "painted"
+        ],
+        "lighting": [
+          "natural light",
+          "even lighting"
+        ],
+        "color": [
+          "white",
+          "black",
+          "grey",
+          "muted"
+        ],
+        "composition": [
+          "collage",
+          "close up",
+          "repeating pattern"
+        ],
+        "utility": [
+          "material reference",
+          "texture reference",
+          "composition reference"
+        ],
+        "notable_objects": [
+          "railing",
+          "gate",
+          "window",
+          "wall"
+        ],
+        "search_tags": [
+          "photo",
+          "collage",
+          "architecture",
+          "metal",
+          "railing",
+          "gate",
+          "ornamental",
+          "pattern",
+          "white",
+          "black",
+          "urban",
+          "close up",
+          "material reference",
+          "texture reference"
+        ],
+        "confidence": 0.9,
+        "review_needed": true,
+        "metadata_source": "ai:eagle-kit"
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "response": {
+        "description": "A high-contrast black-and-white graphic collage extracting ornamental metal railing patterns into bold linework and repeating scroll motifs.",
+        "primary_subject": "graphic",
+        "content_type": "texture",
+        "medium": [
+          "graphic design",
+          "pattern"
+        ],
+        "domain": [
+          "architecture",
+          "reference",
+          "product design"
+        ],
+        "style": [
+          "ornamental",
+          "graphic"
+        ],
+        "materials": [
+          "metal"
+        ],
+        "surface_quality": [
+          "hard",
+          "worn"
+        ],
+        "lighting": [
+          "even lighting"
+        ],
+        "color": [
+          "black",
+          "white",
+          "monochrome",
+          "high contrast"
+        ],
+        "composition": [
+          "collage",
+          "close up",
+          "repeating pattern"
+        ],
+        "utility": [
+          "texture reference",
+          "material reference",
+          "layout reference"
+        ],
+        "notable_objects": [
+          "railing",
+          "gate",
+          "line"
+        ],
+        "search_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "metal",
+          "railing",
+          "gate",
+          "ornamental",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "line",
+          "close up",
+          "texture reference"
+        ],
+        "confidence": 0.9,
+        "review_needed": true,
+        "metadata_source": "ai:eagle-kit"
+      }
+    }
+  ]
+}

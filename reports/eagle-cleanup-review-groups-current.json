@@ -1,0 +1,2551 @@
+{
+  "generated_at": "2026-05-26T01:31:15.287Z",
+  "source_cleanup_plan_generated_at": "2026-05-25T10:47:32.628Z",
+  "taxonomy_version": "0.3.4",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "summary": {
+    "group_count": 12,
+    "pending_operation_count": 134,
+    "destructive_review_count": 134,
+    "review_warning_count": 5,
+    "broad_change_group_count": 2,
+    "sample_count": 59,
+    "sample_image_count": 59,
+    "action_counts": {
+      "review_compound_or_prefixed_tag": 49,
+      "review_remove_blocked_tag": 62,
+      "replace_blocked_with_canonical": 14,
+      "review_remove_generic_tag": 9
+    }
+  },
+  "groups": [
+    {
+      "group_id": "review_compound_or_prefixed_tag|creature/clothing|add:|remove:creature/clothing",
+      "action": "review_compound_or_prefixed_tag",
+      "raw_tag": "Creature/Clothing",
+      "normalized_tag": "creature/clothing",
+      "add_tags": [],
+      "remove_tags": [
+        "Creature/Clothing"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LXL457SKZMY25:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7EY59G:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7YRYBG:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7PJ4AY:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7HRF50:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS74SU9M:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7T4YWP:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7ILAS0:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7DGGOQ:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7IYTOI:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS74G7MK:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7OC81F:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7HTC98:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS75BNR7:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7309Q2:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7UMH11:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7W2D3G:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS79S3KD:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7TEKNL:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7HQE2X:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7X0PGM:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7YT8JK:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7Z57JD:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7SKJZM:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7UPGMN:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7TUNW8:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS75W7PN:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7C6BTA:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS73CY6W:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7CQJ73:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7PWH23:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7YL886:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS71VBVX:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS8ZP3IN:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXF4POK7:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXF94KPI:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7E8468:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXFP72WO:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7162NS:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7SKCN8:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXFQ06PF:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7R3ES1:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7UF77O:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7Y49BR:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS704JE9:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7AWQ5D:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LXL457SKJB569:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LXL457SKZMY25",
+          "name": "@ddoniolvalcroze Draculas Armor from Bram Stokers Dracula 1992 Co",
+          "score": 34,
+          "operation_id": "LXL457SKZMY25:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing",
+            "Textural"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LXL457SKZMY25.info/@ddoniolvalcroze Draculas Armor from Bram Stokers Dracula 1992 Co.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24RLS7EY59G",
+          "name": "221-screenshot_2020_12_10_152937_png",
+          "score": 34,
+          "operation_id": "LO24RLS7EY59G:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing",
+            "Lighting and Color"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS7EY59G.info/221-screenshot_2020_12_10_152937_png.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24RLS7YRYBG",
+          "name": "4-tumblr_p0jaykeuzu1u8vq52o1_1280_jpg",
+          "score": 42,
+          "operation_id": "LO24RLS7YRYBG:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing",
+            "Fantasy Art"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS7YRYBG.info/4-tumblr_p0jaykeuzu1u8vq52o1_1280_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24RLS7PJ4AY",
+          "name": "10-demuqdpxoaayemn_jpg",
+          "score": 42,
+          "operation_id": "LO24RLS7PJ4AY:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS7PJ4AY.info/10-demuqdpxoaayemn_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24RLS7HRF50",
+          "name": "11-4d998aa1402fa5c2d4688b02d89aefc595cf4809_jpg",
+          "score": 42,
+          "operation_id": "LO24RLS7HRF50:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS7HRF50.info/11-4d998aa1402fa5c2d4688b02d89aefc595cf4809_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24RLS74SU9M",
+          "name": "119-glaucus_atlanticus_",
+          "score": 42,
+          "operation_id": "LO24RLS74SU9M:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS74SU9M.info/119-glaucus_atlanticus_.gif",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24RLS7T4YWP",
+          "name": "12-black_maria_jpg",
+          "score": 42,
+          "operation_id": "LO24RLS7T4YWP:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS7T4YWP.info/12-black_maria_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24RLS7ILAS0",
+          "name": "120-two_animated_shining_fairies_gif",
+          "score": 42,
+          "operation_id": "LO24RLS7ILAS0:1:review_compound_or_prefixed_tag:creature/clothing",
+          "current_tags": [
+            "Creature/Clothing"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS7ILAS0.info/120-two_animated_shining_fairies_gif.gif",
+          "has_image": true
+        }
+      ],
+      "score_min": 34,
+      "score_max": 64,
+      "suggested_decision": "edit",
+      "suggested_add_tags": [
+        "creature clothing",
+        "creature",
+        "fashion"
+      ],
+      "suggested_remove_tags": [
+        "Creature/Clothing"
+      ],
+      "suggestion_confidence": 0.75,
+      "suggestion_reasons": [
+        "The legacy compound tag can be represented as controlled plain tag(s).",
+        "Use an edit decision to remove the compound tag and add the suggested searchable replacement."
+      ],
+      "operation_count": 47,
+      "item_count": 47,
+      "review_hint": "Prefer an edit that splits this compound tag into controlled plain tags; approve removal only if the tag is genuinely not useful.",
+      "review_question": "Should \"Creature/Clothing\" be replaced with creature clothing, creature, fashion across this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 47 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": [
+        {
+          "severity": "review",
+          "code": "broad_group_addition",
+          "tag": "creature clothing",
+          "count": 47,
+          "message": "This decision would add \"creature clothing\" to 47 items."
+        },
+        {
+          "severity": "review",
+          "code": "broad_group_addition",
+          "tag": "creature",
+          "count": 47,
+          "message": "This decision would add \"creature\" to 47 items."
+        },
+        {
+          "severity": "review",
+          "code": "broad_group_addition",
+          "tag": "fashion",
+          "count": 47,
+          "message": "This decision would add \"fashion\" to 47 items."
+        },
+        {
+          "severity": "review",
+          "code": "broad_group_removal",
+          "tag": "Creature/Clothing",
+          "count": 47,
+          "message": "This decision would remove \"Creature/Clothing\" from 47 items."
+        }
+      ]
+    },
+    {
+      "group_id": "review_remove_blocked_tag|light|add:|remove:light",
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "light",
+      "normalized_tag": "light",
+      "add_tags": [],
+      "remove_tags": [
+        "light"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "MFJ52UXLORJCP:4:review_remove_blocked_tag:light",
+        "LYQYN4ZVO35PV:5:review_remove_blocked_tag:light",
+        "LYLDGA14X0U9U:4:review_remove_blocked_tag:light",
+        "LVGJYUPK6SA9O:6:review_remove_blocked_tag:light",
+        "LYQY00DFCVE7E:4:review_remove_blocked_tag:light",
+        "LYQY00DFW3WQ1:5:review_remove_blocked_tag:light",
+        "LO26QEE4PXJEO:3:review_remove_blocked_tag:light",
+        "LO26QEE55E78U:4:review_remove_blocked_tag:light",
+        "LYQY00DFERXXY:3:review_remove_blocked_tag:light",
+        "LYQY00DFW7K1B:3:review_remove_blocked_tag:light",
+        "LO24LIYACFQ79:4:review_remove_blocked_tag:light",
+        "LYLDGA14KS6EK:5:review_remove_blocked_tag:light",
+        "LYQYN4ZVKI6ET:4:review_remove_blocked_tag:light",
+        "LO252WHH7MH9E:3:review_remove_blocked_tag:light",
+        "LYLDGA14A8AME:3:review_remove_blocked_tag:light",
+        "LO273IB3VKDZN:2:review_remove_blocked_tag:light",
+        "LO257X8RDT6JL:3:review_remove_blocked_tag:light",
+        "LYGYGYN8XN9E5:3:review_remove_blocked_tag:light",
+        "LZOOROF0J0271:5:review_remove_blocked_tag:light",
+        "LO257X8QYCZ6B:4:review_remove_blocked_tag:light",
+        "LYGYGYN8Z8U2R:5:review_remove_blocked_tag:light",
+        "LYFXZLVS7E0DQ:3:review_remove_blocked_tag:light",
+        "LO273IB3YWWU7:5:review_remove_blocked_tag:light",
+        "LO282XEQP7DIR:4:review_remove_blocked_tag:light",
+        "LO281YATB2DK2:4:review_remove_blocked_tag:light",
+        "LO24N121WBKQS:4:review_remove_blocked_tag:light",
+        "LO2401KAK1GH8:3:review_remove_blocked_tag:light",
+        "LO24LIYAKVSZO:7:review_remove_blocked_tag:light",
+        "LO24N1214RF20:7:review_remove_blocked_tag:light",
+        "LO2401K98MPJ4:4:review_remove_blocked_tag:light"
+      ],
+      "samples": [
+        {
+          "eagle_id": "MFJ52UXLORJCP",
+          "name": "@playerfellers",
+          "score": 56,
+          "operation_id": "MFJ52UXLORJCP:4:review_remove_blocked_tag:light",
+          "current_tags": [
+            "illustration",
+            "artwork",
+            "even",
+            "dark",
+            "reddish",
+            "light",
+            "blue",
+            "scroll",
+            "shapes",
+            "figures",
+            "image",
+            "orb",
+            "symbols"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MFJ52UXLORJCP.info/@playerfellers.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQYN4ZVO35PV",
+          "name": "07182024_066",
+          "score": 56,
+          "operation_id": "LYQYN4ZVO35PV:5:review_remove_blocked_tag:light",
+          "current_tags": [
+            "Gerhard Richter",
+            "Blurred",
+            "Color",
+            "photo",
+            "outdoors",
+            "blurry",
+            "color-shifted",
+            "person",
+            "headband",
+            "top",
+            "dress",
+            "orange",
+            "dark",
+            "light"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQYN4ZVO35PV.info/07182024_066.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYLDGA14X0U9U",
+          "name": "elegance_japanese76",
+          "score": 59,
+          "operation_id": "LYLDGA14X0U9U:4:review_remove_blocked_tag:light",
+          "current_tags": [
+            "Elegance",
+            "Japanese",
+            "Botannical Illustration",
+            "artwork",
+            "soft",
+            "even",
+            "painterly",
+            "dark",
+            "green",
+            "yellowish-brown",
+            "light",
+            "blossoms",
+            "leaves",
+            "branches",
+            "bird"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYLDGA14X0U9U.info/elegance_japanese76.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LVGJYUPK6SA9O",
+          "name": "@xe0_xeo Art by English artist John Martin of John Miltons poem P (4)",
+          "score": 60,
+          "operation_id": "LVGJYUPK6SA9O:6:review_remove_blocked_tag:light",
+          "current_tags": [
+            "Painting",
+            "Environments",
+            "painting",
+            "indoor",
+            "cavern",
+            "dark",
+            "contrasted",
+            "dramatic",
+            "art",
+            "romanticism",
+            "baroque",
+            "bright",
+            "deep",
+            "black",
+            "ochre",
+            "white",
+            "tunnel",
+            "light",
+            "figure",
+            "clouds",
+            "walls"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LVGJYUPK6SA9O.info/@xe0_xeo Art by English artist John Martin of John Miltons poem P (4).jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFCVE7E",
+          "name": "07182024_002",
+          "score": 60,
+          "operation_id": "LYQY00DFCVE7E:4:review_remove_blocked_tag:light",
+          "current_tags": [
+            "Gerhard Richter",
+            "Color",
+            "photo",
+            "mid-shot",
+            "diffused",
+            "motion blur",
+            "dark",
+            "light",
+            "figures",
+            "skin",
+            "limbs",
+            "shapes"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFCVE7E.info/07182024_002.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFW3WQ1",
+          "name": "07182024_008",
+          "score": 60,
+          "operation_id": "LYQY00DFW3WQ1:5:review_remove_blocked_tag:light",
+          "current_tags": [
+            "Gerhard Richter",
+            "Blurred",
+            "Color",
+            "photo",
+            "indoor",
+            "diffused",
+            "soft focus",
+            "figure",
+            "staircase",
+            "steps",
+            "hair",
+            "pale",
+            "light"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFW3WQ1.info/07182024_008.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO26QEE4PXJEO",
+          "name": "jumoke_moire_effect_a48eeba5-862c-436c-939c-1c936ad78859",
+          "score": 60,
+          "operation_id": "LO26QEE4PXJEO:3:review_remove_blocked_tag:light",
+          "current_tags": [
+            "Textural",
+            "Noise",
+            "render",
+            "subdued",
+            "soft gradients",
+            "optical illusion",
+            "abstract",
+            "dark",
+            "light",
+            "purple-tinged gray",
+            "moire pattern",
+            "shapes",
+            "scales",
+            "cells",
+            "border"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO26QEE4PXJEO.info/jumoke_moire_effect_a48eeba5-862c-436c-939c-1c936ad78859.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO26QEE55E78U",
+          "name": "jumoke_None_6ff2f7e3-60e9-4079-a1fc-878abcae459f",
+          "score": 60,
+          "operation_id": "LO26QEE55E78U:4:review_remove_blocked_tag:light",
+          "current_tags": [
+            "Textural",
+            "Noise",
+            "photo",
+            "directional",
+            "gray",
+            "dark",
+            "light",
+            "textured surface",
+            "depressions",
+            "holes"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO26QEE55E78U.info/jumoke_None_6ff2f7e3-60e9-4079-a1fc-878abcae459f.png",
+          "has_image": true
+        }
+      ],
+      "score_min": 56,
+      "score_max": 64,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "light"
+      ],
+      "suggestion_confidence": 0.55,
+      "suggestion_reasons": [
+        "The tag is blocked because it is vague or too broad for useful search.",
+        "Edit instead of approving if a more specific controlled replacement is obvious for this group."
+      ],
+      "operation_count": 30,
+      "item_count": 30,
+      "review_hint": "Approve removal only when the tag is vague or redundant; reject if the legacy tag still carries useful search meaning.",
+      "review_question": "Is \"light\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 30 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": [
+        {
+          "severity": "review",
+          "code": "broad_group_removal",
+          "tag": "light",
+          "count": 30,
+          "message": "This decision would remove \"light\" from 30 items."
+        }
+      ]
+    },
+    {
+      "group_id": "replace_blocked_with_canonical|textural|add:texture|remove:textural",
+      "action": "replace_blocked_with_canonical",
+      "raw_tag": "Textural",
+      "normalized_tag": "textural",
+      "add_tags": [
+        "texture"
+      ],
+      "remove_tags": [
+        "Textural"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LXL457SKZMY25:2:replace_blocked_with_canonical:textural",
+        "LO26QEE4PXJEO:1:replace_blocked_with_canonical:textural",
+        "LO26QEE55E78U:1:replace_blocked_with_canonical:textural",
+        "LVGLDN8Q3N3MJ:1:replace_blocked_with_canonical:textural",
+        "LO2401K946A0L:1:replace_blocked_with_canonical:textural",
+        "LO2401K9TV0GS:1:replace_blocked_with_canonical:textural",
+        "LO2401K9EALUS:2:replace_blocked_with_canonical:textural",
+        "LO26RS2J5CFFY:1:replace_blocked_with_canonical:textural",
+        "LX2N7E00FGGEU:2:replace_blocked_with_canonical:textural",
+        "LZOOROF0J0271:1:replace_blocked_with_canonical:textural",
+        "LO2401KAK1GH8:1:replace_blocked_with_canonical:textural",
+        "LXL457SKJB569:2:replace_blocked_with_canonical:textural",
+        "LYFXYPW5LOT7B:2:replace_blocked_with_canonical:textural",
+        "LO2401K98MPJ4:1:replace_blocked_with_canonical:textural"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LXL457SKZMY25",
+          "name": "@ddoniolvalcroze Draculas Armor from Bram Stokers Dracula 1992 Co",
+          "score": 34,
+          "operation_id": "LXL457SKZMY25:2:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Creature/Clothing",
+            "Textural"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LXL457SKZMY25.info/@ddoniolvalcroze Draculas Armor from Bram Stokers Dracula 1992 Co.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO26QEE4PXJEO",
+          "name": "jumoke_moire_effect_a48eeba5-862c-436c-939c-1c936ad78859",
+          "score": 60,
+          "operation_id": "LO26QEE4PXJEO:1:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Textural",
+            "Noise",
+            "render",
+            "subdued",
+            "soft gradients",
+            "optical illusion",
+            "abstract",
+            "dark",
+            "light",
+            "purple-tinged gray",
+            "moire pattern",
+            "shapes",
+            "scales",
+            "cells",
+            "border"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO26QEE4PXJEO.info/jumoke_moire_effect_a48eeba5-862c-436c-939c-1c936ad78859.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO26QEE55E78U",
+          "name": "jumoke_None_6ff2f7e3-60e9-4079-a1fc-878abcae459f",
+          "score": 60,
+          "operation_id": "LO26QEE55E78U:1:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Textural",
+            "Noise",
+            "photo",
+            "directional",
+            "gray",
+            "dark",
+            "light",
+            "textured surface",
+            "depressions",
+            "holes"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO26QEE55E78U.info/jumoke_None_6ff2f7e3-60e9-4079-a1fc-878abcae459f.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LVGLDN8Q3N3MJ",
+          "name": "@mira__joyce",
+          "score": 61,
+          "operation_id": "LVGLDN8Q3N3MJ:1:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Textural",
+            "Lighting and Color",
+            "illustration",
+            "stark",
+            "highlights",
+            "abstract",
+            "dark gray",
+            "black",
+            "orange",
+            "bright orange",
+            "shapes",
+            "butterfly",
+            "moth",
+            "wings",
+            "structures",
+            "outlines"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LVGLDN8Q3N3MJ.info/@mira__joyce.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO2401K946A0L",
+          "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+          "score": 61,
+          "operation_id": "LO2401K946A0L:1:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Textural",
+            "Sculptural",
+            "artwork",
+            "abstract",
+            "diffused",
+            "sepia",
+            "charcoal",
+            "figures",
+            "shapes",
+            "background",
+            "arm",
+            "elements",
+            "lines"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K946A0L.info/3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO2401K9TV0GS",
+          "name": "20-f8brokkxcaagpjh_format_jpg_name_large",
+          "score": 61,
+          "operation_id": "LO2401K9TV0GS:1:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Textural",
+            "Sculptural",
+            "artwork",
+            "indoors",
+            "highlights",
+            "abstract",
+            "geometric",
+            "grayish-white",
+            "gray",
+            "darker areas",
+            "white",
+            "panel",
+            "circular point",
+            "lines",
+            "triangular planes",
+            "surface",
+            "outer edges"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K9TV0GS.info/20-f8brokkxcaagpjh_format_jpg_name_large.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO2401K9EALUS",
+          "name": "14-ezxsbvoveaeol5d_format_jpg_name_large",
+          "score": 62,
+          "operation_id": "LO2401K9EALUS:2:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Lighting and Color",
+            "Sculptural",
+            "Textural",
+            "render",
+            "abstract",
+            "metallic",
+            "artificial",
+            "red",
+            "orange",
+            "white",
+            "dark purple",
+            "veins",
+            "patterns",
+            "bubbles",
+            "forms",
+            "bunker:abstract-pack",
+            "bunker:downloaded:abstract-pack"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K9EALUS.info/14-ezxsbvoveaeol5d_format_jpg_name_large.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO26RS2J5CFFY",
+          "name": "jumoke_None_229aa58e-4ca5-46e8-873f-76efb3da40eb",
+          "score": 62,
+          "operation_id": "LO26RS2J5CFFY:1:replace_blocked_with_canonical:textural",
+          "current_tags": [
+            "Textural",
+            "photo",
+            "outdoor",
+            "soft",
+            "abstract",
+            "light gray",
+            "dark gray",
+            "green",
+            "graffiti art",
+            "surface",
+            "vines",
+            "leaves",
+            "design"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO26RS2J5CFFY.info/jumoke_None_229aa58e-4ca5-46e8-873f-76efb3da40eb.png",
+          "has_image": true
+        }
+      ],
+      "score_min": 34,
+      "score_max": 64,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [
+        "texture"
+      ],
+      "suggested_remove_tags": [
+        "Textural"
+      ],
+      "suggestion_confidence": 0.8,
+      "suggestion_reasons": [
+        "The replacement is backed by the taxonomy synonym map.",
+        "Approve if the canonical tag preserves the useful search meaning."
+      ],
+      "operation_count": 14,
+      "item_count": 14,
+      "review_hint": "Approve when the replacement preserves the useful meaning; edit if the canonical replacement is too broad or misses the image-specific intent.",
+      "review_question": "Does replacing Textural with texture preserve useful search meaning?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 14 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_remove_blocked_tag|lighting and color|add:|remove:lighting and color",
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "Lighting and Color",
+      "normalized_tag": "lighting and color",
+      "add_tags": [],
+      "remove_tags": [
+        "Lighting and Color"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO24RLS7EY59G:2:review_remove_blocked_tag:lighting and color",
+        "LYZBSNBV9GRP3:1:review_remove_blocked_tag:lighting and color",
+        "LVGLDN8Q3N3MJ:2:review_remove_blocked_tag:lighting and color",
+        "LO24N121UH86I:1:review_remove_blocked_tag:lighting and color",
+        "LO2401K9EALUS:1:review_remove_blocked_tag:lighting and color",
+        "LX2N7E00FGGEU:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8RDT6JL:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8QYCZ6B:1:review_remove_blocked_tag:lighting and color",
+        "LO282XEQP7DIR:1:review_remove_blocked_tag:lighting and color",
+        "LO281YATB2DK2:1:review_remove_blocked_tag:lighting and color",
+        "LO24N121WBKQS:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8RNLF4F:1:review_remove_blocked_tag:lighting and color",
+        "LO24LIYAKVSZO:2:review_remove_blocked_tag:lighting and color",
+        "LO24N1214RF20:1:review_remove_blocked_tag:lighting and color"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LO24RLS7EY59G",
+          "name": "221-screenshot_2020_12_10_152937_png",
+          "score": 34,
+          "operation_id": "LO24RLS7EY59G:2:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Creature/Clothing",
+            "Lighting and Color"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24RLS7EY59G.info/221-screenshot_2020_12_10_152937_png.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYZBSNBV9GRP3",
+          "name": "image1-1.jpg 1920×1080",
+          "score": 34,
+          "operation_id": "LYZBSNBV9GRP3:1:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Lighting and Color",
+            "Cinema"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYZBSNBV9GRP3.info/image1-1.jpg 1920×1080_thumbnail.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LVGLDN8Q3N3MJ",
+          "name": "@mira__joyce",
+          "score": 61,
+          "operation_id": "LVGLDN8Q3N3MJ:2:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Textural",
+            "Lighting and Color",
+            "illustration",
+            "stark",
+            "highlights",
+            "abstract",
+            "dark gray",
+            "black",
+            "orange",
+            "bright orange",
+            "shapes",
+            "butterfly",
+            "moth",
+            "wings",
+            "structures",
+            "outlines"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LVGLDN8Q3N3MJ.info/@mira__joyce.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24N121UH86I",
+          "name": "333-b7d40a77222409_5c96c54709042_jpg",
+          "score": 61,
+          "operation_id": "LO24N121UH86I:1:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Lighting and Color",
+            "Set Design",
+            "closed",
+            "day",
+            "outdoor",
+            "photo",
+            "storefront",
+            "curtains",
+            "window",
+            "sign",
+            "paint can",
+            "street",
+            "cool",
+            "olive-green",
+            "red",
+            "white",
+            "black",
+            "blue"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24N121UH86I.info/333-b7d40a77222409_5c96c54709042_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO2401K9EALUS",
+          "name": "14-ezxsbvoveaeol5d_format_jpg_name_large",
+          "score": 62,
+          "operation_id": "LO2401K9EALUS:1:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Lighting and Color",
+            "Sculptural",
+            "Textural",
+            "render",
+            "abstract",
+            "metallic",
+            "artificial",
+            "red",
+            "orange",
+            "white",
+            "dark purple",
+            "veins",
+            "patterns",
+            "bubbles",
+            "forms",
+            "bunker:abstract-pack",
+            "bunker:downloaded:abstract-pack"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K9EALUS.info/14-ezxsbvoveaeol5d_format_jpg_name_large.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LX2N7E00FGGEU",
+          "name": "21606.jpg",
+          "score": 62,
+          "operation_id": "LX2N7E00FGGEU:1:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Lighting and Color",
+            "Painting",
+            "Textural",
+            "photo",
+            "outdoor",
+            "muted",
+            "red",
+            "white",
+            "green",
+            "brown",
+            "gray",
+            "railroad tracks",
+            "paint streaks",
+            "building",
+            "metal structure",
+            "trees"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LX2N7E00FGGEU.info/21606.jpg.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO257X8RDT6JL",
+          "name": "46-h77_blanche5b_jpg",
+          "score": 63,
+          "operation_id": "LO257X8RDT6JL:1:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Lighting and Color",
+            "render",
+            "indoor",
+            "dimly lit",
+            "light",
+            "green",
+            "dark",
+            "red",
+            "cat",
+            "eyes",
+            "surface"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO257X8RDT6JL.info/46-h77_blanche5b_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO257X8QYCZ6B",
+          "name": "130-2022_03_12_19_31_53_33_png_photos_png",
+          "score": 63,
+          "operation_id": "LO257X8QYCZ6B:1:review_remove_blocked_tag:lighting and color",
+          "current_tags": [
+            "Lighting and Color",
+            "photo",
+            "indoor",
+            "spotlight",
+            "dark",
+            "brightly lit",
+            "blue",
+            "light",
+            "figures",
+            "room",
+            "coat",
+            "trousers",
+            "shirt",
+            "floor"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO257X8QYCZ6B.info/130-2022_03_12_19_31_53_33_png_photos_png.png",
+          "has_image": true
+        }
+      ],
+      "score_min": 34,
+      "score_max": 64,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "Lighting and Color"
+      ],
+      "suggestion_confidence": 0.55,
+      "suggestion_reasons": [
+        "The tag is blocked because it is vague or too broad for useful search.",
+        "Edit instead of approving if a more specific controlled replacement is obvious for this group."
+      ],
+      "operation_count": 14,
+      "item_count": 14,
+      "review_hint": "Approve removal only when the tag is vague or redundant; reject if the legacy tag still carries useful search meaning.",
+      "review_question": "Is \"Lighting and Color\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 14 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_remove_blocked_tag|color|add:|remove:color",
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "Color",
+      "normalized_tag": "color",
+      "add_tags": [],
+      "remove_tags": [
+        "Color"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LYQYN4ZVO35PV:1:review_remove_blocked_tag:color",
+        "LYQY00DFCVE7E:1:review_remove_blocked_tag:color",
+        "LYQY00DFW3WQ1:1:review_remove_blocked_tag:color",
+        "LYQY00DFERXXY:1:review_remove_blocked_tag:color",
+        "LYQY00DFW7K1B:1:review_remove_blocked_tag:color",
+        "LYQYN4ZVKI6ET:1:review_remove_blocked_tag:color",
+        "LYQY00DFS8P0H:1:review_remove_blocked_tag:color",
+        "LYQY00DFHHGSK:1:review_remove_blocked_tag:color",
+        "LYFXYPW5LOT7B:6:review_remove_blocked_tag:color"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LYQYN4ZVO35PV",
+          "name": "07182024_066",
+          "score": 56,
+          "operation_id": "LYQYN4ZVO35PV:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Blurred",
+            "Color",
+            "photo",
+            "outdoors",
+            "blurry",
+            "color-shifted",
+            "person",
+            "headband",
+            "top",
+            "dress",
+            "orange",
+            "dark",
+            "light"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQYN4ZVO35PV.info/07182024_066.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFCVE7E",
+          "name": "07182024_002",
+          "score": 60,
+          "operation_id": "LYQY00DFCVE7E:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Color",
+            "photo",
+            "mid-shot",
+            "diffused",
+            "motion blur",
+            "dark",
+            "light",
+            "figures",
+            "skin",
+            "limbs",
+            "shapes"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFCVE7E.info/07182024_002.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFW3WQ1",
+          "name": "07182024_008",
+          "score": 60,
+          "operation_id": "LYQY00DFW3WQ1:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Blurred",
+            "Color",
+            "photo",
+            "indoor",
+            "diffused",
+            "soft focus",
+            "figure",
+            "staircase",
+            "steps",
+            "hair",
+            "pale",
+            "light"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFW3WQ1.info/07182024_008.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFERXXY",
+          "name": "07182024_014",
+          "score": 61,
+          "operation_id": "LYQY00DFERXXY:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Color",
+            "painting",
+            "figures",
+            "background",
+            "garments",
+            "book",
+            "light",
+            "indoor",
+            "bright",
+            "red",
+            "white",
+            "dark",
+            "golden"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFERXXY.info/07182024_014.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFW7K1B",
+          "name": "07182024_036",
+          "score": 61,
+          "operation_id": "LYQY00DFW7K1B:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Color",
+            "photo",
+            "diffused",
+            "soft",
+            "blurry",
+            "out of focus",
+            "red",
+            "purple",
+            "light",
+            "dark",
+            "shapes",
+            "surface"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFW7K1B.info/07182024_036.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQYN4ZVKI6ET",
+          "name": "07182024_091",
+          "score": 62,
+          "operation_id": "LYQYN4ZVKI6ET:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Blurred",
+            "Color",
+            "photo",
+            "outdoor",
+            "dim",
+            "ethereal",
+            "dark",
+            "green",
+            "blue",
+            "light",
+            "human figure",
+            "foliage",
+            "shadows"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQYN4ZVKI6ET.info/07182024_091.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFS8P0H",
+          "name": "07182024_043",
+          "score": 63,
+          "operation_id": "LYQY00DFS8P0H:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Blurred",
+            "Color",
+            "photo",
+            "indoor",
+            "soft diffused",
+            "soft-focus high-grain",
+            "dark brown",
+            "light blue",
+            "person",
+            "baby",
+            "top",
+            "blanket",
+            "hands"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFS8P0H.info/07182024_043.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYQY00DFHHGSK",
+          "name": "07182024_035",
+          "score": 63,
+          "operation_id": "LYQY00DFHHGSK:1:review_remove_blocked_tag:color",
+          "current_tags": [
+            "Gerhard Richter",
+            "Blurred",
+            "Color",
+            "photo",
+            "indoor",
+            "highlighted",
+            "blonde",
+            "dark",
+            "white",
+            "red-brown",
+            "person",
+            "garment",
+            "ponytail",
+            "earring",
+            "necklace",
+            "document"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYQY00DFHHGSK.info/07182024_035.jpg",
+          "has_image": true
+        }
+      ],
+      "score_min": 56,
+      "score_max": 64,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "Color"
+      ],
+      "suggestion_confidence": 0.55,
+      "suggestion_reasons": [
+        "The tag is blocked because it is vague or too broad for useful search.",
+        "Edit instead of approving if a more specific controlled replacement is obvious for this group."
+      ],
+      "operation_count": 9,
+      "item_count": 9,
+      "review_hint": "Approve removal only when the tag is vague or redundant; reject if the legacy tag still carries useful search meaning.",
+      "review_question": "Is \"Color\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 9 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_remove_generic_tag|artwork|add:|remove:artwork",
+      "action": "review_remove_generic_tag",
+      "raw_tag": "artwork",
+      "normalized_tag": "artwork",
+      "add_tags": [],
+      "remove_tags": [
+        "artwork"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "MFJ52UXLORJCP:1:review_remove_generic_tag:artwork",
+        "LYLDGA14X0U9U:1:review_remove_generic_tag:artwork",
+        "LYLDY24SSPLLI:1:review_remove_generic_tag:artwork",
+        "LO2401K946A0L:2:review_remove_generic_tag:artwork",
+        "LO2401K9TV0GS:2:review_remove_generic_tag:artwork",
+        "LYLDGA14KS6EK:2:review_remove_generic_tag:artwork",
+        "LYLDGA14A8AME:1:review_remove_generic_tag:artwork",
+        "LO273IB3YWWU7:2:review_remove_generic_tag:artwork",
+        "LYLDY24S8PDI1:1:review_remove_generic_tag:artwork"
+      ],
+      "samples": [
+        {
+          "eagle_id": "MFJ52UXLORJCP",
+          "name": "@playerfellers",
+          "score": 56,
+          "operation_id": "MFJ52UXLORJCP:1:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "illustration",
+            "artwork",
+            "even",
+            "dark",
+            "reddish",
+            "light",
+            "blue",
+            "scroll",
+            "shapes",
+            "figures",
+            "image",
+            "orb",
+            "symbols"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MFJ52UXLORJCP.info/@playerfellers.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYLDGA14X0U9U",
+          "name": "elegance_japanese76",
+          "score": 59,
+          "operation_id": "LYLDGA14X0U9U:1:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "Elegance",
+            "Japanese",
+            "Botannical Illustration",
+            "artwork",
+            "soft",
+            "even",
+            "painterly",
+            "dark",
+            "green",
+            "yellowish-brown",
+            "light",
+            "blossoms",
+            "leaves",
+            "branches",
+            "bird"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYLDGA14X0U9U.info/elegance_japanese76.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYLDY24SSPLLI",
+          "name": "elegance_japanese53",
+          "score": 60,
+          "operation_id": "LYLDY24SSPLLI:1:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "Cutout",
+            "artwork",
+            "art",
+            "tree branch",
+            "leaves",
+            "fruits",
+            "reeds",
+            "brown",
+            "green",
+            "red",
+            "dark green",
+            "light brown"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYLDY24SSPLLI.info/elegance_japanese53.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO2401K946A0L",
+          "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+          "score": 61,
+          "operation_id": "LO2401K946A0L:2:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "Textural",
+            "Sculptural",
+            "artwork",
+            "abstract",
+            "diffused",
+            "sepia",
+            "charcoal",
+            "figures",
+            "shapes",
+            "background",
+            "arm",
+            "elements",
+            "lines"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K946A0L.info/3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO2401K9TV0GS",
+          "name": "20-f8brokkxcaagpjh_format_jpg_name_large",
+          "score": 61,
+          "operation_id": "LO2401K9TV0GS:2:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "Textural",
+            "Sculptural",
+            "artwork",
+            "indoors",
+            "highlights",
+            "abstract",
+            "geometric",
+            "grayish-white",
+            "gray",
+            "darker areas",
+            "white",
+            "panel",
+            "circular point",
+            "lines",
+            "triangular planes",
+            "surface",
+            "outer edges"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K9TV0GS.info/20-f8brokkxcaagpjh_format_jpg_name_large.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYLDGA14KS6EK",
+          "name": "elegance_japanese86",
+          "score": 62,
+          "operation_id": "LYLDGA14KS6EK:2:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "Elegance",
+            "Japanese",
+            "Botannical Illustration",
+            "painting",
+            "even",
+            "artwork",
+            "gold",
+            "dark",
+            "light",
+            "tree trunk",
+            "branches",
+            "foliage",
+            "flowers",
+            "stems",
+            "leaves"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYLDGA14KS6EK.info/elegance_japanese86.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYLDGA14A8AME",
+          "name": "elegance_japanese54",
+          "score": 62,
+          "operation_id": "LYLDGA14A8AME:1:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "Elegance",
+            "Japanese",
+            "Botannical Illustration",
+            "artwork",
+            "diffused",
+            "blue",
+            "red",
+            "yellow",
+            "white",
+            "green",
+            "light",
+            "flora",
+            "blossoms",
+            "vine",
+            "leaf",
+            "flowers"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYLDGA14A8AME.info/elegance_japanese54.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO273IB3YWWU7",
+          "name": "Screenshot 2023-08-27 at 5.16.46 PM",
+          "score": 63,
+          "operation_id": "LO273IB3YWWU7:2:review_remove_generic_tag:artwork",
+          "current_tags": [
+            "Digital Beauties",
+            "painting",
+            "underwater",
+            "dim",
+            "artwork",
+            "pale",
+            "blonde",
+            "dark",
+            "blue-green",
+            "female figure",
+            "fish tail",
+            "water",
+            "light"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO273IB3YWWU7.info/Screenshot 2023-08-27 at 5.16.46 PM.png",
+          "has_image": true
+        }
+      ],
+      "score_min": 56,
+      "score_max": 64,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "artwork"
+      ],
+      "suggestion_confidence": 0.6,
+      "suggestion_reasons": [
+        "The tag is listed as generic low-signal metadata.",
+        "Reject if this library uses the tag as a deliberate collection signal."
+      ],
+      "operation_count": 9,
+      "item_count": 9,
+      "review_hint": "Approve removal when the tag is purely generic; reject if this library uses the term as a deliberate collection signal.",
+      "review_question": "Is \"artwork\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 9 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_remove_blocked_tag|cool|add:|remove:cool",
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "cool",
+      "normalized_tag": "cool",
+      "add_tags": [],
+      "remove_tags": [
+        "cool"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO24N121UH86I:4:review_remove_blocked_tag:cool",
+        "LO24LIYACFQ79:5:review_remove_blocked_tag:cool",
+        "LO273IB3VKDZN:3:review_remove_blocked_tag:cool",
+        "LO273IB3WT1AP:1:review_remove_blocked_tag:cool"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LO24N121UH86I",
+          "name": "333-b7d40a77222409_5c96c54709042_jpg",
+          "score": 61,
+          "operation_id": "LO24N121UH86I:4:review_remove_blocked_tag:cool",
+          "current_tags": [
+            "Lighting and Color",
+            "Set Design",
+            "closed",
+            "day",
+            "outdoor",
+            "photo",
+            "storefront",
+            "curtains",
+            "window",
+            "sign",
+            "paint can",
+            "street",
+            "cool",
+            "olive-green",
+            "red",
+            "white",
+            "black",
+            "blue"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24N121UH86I.info/333-b7d40a77222409_5c96c54709042_jpg.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO24LIYACFQ79",
+          "name": "54-vlcsnap_2021_10_17_20h10m55s974_png",
+          "score": 62,
+          "operation_id": "LO24LIYACFQ79:5:review_remove_blocked_tag:cool",
+          "current_tags": [
+            "Cinema",
+            "Frost World",
+            "photo",
+            "natural",
+            "dim",
+            "dark",
+            "light",
+            "cool",
+            "body of water",
+            "rocks",
+            "mountains",
+            "glowing dot",
+            "mist",
+            "fog"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO24LIYACFQ79.info/54-vlcsnap_2021_10_17_20h10m55s974_png.png",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO273IB3VKDZN",
+          "name": "original_f471dfd73e33165c3a34f3b405586058",
+          "score": 62,
+          "operation_id": "LO273IB3VKDZN:3:review_remove_blocked_tag:cool",
+          "current_tags": [
+            "Digital Beauties",
+            "render",
+            "indoor",
+            "bright",
+            "futuristic",
+            "light",
+            "cool",
+            "woman",
+            "top",
+            "architectural shapes",
+            "circular shapes",
+            "linear elements"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO273IB3VKDZN.info/original_f471dfd73e33165c3a34f3b405586058.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LO273IB3WT1AP",
+          "name": "original_3ed39e3be3214e3eb71b5845cf0b7271",
+          "score": 63,
+          "operation_id": "LO273IB3WT1AP:1:review_remove_blocked_tag:cool",
+          "current_tags": [
+            "Digital Beauties",
+            "render",
+            "stage",
+            "cool",
+            "digital",
+            "figures",
+            "tops",
+            "skirts",
+            "suit",
+            "squares",
+            "blue",
+            "orange",
+            "dark",
+            "metallic"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO273IB3WT1AP.info/original_3ed39e3be3214e3eb71b5845cf0b7271.jpg",
+          "has_image": true
+        }
+      ],
+      "score_min": 61,
+      "score_max": 63,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "cool"
+      ],
+      "suggestion_confidence": 0.55,
+      "suggestion_reasons": [
+        "The tag is blocked because it is vague or too broad for useful search.",
+        "Edit instead of approving if a more specific controlled replacement is obvious for this group."
+      ],
+      "operation_count": 4,
+      "item_count": 4,
+      "review_hint": "Approve removal only when the tag is vague or redundant; reject if the legacy tag still carries useful search meaning.",
+      "review_question": "Is \"cool\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 4 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_remove_blocked_tag|art|add:|remove:art",
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "art",
+      "normalized_tag": "art",
+      "add_tags": [],
+      "remove_tags": [
+        "art"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LVGJYUPK6SA9O:4:review_remove_blocked_tag:art",
+        "LYLDY24SSPLLI:2:review_remove_blocked_tag:art"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LVGJYUPK6SA9O",
+          "name": "@xe0_xeo Art by English artist John Martin of John Miltons poem P (4)",
+          "score": 60,
+          "operation_id": "LVGJYUPK6SA9O:4:review_remove_blocked_tag:art",
+          "current_tags": [
+            "Painting",
+            "Environments",
+            "painting",
+            "indoor",
+            "cavern",
+            "dark",
+            "contrasted",
+            "dramatic",
+            "art",
+            "romanticism",
+            "baroque",
+            "bright",
+            "deep",
+            "black",
+            "ochre",
+            "white",
+            "tunnel",
+            "light",
+            "figure",
+            "clouds",
+            "walls"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LVGJYUPK6SA9O.info/@xe0_xeo Art by English artist John Martin of John Miltons poem P (4).jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LYLDY24SSPLLI",
+          "name": "elegance_japanese53",
+          "score": 60,
+          "operation_id": "LYLDY24SSPLLI:2:review_remove_blocked_tag:art",
+          "current_tags": [
+            "Cutout",
+            "artwork",
+            "art",
+            "tree branch",
+            "leaves",
+            "fruits",
+            "reeds",
+            "brown",
+            "green",
+            "red",
+            "dark green",
+            "light brown"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LYLDY24SSPLLI.info/elegance_japanese53.png",
+          "has_image": true
+        }
+      ],
+      "score_min": 60,
+      "score_max": 60,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "art"
+      ],
+      "suggestion_confidence": 0.55,
+      "suggestion_reasons": [
+        "The tag is blocked because it is vague or too broad for useful search.",
+        "Edit instead of approving if a more specific controlled replacement is obvious for this group."
+      ],
+      "operation_count": 2,
+      "item_count": 2,
+      "review_hint": "Approve removal only when the tag is vague or redundant; reject if the legacy tag still carries useful search meaning.",
+      "review_question": "Is \"art\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 2 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_remove_blocked_tag|image|add:|remove:image",
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "image",
+      "normalized_tag": "image",
+      "add_tags": [],
+      "remove_tags": [
+        "image"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "MFJ52UXLORJCP:7:review_remove_blocked_tag:image",
+        "LWONN91C5B4H0:5:review_remove_blocked_tag:image"
+      ],
+      "samples": [
+        {
+          "eagle_id": "MFJ52UXLORJCP",
+          "name": "@playerfellers",
+          "score": 56,
+          "operation_id": "MFJ52UXLORJCP:7:review_remove_blocked_tag:image",
+          "current_tags": [
+            "illustration",
+            "artwork",
+            "even",
+            "dark",
+            "reddish",
+            "light",
+            "blue",
+            "scroll",
+            "shapes",
+            "figures",
+            "image",
+            "orb",
+            "symbols"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MFJ52UXLORJCP.info/@playerfellers.jpg",
+          "has_image": true
+        },
+        {
+          "eagle_id": "LWONN91C5B4H0",
+          "name": "0697",
+          "score": 64,
+          "operation_id": "LWONN91C5B4H0:5:review_remove_blocked_tag:image",
+          "current_tags": [
+            "Installation Art",
+            "Media Art",
+            "photo",
+            "indoor",
+            "front",
+            "gray",
+            "dark gray",
+            "reddish-brown",
+            "colorful",
+            "television monitor",
+            "sculpture",
+            "screen",
+            "image",
+            "rocks"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LWONN91C5B4H0.info/0697.jpg",
+          "has_image": true
+        }
+      ],
+      "score_min": 56,
+      "score_max": 64,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "image"
+      ],
+      "suggestion_confidence": 0.55,
+      "suggestion_reasons": [
+        "The tag is blocked because it is vague or too broad for useful search.",
+        "Edit instead of approving if a more specific controlled replacement is obvious for this group."
+      ],
+      "operation_count": 2,
+      "item_count": 2,
+      "review_hint": "Approve removal only when the tag is vague or redundant; reject if the legacy tag still carries useful search meaning.",
+      "review_question": "Is \"image\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 2 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_compound_or_prefixed_tag|bunker:abstract pack|add:|remove:bunker:abstract pack",
+      "action": "review_compound_or_prefixed_tag",
+      "raw_tag": "bunker:abstract-pack",
+      "normalized_tag": "bunker:abstract pack",
+      "add_tags": [],
+      "remove_tags": [
+        "bunker:abstract-pack"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO2401K9EALUS:6:review_compound_or_prefixed_tag:bunker:abstract pack"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LO2401K9EALUS",
+          "name": "14-ezxsbvoveaeol5d_format_jpg_name_large",
+          "score": 62,
+          "operation_id": "LO2401K9EALUS:6:review_compound_or_prefixed_tag:bunker:abstract pack",
+          "current_tags": [
+            "Lighting and Color",
+            "Sculptural",
+            "Textural",
+            "render",
+            "abstract",
+            "metallic",
+            "artificial",
+            "red",
+            "orange",
+            "white",
+            "dark purple",
+            "veins",
+            "patterns",
+            "bubbles",
+            "forms",
+            "bunker:abstract-pack",
+            "bunker:downloaded:abstract-pack"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K9EALUS.info/14-ezxsbvoveaeol5d_format_jpg_name_large.jpg",
+          "has_image": true
+        }
+      ],
+      "score_min": 62,
+      "score_max": 62,
+      "suggested_decision": "edit",
+      "suggested_add_tags": [
+        "abstract"
+      ],
+      "suggested_remove_tags": [
+        "bunker:abstract-pack"
+      ],
+      "suggestion_confidence": 0.75,
+      "suggestion_reasons": [
+        "The legacy compound tag can be represented as controlled plain tag(s).",
+        "Use an edit decision to remove the compound tag and add the suggested searchable replacement."
+      ],
+      "operation_count": 1,
+      "item_count": 1,
+      "review_hint": "Prefer an edit that splits this compound tag into controlled plain tags; approve removal only if the tag is genuinely not useful.",
+      "review_question": "Should \"bunker:abstract-pack\" be replaced with abstract across this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 1 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_compound_or_prefixed_tag|bunker:downloaded:abstract pack|add:|remove:bunker:downloaded:abstract pack",
+      "action": "review_compound_or_prefixed_tag",
+      "raw_tag": "bunker:downloaded:abstract-pack",
+      "normalized_tag": "bunker:downloaded:abstract pack",
+      "add_tags": [],
+      "remove_tags": [
+        "bunker:downloaded:abstract-pack"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO2401K9EALUS:7:review_compound_or_prefixed_tag:bunker:downloaded:abstract pack"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LO2401K9EALUS",
+          "name": "14-ezxsbvoveaeol5d_format_jpg_name_large",
+          "score": 62,
+          "operation_id": "LO2401K9EALUS:7:review_compound_or_prefixed_tag:bunker:downloaded:abstract pack",
+          "current_tags": [
+            "Lighting and Color",
+            "Sculptural",
+            "Textural",
+            "render",
+            "abstract",
+            "metallic",
+            "artificial",
+            "red",
+            "orange",
+            "white",
+            "dark purple",
+            "veins",
+            "patterns",
+            "bubbles",
+            "forms",
+            "bunker:abstract-pack",
+            "bunker:downloaded:abstract-pack"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO2401K9EALUS.info/14-ezxsbvoveaeol5d_format_jpg_name_large.jpg",
+          "has_image": true
+        }
+      ],
+      "score_min": 62,
+      "score_max": 62,
+      "suggested_decision": "edit",
+      "suggested_add_tags": [
+        "abstract"
+      ],
+      "suggested_remove_tags": [
+        "bunker:downloaded:abstract-pack"
+      ],
+      "suggestion_confidence": 0.75,
+      "suggestion_reasons": [
+        "The legacy compound tag can be represented as controlled plain tag(s).",
+        "Use an edit decision to remove the compound tag and add the suggested searchable replacement."
+      ],
+      "operation_count": 1,
+      "item_count": 1,
+      "review_hint": "Prefer an edit that splits this compound tag into controlled plain tags; approve removal only if the tag is genuinely not useful.",
+      "review_question": "Should \"bunker:downloaded:abstract-pack\" be replaced with abstract across this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 1 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    },
+    {
+      "group_id": "review_remove_blocked_tag|design|add:|remove:design",
+      "action": "review_remove_blocked_tag",
+      "raw_tag": "design",
+      "normalized_tag": "design",
+      "add_tags": [],
+      "remove_tags": [
+        "design"
+      ],
+      "review_tier": "manual_review",
+      "destructive_review": true,
+      "recommended_decision": "review",
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO26RS2J5CFFY:6:review_remove_blocked_tag:design"
+      ],
+      "samples": [
+        {
+          "eagle_id": "LO26RS2J5CFFY",
+          "name": "jumoke_None_229aa58e-4ca5-46e8-873f-76efb3da40eb",
+          "score": 62,
+          "operation_id": "LO26RS2J5CFFY:6:review_remove_blocked_tag:design",
+          "current_tags": [
+            "Textural",
+            "photo",
+            "outdoor",
+            "soft",
+            "abstract",
+            "light gray",
+            "dark gray",
+            "green",
+            "graffiti art",
+            "surface",
+            "vines",
+            "leaves",
+            "design"
+          ],
+          "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/LO26RS2J5CFFY.info/jumoke_None_229aa58e-4ca5-46e8-873f-76efb3da40eb.png",
+          "has_image": true
+        }
+      ],
+      "score_min": 62,
+      "score_max": 62,
+      "suggested_decision": "approve",
+      "suggested_add_tags": [],
+      "suggested_remove_tags": [
+        "design"
+      ],
+      "suggestion_confidence": 0.55,
+      "suggestion_reasons": [
+        "The tag is blocked because it is vague or too broad for useful search.",
+        "Edit instead of approving if a more specific controlled replacement is obvious for this group."
+      ],
+      "operation_count": 1,
+      "item_count": 1,
+      "review_hint": "Approve removal only when the tag is vague or redundant; reject if the legacy tag still carries useful search meaning.",
+      "review_question": "Is \"design\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 1 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "review_warnings": []
+    }
+  ],
+  "group_decisions": [
+    {
+      "group_id": "review_compound_or_prefixed_tag|creature/clothing|add:|remove:creature/clothing",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "edit",
+      "suggestion_confidence": 0.75,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LXL457SKZMY25:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7EY59G:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7YRYBG:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7PJ4AY:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7HRF50:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS74SU9M:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7T4YWP:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7ILAS0:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7DGGOQ:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7IYTOI:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS74G7MK:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7OC81F:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7HTC98:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS75BNR7:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7309Q2:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7UMH11:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7W2D3G:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS79S3KD:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7TEKNL:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7HQE2X:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7X0PGM:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7YT8JK:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7Z57JD:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7SKJZM:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7UPGMN:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7TUNW8:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS75W7PN:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7C6BTA:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS73CY6W:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7CQJ73:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7PWH23:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7YL886:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS71VBVX:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS8ZP3IN:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXF4POK7:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXF94KPI:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7E8468:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXFP72WO:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7162NS:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7SKCN8:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO25ILXFQ06PF:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7R3ES1:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7UF77O:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7Y49BR:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS704JE9:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7AWQ5D:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LXL457SKJB569:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "raw_tag": "Creature/Clothing",
+      "add_tags": [
+        "creature clothing",
+        "creature",
+        "fashion"
+      ],
+      "remove_tags": [
+        "Creature/Clothing"
+      ],
+      "review_question": "Should \"Creature/Clothing\" be replaced with creature clothing, creature, fashion across this group?",
+      "review_warnings": [
+        {
+          "severity": "review",
+          "code": "broad_group_addition",
+          "tag": "creature clothing",
+          "count": 47,
+          "message": "This decision would add \"creature clothing\" to 47 items."
+        },
+        {
+          "severity": "review",
+          "code": "broad_group_addition",
+          "tag": "creature",
+          "count": 47,
+          "message": "This decision would add \"creature\" to 47 items."
+        },
+        {
+          "severity": "review",
+          "code": "broad_group_addition",
+          "tag": "fashion",
+          "count": 47,
+          "message": "This decision would add \"fashion\" to 47 items."
+        },
+        {
+          "severity": "review",
+          "code": "broad_group_removal",
+          "tag": "Creature/Clothing",
+          "count": 47,
+          "message": "This decision would remove \"Creature/Clothing\" from 47 items."
+        }
+      ],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 47 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_blocked_tag|light|add:|remove:light",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.55,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "MFJ52UXLORJCP:4:review_remove_blocked_tag:light",
+        "LYQYN4ZVO35PV:5:review_remove_blocked_tag:light",
+        "LYLDGA14X0U9U:4:review_remove_blocked_tag:light",
+        "LVGJYUPK6SA9O:6:review_remove_blocked_tag:light",
+        "LYQY00DFCVE7E:4:review_remove_blocked_tag:light",
+        "LYQY00DFW3WQ1:5:review_remove_blocked_tag:light",
+        "LO26QEE4PXJEO:3:review_remove_blocked_tag:light",
+        "LO26QEE55E78U:4:review_remove_blocked_tag:light",
+        "LYQY00DFERXXY:3:review_remove_blocked_tag:light",
+        "LYQY00DFW7K1B:3:review_remove_blocked_tag:light",
+        "LO24LIYACFQ79:4:review_remove_blocked_tag:light",
+        "LYLDGA14KS6EK:5:review_remove_blocked_tag:light",
+        "LYQYN4ZVKI6ET:4:review_remove_blocked_tag:light",
+        "LO252WHH7MH9E:3:review_remove_blocked_tag:light",
+        "LYLDGA14A8AME:3:review_remove_blocked_tag:light",
+        "LO273IB3VKDZN:2:review_remove_blocked_tag:light",
+        "LO257X8RDT6JL:3:review_remove_blocked_tag:light",
+        "LYGYGYN8XN9E5:3:review_remove_blocked_tag:light",
+        "LZOOROF0J0271:5:review_remove_blocked_tag:light",
+        "LO257X8QYCZ6B:4:review_remove_blocked_tag:light",
+        "LYGYGYN8Z8U2R:5:review_remove_blocked_tag:light",
+        "LYFXZLVS7E0DQ:3:review_remove_blocked_tag:light",
+        "LO273IB3YWWU7:5:review_remove_blocked_tag:light",
+        "LO282XEQP7DIR:4:review_remove_blocked_tag:light",
+        "LO281YATB2DK2:4:review_remove_blocked_tag:light",
+        "LO24N121WBKQS:4:review_remove_blocked_tag:light",
+        "LO2401KAK1GH8:3:review_remove_blocked_tag:light",
+        "LO24LIYAKVSZO:7:review_remove_blocked_tag:light",
+        "LO24N1214RF20:7:review_remove_blocked_tag:light",
+        "LO2401K98MPJ4:4:review_remove_blocked_tag:light"
+      ],
+      "raw_tag": "light",
+      "add_tags": [],
+      "remove_tags": [
+        "light"
+      ],
+      "review_question": "Is \"light\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [
+        {
+          "severity": "review",
+          "code": "broad_group_removal",
+          "tag": "light",
+          "count": 30,
+          "message": "This decision would remove \"light\" from 30 items."
+        }
+      ],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 30 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "replace_blocked_with_canonical|textural|add:texture|remove:textural",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.8,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LXL457SKZMY25:2:replace_blocked_with_canonical:textural",
+        "LO26QEE4PXJEO:1:replace_blocked_with_canonical:textural",
+        "LO26QEE55E78U:1:replace_blocked_with_canonical:textural",
+        "LVGLDN8Q3N3MJ:1:replace_blocked_with_canonical:textural",
+        "LO2401K946A0L:1:replace_blocked_with_canonical:textural",
+        "LO2401K9TV0GS:1:replace_blocked_with_canonical:textural",
+        "LO2401K9EALUS:2:replace_blocked_with_canonical:textural",
+        "LO26RS2J5CFFY:1:replace_blocked_with_canonical:textural",
+        "LX2N7E00FGGEU:2:replace_blocked_with_canonical:textural",
+        "LZOOROF0J0271:1:replace_blocked_with_canonical:textural",
+        "LO2401KAK1GH8:1:replace_blocked_with_canonical:textural",
+        "LXL457SKJB569:2:replace_blocked_with_canonical:textural",
+        "LYFXYPW5LOT7B:2:replace_blocked_with_canonical:textural",
+        "LO2401K98MPJ4:1:replace_blocked_with_canonical:textural"
+      ],
+      "raw_tag": "Textural",
+      "add_tags": [
+        "texture"
+      ],
+      "remove_tags": [
+        "Textural"
+      ],
+      "review_question": "Does replacing Textural with texture preserve useful search meaning?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 14 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_blocked_tag|lighting and color|add:|remove:lighting and color",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.55,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO24RLS7EY59G:2:review_remove_blocked_tag:lighting and color",
+        "LYZBSNBV9GRP3:1:review_remove_blocked_tag:lighting and color",
+        "LVGLDN8Q3N3MJ:2:review_remove_blocked_tag:lighting and color",
+        "LO24N121UH86I:1:review_remove_blocked_tag:lighting and color",
+        "LO2401K9EALUS:1:review_remove_blocked_tag:lighting and color",
+        "LX2N7E00FGGEU:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8RDT6JL:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8QYCZ6B:1:review_remove_blocked_tag:lighting and color",
+        "LO282XEQP7DIR:1:review_remove_blocked_tag:lighting and color",
+        "LO281YATB2DK2:1:review_remove_blocked_tag:lighting and color",
+        "LO24N121WBKQS:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8RNLF4F:1:review_remove_blocked_tag:lighting and color",
+        "LO24LIYAKVSZO:2:review_remove_blocked_tag:lighting and color",
+        "LO24N1214RF20:1:review_remove_blocked_tag:lighting and color"
+      ],
+      "raw_tag": "Lighting and Color",
+      "add_tags": [],
+      "remove_tags": [
+        "Lighting and Color"
+      ],
+      "review_question": "Is \"Lighting and Color\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 14 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_blocked_tag|color|add:|remove:color",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.55,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LYQYN4ZVO35PV:1:review_remove_blocked_tag:color",
+        "LYQY00DFCVE7E:1:review_remove_blocked_tag:color",
+        "LYQY00DFW3WQ1:1:review_remove_blocked_tag:color",
+        "LYQY00DFERXXY:1:review_remove_blocked_tag:color",
+        "LYQY00DFW7K1B:1:review_remove_blocked_tag:color",
+        "LYQYN4ZVKI6ET:1:review_remove_blocked_tag:color",
+        "LYQY00DFS8P0H:1:review_remove_blocked_tag:color",
+        "LYQY00DFHHGSK:1:review_remove_blocked_tag:color",
+        "LYFXYPW5LOT7B:6:review_remove_blocked_tag:color"
+      ],
+      "raw_tag": "Color",
+      "add_tags": [],
+      "remove_tags": [
+        "Color"
+      ],
+      "review_question": "Is \"Color\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 9 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_generic_tag|artwork|add:|remove:artwork",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.6,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "MFJ52UXLORJCP:1:review_remove_generic_tag:artwork",
+        "LYLDGA14X0U9U:1:review_remove_generic_tag:artwork",
+        "LYLDY24SSPLLI:1:review_remove_generic_tag:artwork",
+        "LO2401K946A0L:2:review_remove_generic_tag:artwork",
+        "LO2401K9TV0GS:2:review_remove_generic_tag:artwork",
+        "LYLDGA14KS6EK:2:review_remove_generic_tag:artwork",
+        "LYLDGA14A8AME:1:review_remove_generic_tag:artwork",
+        "LO273IB3YWWU7:2:review_remove_generic_tag:artwork",
+        "LYLDY24S8PDI1:1:review_remove_generic_tag:artwork"
+      ],
+      "raw_tag": "artwork",
+      "add_tags": [],
+      "remove_tags": [
+        "artwork"
+      ],
+      "review_question": "Is \"artwork\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 9 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_blocked_tag|cool|add:|remove:cool",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.55,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO24N121UH86I:4:review_remove_blocked_tag:cool",
+        "LO24LIYACFQ79:5:review_remove_blocked_tag:cool",
+        "LO273IB3VKDZN:3:review_remove_blocked_tag:cool",
+        "LO273IB3WT1AP:1:review_remove_blocked_tag:cool"
+      ],
+      "raw_tag": "cool",
+      "add_tags": [],
+      "remove_tags": [
+        "cool"
+      ],
+      "review_question": "Is \"cool\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 4 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_blocked_tag|art|add:|remove:art",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.55,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LVGJYUPK6SA9O:4:review_remove_blocked_tag:art",
+        "LYLDY24SSPLLI:2:review_remove_blocked_tag:art"
+      ],
+      "raw_tag": "art",
+      "add_tags": [],
+      "remove_tags": [
+        "art"
+      ],
+      "review_question": "Is \"art\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 2 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_blocked_tag|image|add:|remove:image",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.55,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "MFJ52UXLORJCP:7:review_remove_blocked_tag:image",
+        "LWONN91C5B4H0:5:review_remove_blocked_tag:image"
+      ],
+      "raw_tag": "image",
+      "add_tags": [],
+      "remove_tags": [
+        "image"
+      ],
+      "review_question": "Is \"image\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 2 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_compound_or_prefixed_tag|bunker:abstract pack|add:|remove:bunker:abstract pack",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "edit",
+      "suggestion_confidence": 0.75,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO2401K9EALUS:6:review_compound_or_prefixed_tag:bunker:abstract pack"
+      ],
+      "raw_tag": "bunker:abstract-pack",
+      "add_tags": [
+        "abstract"
+      ],
+      "remove_tags": [
+        "bunker:abstract-pack"
+      ],
+      "review_question": "Should \"bunker:abstract-pack\" be replaced with abstract across this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 1 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_compound_or_prefixed_tag|bunker:downloaded:abstract pack|add:|remove:bunker:downloaded:abstract pack",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "edit",
+      "suggestion_confidence": 0.75,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO2401K9EALUS:7:review_compound_or_prefixed_tag:bunker:downloaded:abstract pack"
+      ],
+      "raw_tag": "bunker:downloaded:abstract-pack",
+      "add_tags": [
+        "abstract"
+      ],
+      "remove_tags": [
+        "bunker:downloaded:abstract-pack"
+      ],
+      "review_question": "Should \"bunker:downloaded:abstract-pack\" be replaced with abstract across this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 1 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    },
+    {
+      "group_id": "review_remove_blocked_tag|design|add:|remove:design",
+      "decision": "pending",
+      "recommended_decision": "review",
+      "suggested_decision": "approve",
+      "suggestion_confidence": 0.55,
+      "allowed_decisions": [
+        "approve",
+        "reject",
+        "edit"
+      ],
+      "operation_ids": [
+        "LO26RS2J5CFFY:6:review_remove_blocked_tag:design"
+      ],
+      "raw_tag": "design",
+      "add_tags": [],
+      "remove_tags": [
+        "design"
+      ],
+      "review_question": "Is \"design\" too vague or low-signal to keep as an Eagle-visible tag for this group?",
+      "review_warnings": [],
+      "decision_effects": {
+        "approve": "Apply add/remove tags exactly as shown for 1 operation(s).",
+        "reject": "Preserve the current Eagle tags for this group.",
+        "edit": "Use the edited add_tags/remove_tags from group_decisions for each operation in this group."
+      },
+      "reviewer_note": ""
+    }
+  ],
+  "notes": [
+    "This is a no-write grouped review artifact for pending cleanup operations.",
+    "Edit group_decisions to approve, reject, or edit recurring cleanup patterns, then pass this file to cleanup-plan --edits.",
+    "Item-level operation_ids are preserved so grouped decisions still resolve individual cleanup operations."
+  ]
+}

@@ -1,0 +1,2121 @@
+{
+  "kind": "eagle_enrichment_plan",
+  "generated_at": "2026-05-26T01:27:59.312Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "source_artifacts": {
+    "audit": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+    "description_audit": "reports/eagle-description-audit-current.json",
+    "tag_inventory": "reports/eagle-tag-inventory-current.json",
+    "search_eval": "reports/eagle-search-eval-current.json"
+  },
+  "options": {
+    "batch_size": 12,
+    "top_limit": 50
+  },
+  "summary": {
+    "active_items": 7973,
+    "missing_description_count": 1165,
+    "weak_description_count": 1323,
+    "missing_core_facets": 7972,
+    "search_eval_warning_count": 0,
+    "tag_review_assignment_count": 57693,
+    "batch_count": 7,
+    "proposal_batch_count": 6
+  },
+  "operating_policy": {
+    "preserve_existing_metadata": true,
+    "proposal_only_before_review": true,
+    "apply_to_eagle_requires_reviewed_safe_tags": true,
+    "overwrite_existing_descriptions_by_default": false
+  },
+  "batches": [
+    {
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false,
+      "id": "description-gaps",
+      "label": "Generate missing visual descriptions",
+      "kind": "proposal_batch",
+      "priority": 100,
+      "source": "description_audit",
+      "item_count": 50,
+      "candidate_ids": [
+        "MPGJ1R1KTQXC0",
+        "MMAJI5HSB6X10",
+        "MMAJI5HQ3ELJG",
+        "MI30PG4J83F8P",
+        "MI30PHQ9RW6NB",
+        "MLH8DCEHEAID4",
+        "MI30PI2566OKC",
+        "MM7OQH878DOLO",
+        "MLH8DBQM2UVHC",
+        "MI30PMM2PAJOX",
+        "MI30PGG5BM7PV",
+        "MI30PLM35LI7P",
+        "MI30PKSNDTPBW",
+        "MI30PKSQFPHB8",
+        "MLH8DC5FM8PKL",
+        "MLH8DEYQKHAE9",
+        "MPGJ1PV3TEOAG",
+        "MPGJ1RAO42VU1",
+        "MI30PPPISXTFJ",
+        "MMAJI5JQKA7YQ",
+        "MI30PM8AW9K2I",
+        "MI30PFYHWVBCV",
+        "MM7OQH0TSH2CP",
+        "MI30PQDZ03BT7",
+        "MI30POGDOIPZW",
+        "MMAJI56AQE8NE",
+        "MMAJI5S83LYYY",
+        "MMAJI5R7HRQG4",
+        "MI30PN4BES8PC",
+        "MLH8DDN6XUIY2",
+        "MM7OQHHHCWMYK",
+        "MLH8DF6HXWSK1",
+        "MLH8DF7UOPWUR",
+        "MLH8DF0HIU0DJ",
+        "MI30PL7KCAA0W",
+        "MI30PL7KDUD1A",
+        "MI30PPF3P0OV0",
+        "MPGJ1QUYZJ8R0",
+        "MPGJ1TLP32AI8",
+        "MI30PIOTQYC7W",
+        "MPGJ1UM4TLGEU",
+        "MLH8DE0HL4RCJ",
+        "MLH8DE5FDJZCC",
+        "MLH8DE61XYLHZ",
+        "MLH8DBY3UYAS2",
+        "MLH8DBY3KTIQY",
+        "MI30PHLBVA6J8",
+        "MMA13LYEVX4VX",
+        "MMAJI51F4R2FK",
+        "MMAJI5RAL7E5X"
+      ],
+      "sample_items": [
+        {
+          "eagle_id": "MPGJ1R1KTQXC0",
+          "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HSB6X10",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HQ3ELJG",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PG4J83F8P",
+          "name": "@_GVNTHER_ Excalibur (1981)",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PI2566OKC",
+          "name": "@_narwhal____ (2)",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MM7OQH878DOLO",
+          "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DBQM2UVHC",
+          "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PMM2PAJOX",
+          "name": "@_Strange_House",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PGG5BM7PV",
+          "name": "@03459k",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PLM35LI7P",
+          "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+          "audit_score": 33,
+          "quality_score": 0,
+          "recommendation": "generate_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        }
+      ],
+      "prepare_command": "node bin/eagle-kit.js propose --ids MPGJ1R1KTQXC0,MMAJI5HSB6X10,MMAJI5HQ3ELJG,MI30PG4J83F8P,MI30PHQ9RW6NB,MLH8DCEHEAID4,MI30PI2566OKC,MM7OQH878DOLO,MLH8DBQM2UVHC,MI30PMM2PAJOX,MI30PGG5BM7PV,MI30PLM35LI7P --include-images --limit 12 --out reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+      "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+      "reason": "Missing descriptions directly reduce search quality and can be filled through proposal-only AI without overwriting existing annotations.",
+      "rank": 1
+    },
+    {
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false,
+      "id": "missing-composition",
+      "label": "Fill missing composition facet",
+      "kind": "proposal_batch",
+      "priority": 92,
+      "source": "metadata_audit",
+      "item_count": 7716,
+      "candidate_ids": [
+        "MPGJ1R1KTQXC0",
+        "MMAJI5HSB6X10",
+        "MMAJI5HQ3ELJG",
+        "MI30PG4J83F8P",
+        "MI30PHQ9RW6NB",
+        "MLH8DCEHEAID4",
+        "MI30PI2566OKC",
+        "MM7OQH878DOLO",
+        "MLH8DBQM2UVHC",
+        "MI30PMM2PAJOX",
+        "MI30PGG5BM7PV",
+        "MI30PLM35LI7P",
+        "MI30PKSNDTPBW",
+        "MI30PKSQFPHB8",
+        "MLH8DC5FM8PKL",
+        "MLH8DEYQKHAE9",
+        "MPGJ1PV3TEOAG",
+        "MPGJ1RAO42VU1",
+        "MI30PPPISXTFJ",
+        "MMAJI5JQKA7YQ",
+        "MI30PM8AW9K2I",
+        "MI30PFYHWVBCV",
+        "MM7OQH0TSH2CP",
+        "MI30PQDZ03BT7",
+        "MI30POGDOIPZW",
+        "MMAJI56AQE8NE",
+        "MMAJI5S83LYYY",
+        "MMAJI5R7HRQG4",
+        "MI30PN4BES8PC",
+        "MLH8DDN6XUIY2",
+        "MM7OQHHHCWMYK",
+        "MLH8DF6HXWSK1",
+        "MLH8DF7UOPWUR",
+        "MLH8DF0HIU0DJ",
+        "MI30PL7KCAA0W",
+        "MI30PL7KDUD1A",
+        "MI30PPF3P0OV0",
+        "MPGJ1QUYZJ8R0",
+        "MPGJ1TLP32AI8",
+        "MI30PIOTQYC7W",
+        "MPGJ1UM4TLGEU",
+        "MLH8DE0HL4RCJ",
+        "MLH8DE5FDJZCC",
+        "MLH8DE61XYLHZ",
+        "MLH8DBY3UYAS2",
+        "MLH8DBY3KTIQY",
+        "MI30PHLBVA6J8",
+        "MMA13LYEVX4VX",
+        "MMAJI51F4R2FK",
+        "MMAJI5RAL7E5X"
+      ],
+      "sample_items": [
+        {
+          "eagle_id": "MPGJ1R1KTQXC0",
+          "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HSB6X10",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HQ3ELJG",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PG4J83F8P",
+          "name": "@_GVNTHER_ Excalibur (1981)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PI2566OKC",
+          "name": "@_narwhal____ (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MM7OQH878DOLO",
+          "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DBQM2UVHC",
+          "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PMM2PAJOX",
+          "name": "@_Strange_House",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PGG5BM7PV",
+          "name": "@03459k",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PLM35LI7P",
+          "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        }
+      ],
+      "prepare_command": "node bin/eagle-kit.js propose --missing-facet composition --include-images --limit 12 --out reports/eagle-ai-proposal-run-missing-composition-prepared.json",
+      "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-missing-composition-prepared.json",
+      "reason": "composition coverage is 3% (7716 missing items).",
+      "rank": 2
+    },
+    {
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false,
+      "id": "weak-descriptions",
+      "label": "Expand weak or source-like descriptions",
+      "kind": "proposal_batch",
+      "priority": 80,
+      "source": "description_audit",
+      "item_count": 50,
+      "candidate_ids": [
+        "MJ2T1QUENAGN6",
+        "MJ2T1QY79QNBU",
+        "MJ2T1QY78S2X1",
+        "MJ2T1QYVN8MMS",
+        "MJ2T1R0AHJZ54",
+        "MJ2T1QZQBMLEL",
+        "MJ2T1R043M77A",
+        "MJ2T1QZYUZPHL",
+        "MJ2T1QZW5ZNZT",
+        "MJ2T1R0NU6FEL",
+        "MJ2T1QTS7T5XE",
+        "MJ2T1QY2DHTRZ",
+        "MJ2T1QWQGDF5U",
+        "MJ2T1QY7KFB5T",
+        "MJ2T1QUE62YXC",
+        "MJ2T1QUERC354",
+        "MJ2T1QVH1KF1N",
+        "MJ2T1QY7FHDOW",
+        "MJ2T1QSLFZO1F",
+        "MO98RXITW93CG",
+        "MO98RXITDQJNP",
+        "MO98RXITKD7XD",
+        "MO98RXIT8MHM7",
+        "MO98RXIUO5L7B",
+        "MO98RXIUP89WO",
+        "MO98RXIUHK2Y7",
+        "MO98RXIU2483K",
+        "MO98RXIUP3H66",
+        "MO98RXIUNMXKU",
+        "MO98RXIUXM9R2",
+        "MO98RXIU3XOY6",
+        "MO98RXIU53DSF",
+        "MO98RXIUP776S",
+        "MO98RXIUEVTR8",
+        "MO98RXIUWUI7Q",
+        "MO98RXIVBLQUS",
+        "MO98RXIV2AXEY",
+        "MO98RXIVQWWE9",
+        "MO98RXIV9EJHU",
+        "MO98RXIV9PR7L",
+        "MO98RXIVCNOWY",
+        "MO98RXIVLOCQK",
+        "MO98RXIVHKMLH",
+        "MO98RXIVHG2JS",
+        "MO98RXIVWPMQY",
+        "MO98RXIVSVH7A",
+        "MO98RXIWV08DM",
+        "MO98RXIW1H6XK",
+        "MO98RXIW6SIS0",
+        "MO98RXIW5TWPN"
+      ],
+      "sample_items": [
+        {
+          "eagle_id": "MJ2T1QUENAGN6",
+          "name": "Survival Condo",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QY79QNBU",
+          "name": "Survival Condo (10)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QY78S2X1",
+          "name": "Survival Condo (11)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QYVN8MMS",
+          "name": "Survival Condo (12)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1R0AHJZ54",
+          "name": "Survival Condo (13)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QZQBMLEL",
+          "name": "Survival Condo (14)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1R043M77A",
+          "name": "Survival Condo (15)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QZYUZPHL",
+          "name": "Survival Condo (16)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QZW5ZNZT",
+          "name": "Survival Condo (17)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1R0NU6FEL",
+          "name": "Survival Condo (18)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QTS7T5XE",
+          "name": "Survival Condo (2)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MJ2T1QY2DHTRZ",
+          "name": "Survival Condo (3)",
+          "audit_score": 52,
+          "quality_score": 0,
+          "recommendation": "replace_source_note_with_visual_description",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "below_minimum_tags",
+            "thin_tags",
+            "unmapped_tags",
+            "missing_core_facets"
+          ]
+        }
+      ],
+      "prepare_command": "node bin/eagle-kit.js propose --ids MJ2T1QUENAGN6,MJ2T1QY79QNBU,MJ2T1QY78S2X1,MJ2T1QYVN8MMS,MJ2T1R0AHJZ54,MJ2T1QZQBMLEL,MJ2T1R043M77A,MJ2T1QZYUZPHL,MJ2T1QZW5ZNZT,MJ2T1R0NU6FEL,MJ2T1QTS7T5XE,MJ2T1QY2DHTRZ --include-images --limit 12 --out reports/eagle-ai-proposal-run-weak-descriptions-prepared.json",
+      "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-weak-descriptions-prepared.json",
+      "reason": "Thin/source-like annotations should become reviewable replacement proposals, not automatic overwrites.",
+      "rank": 3
+    },
+    {
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false,
+      "id": "missing-subject",
+      "label": "Fill missing subject facet",
+      "kind": "proposal_batch",
+      "priority": 71,
+      "source": "metadata_audit",
+      "item_count": 6099,
+      "candidate_ids": [
+        "MPGJ1R1KTQXC0",
+        "MMAJI5HSB6X10",
+        "MMAJI5HQ3ELJG",
+        "MI30PG4J83F8P",
+        "MI30PHQ9RW6NB",
+        "MLH8DCEHEAID4",
+        "MI30PI2566OKC",
+        "MM7OQH878DOLO",
+        "MLH8DBQM2UVHC",
+        "MI30PMM2PAJOX",
+        "MI30PGG5BM7PV",
+        "MI30PLM35LI7P",
+        "MI30PKSNDTPBW",
+        "MI30PKSQFPHB8",
+        "MLH8DC5FM8PKL",
+        "MLH8DEYQKHAE9",
+        "MPGJ1PV3TEOAG",
+        "MPGJ1RAO42VU1",
+        "MI30PPPISXTFJ",
+        "MMAJI5JQKA7YQ",
+        "MI30PM8AW9K2I",
+        "MI30PFYHWVBCV",
+        "MM7OQH0TSH2CP",
+        "MI30PQDZ03BT7",
+        "MI30POGDOIPZW",
+        "MMAJI56AQE8NE",
+        "MMAJI5S83LYYY",
+        "MMAJI5R7HRQG4",
+        "MI30PN4BES8PC",
+        "MLH8DDN6XUIY2",
+        "MM7OQHHHCWMYK",
+        "MLH8DF6HXWSK1",
+        "MLH8DF7UOPWUR",
+        "MLH8DF0HIU0DJ",
+        "MI30PL7KCAA0W",
+        "MI30PL7KDUD1A",
+        "MI30PPF3P0OV0",
+        "MPGJ1QUYZJ8R0",
+        "MPGJ1TLP32AI8",
+        "MI30PIOTQYC7W",
+        "MPGJ1UM4TLGEU",
+        "MLH8DE0HL4RCJ",
+        "MLH8DE5FDJZCC",
+        "MLH8DE61XYLHZ",
+        "MLH8DBY3UYAS2",
+        "MLH8DBY3KTIQY",
+        "MI30PHLBVA6J8",
+        "MMA13LYEVX4VX",
+        "MMAJI51F4R2FK",
+        "MMAJI5RAL7E5X"
+      ],
+      "sample_items": [
+        {
+          "eagle_id": "MPGJ1R1KTQXC0",
+          "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HSB6X10",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HQ3ELJG",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PG4J83F8P",
+          "name": "@_GVNTHER_ Excalibur (1981)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PI2566OKC",
+          "name": "@_narwhal____ (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MM7OQH878DOLO",
+          "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DBQM2UVHC",
+          "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PMM2PAJOX",
+          "name": "@_Strange_House",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PGG5BM7PV",
+          "name": "@03459k",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PLM35LI7P",
+          "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        }
+      ],
+      "prepare_command": "node bin/eagle-kit.js propose --missing-facet subject --include-images --limit 12 --out reports/eagle-ai-proposal-run-missing-subject-prepared.json",
+      "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-missing-subject-prepared.json",
+      "reason": "subject coverage is 24% (6099 missing items).",
+      "rank": 4
+    },
+    {
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false,
+      "id": "legacy-tag-cleanup",
+      "label": "Review high-impact legacy tag cleanup",
+      "kind": "cleanup_review",
+      "priority": 70,
+      "source": "tag_inventory",
+      "item_count": 57693,
+      "candidate_ids": [],
+      "sample_items": [
+        {
+          "eagle_id": "dark",
+          "name": "dark -> dark palette",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "color"
+          ]
+        },
+        {
+          "eagle_id": "even",
+          "name": "even -> even lighting",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "lighting"
+          ]
+        },
+        {
+          "eagle_id": "bright",
+          "name": "bright -> bright lighting",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "lighting"
+          ]
+        },
+        {
+          "eagle_id": "gray",
+          "name": "gray -> grey",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "color"
+          ]
+        },
+        {
+          "eagle_id": "winamp",
+          "name": "Winamp -> UI design",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "domain"
+          ]
+        },
+        {
+          "eagle_id": "dim",
+          "name": "dim -> low key",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "lighting"
+          ]
+        },
+        {
+          "eagle_id": "environments",
+          "name": "Environments -> environment",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "content_type"
+          ]
+        },
+        {
+          "eagle_id": "figure",
+          "name": "figure -> character",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "subject"
+          ]
+        },
+        {
+          "eagle_id": "set design",
+          "name": "Set Design -> production design",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "domain"
+          ]
+        },
+        {
+          "eagle_id": "buildings",
+          "name": "buildings -> architecture",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "domain"
+          ]
+        },
+        {
+          "eagle_id": "light",
+          "name": "light -> light",
+          "recommendation": "remove_or_replace_vague_tag",
+          "issues": [
+            "blocked"
+          ],
+          "missing_facets": []
+        },
+        {
+          "eagle_id": "dramatic",
+          "name": "dramatic -> dramatic lighting",
+          "recommendation": "review_cleanup_replacement",
+          "issues": [
+            "normalize"
+          ],
+          "missing_facets": [
+            "lighting"
+          ]
+        }
+      ],
+      "prepare_command": "node bin/eagle-kit.js cleanup-impact --cleanup-plan reports/eagle-cleanup-plan-suggested-preview.json --apply-plan reports/eagle-cleanup-apply-plan-suggested-preview.json",
+      "manifest_command": "",
+      "reason": "Cleanup remains review-first; suggested cleanup previews are not human approval for Eagle writes.",
+      "rank": 5
+    },
+    {
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false,
+      "id": "missing-domain",
+      "label": "Fill missing domain facet",
+      "kind": "proposal_batch",
+      "priority": 65,
+      "source": "metadata_audit",
+      "item_count": 5571,
+      "candidate_ids": [
+        "MPGJ1R1KTQXC0",
+        "MMAJI5HSB6X10",
+        "MMAJI5HQ3ELJG",
+        "MI30PG4J83F8P",
+        "MI30PHQ9RW6NB",
+        "MLH8DCEHEAID4",
+        "MI30PI2566OKC",
+        "MM7OQH878DOLO",
+        "MLH8DBQM2UVHC",
+        "MI30PMM2PAJOX",
+        "MI30PGG5BM7PV",
+        "MI30PLM35LI7P",
+        "MI30PKSNDTPBW",
+        "MI30PKSQFPHB8",
+        "MLH8DC5FM8PKL",
+        "MLH8DEYQKHAE9",
+        "MPGJ1PV3TEOAG",
+        "MPGJ1RAO42VU1",
+        "MI30PPPISXTFJ",
+        "MMAJI5JQKA7YQ",
+        "MI30PM8AW9K2I",
+        "MI30PFYHWVBCV",
+        "MM7OQH0TSH2CP",
+        "MI30PQDZ03BT7",
+        "MI30POGDOIPZW",
+        "MMAJI56AQE8NE",
+        "MMAJI5S83LYYY",
+        "MMAJI5R7HRQG4",
+        "MI30PN4BES8PC",
+        "MLH8DDN6XUIY2",
+        "MM7OQHHHCWMYK",
+        "MLH8DF6HXWSK1",
+        "MLH8DF7UOPWUR",
+        "MLH8DF0HIU0DJ",
+        "MI30PL7KCAA0W",
+        "MI30PL7KDUD1A",
+        "MI30PPF3P0OV0",
+        "MPGJ1QUYZJ8R0",
+        "MPGJ1TLP32AI8",
+        "MI30PIOTQYC7W",
+        "MPGJ1UM4TLGEU",
+        "MLH8DE0HL4RCJ",
+        "MLH8DE5FDJZCC",
+        "MLH8DE61XYLHZ",
+        "MLH8DBY3UYAS2",
+        "MLH8DBY3KTIQY",
+        "MI30PHLBVA6J8",
+        "MMA13LYEVX4VX",
+        "MMAJI51F4R2FK",
+        "MMAJI5RAL7E5X"
+      ],
+      "sample_items": [
+        {
+          "eagle_id": "MPGJ1R1KTQXC0",
+          "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HSB6X10",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HQ3ELJG",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PG4J83F8P",
+          "name": "@_GVNTHER_ Excalibur (1981)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PI2566OKC",
+          "name": "@_narwhal____ (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MM7OQH878DOLO",
+          "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DBQM2UVHC",
+          "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PMM2PAJOX",
+          "name": "@_Strange_House",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PGG5BM7PV",
+          "name": "@03459k",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PLM35LI7P",
+          "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        }
+      ],
+      "prepare_command": "node bin/eagle-kit.js propose --missing-facet domain --include-images --limit 12 --out reports/eagle-ai-proposal-run-missing-domain-prepared.json",
+      "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-missing-domain-prepared.json",
+      "reason": "domain coverage is 30% (5571 missing items).",
+      "rank": 6
+    },
+    {
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false,
+      "id": "missing-style",
+      "label": "Fill missing style facet",
+      "kind": "proposal_batch",
+      "priority": 64,
+      "source": "metadata_audit",
+      "item_count": 5501,
+      "candidate_ids": [
+        "MPGJ1R1KTQXC0",
+        "MMAJI5HSB6X10",
+        "MMAJI5HQ3ELJG",
+        "MI30PG4J83F8P",
+        "MI30PHQ9RW6NB",
+        "MLH8DCEHEAID4",
+        "MI30PI2566OKC",
+        "MM7OQH878DOLO",
+        "MLH8DBQM2UVHC",
+        "MI30PMM2PAJOX",
+        "MI30PGG5BM7PV",
+        "MI30PLM35LI7P",
+        "MI30PKSNDTPBW",
+        "MI30PKSQFPHB8",
+        "MLH8DC5FM8PKL",
+        "MLH8DEYQKHAE9",
+        "MPGJ1PV3TEOAG",
+        "MPGJ1RAO42VU1",
+        "MI30PPPISXTFJ",
+        "MMAJI5JQKA7YQ",
+        "MI30PM8AW9K2I",
+        "MI30PFYHWVBCV",
+        "MM7OQH0TSH2CP",
+        "MI30PQDZ03BT7",
+        "MI30POGDOIPZW",
+        "MMAJI56AQE8NE",
+        "MMAJI5S83LYYY",
+        "MMAJI5R7HRQG4",
+        "MI30PN4BES8PC",
+        "MLH8DDN6XUIY2",
+        "MM7OQHHHCWMYK",
+        "MLH8DF6HXWSK1",
+        "MLH8DF7UOPWUR",
+        "MLH8DF0HIU0DJ",
+        "MI30PL7KCAA0W",
+        "MI30PL7KDUD1A",
+        "MI30PPF3P0OV0",
+        "MPGJ1QUYZJ8R0",
+        "MPGJ1TLP32AI8",
+        "MI30PIOTQYC7W",
+        "MPGJ1UM4TLGEU",
+        "MLH8DE0HL4RCJ",
+        "MLH8DE5FDJZCC",
+        "MLH8DE61XYLHZ",
+        "MLH8DBY3UYAS2",
+        "MLH8DBY3KTIQY",
+        "MI30PHLBVA6J8",
+        "MMA13LYEVX4VX",
+        "MMAJI51F4R2FK",
+        "MMAJI5RAL7E5X"
+      ],
+      "sample_items": [
+        {
+          "eagle_id": "MPGJ1R1KTQXC0",
+          "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HSB6X10",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MMAJI5HQ3ELJG",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PG4J83F8P",
+          "name": "@_GVNTHER_ Excalibur (1981)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PI2566OKC",
+          "name": "@_narwhal____ (2)",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MM7OQH878DOLO",
+          "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MLH8DBQM2UVHC",
+          "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PMM2PAJOX",
+          "name": "@_Strange_House",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PGG5BM7PV",
+          "name": "@03459k",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        },
+        {
+          "eagle_id": "MI30PLM35LI7P",
+          "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+          "audit_score": 33,
+          "quality_score": null,
+          "recommendation": "",
+          "missing_facets": [
+            "subject",
+            "medium",
+            "domain",
+            "style",
+            "lighting",
+            "color",
+            "composition"
+          ],
+          "issues": [
+            "untagged",
+            "missing_description",
+            "missing_core_facets"
+          ]
+        }
+      ],
+      "prepare_command": "node bin/eagle-kit.js propose --missing-facet style --include-images --limit 12 --out reports/eagle-ai-proposal-run-missing-style-prepared.json",
+      "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-missing-style-prepared.json",
+      "reason": "style coverage is 31% (5501 missing items).",
+      "rank": 7
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-05-23T07:19:52.284Z",
+  "dry_run": true,
+  "approved_only": true,
+  "planned": [
+    {
+      "proposal_id": null,
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "action": "add_tags",
+      "before_tags": [],
+      "after_tags": [
+        "illustration",
+        "graphic",
+        "blue",
+        "cyan",
+        "outdoor",
+        "urban",
+        "natural light",
+        "wide shot",
+        "playful",
+        "pattern",
+        "color reference"
+      ],
+      "applied_tags": [
+        "illustration",
+        "graphic",
+        "blue",
+        "cyan",
+        "outdoor",
+        "urban",
+        "natural light",
+        "wide shot",
+        "playful",
+        "pattern",
+        "color reference"
+      ],
+      "skipped_tags": [
+        "mural",
+        "duck",
+        "liquid",
+        "construction wall"
+      ],
+      "status": "approved"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "MMAJI5HSB6X10",
+      "action": "add_tags",
+      "before_tags": [],
+      "after_tags": [
+        "photo",
+        "collage",
+        "architecture",
+        "metal",
+        "pattern",
+        "white",
+        "black",
+        "urban",
+        "close up",
+        "material reference",
+        "texture reference"
+      ],
+      "applied_tags": [
+        "photo",
+        "collage",
+        "architecture",
+        "metal",
+        "pattern",
+        "white",
+        "black",
+        "urban",
+        "close up",
+        "material reference",
+        "texture reference"
+      ],
+      "skipped_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "status": "approved"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "action": "add_tags",
+      "before_tags": [],
+      "after_tags": [
+        "graphic",
+        "graphic design",
+        "pattern",
+        "metal",
+        "black",
+        "white",
+        "monochrome",
+        "high contrast",
+        "line",
+        "close up",
+        "texture reference"
+      ],
+      "applied_tags": [
+        "graphic",
+        "graphic design",
+        "pattern",
+        "metal",
+        "black",
+        "white",
+        "monochrome",
+        "high contrast",
+        "line",
+        "close up",
+        "texture reference"
+      ],
+      "skipped_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "status": "approved"
+    }
+  ],
+  "skipped": [],
+  "summary": {
+    "planned_count": 3,
+    "skipped_count": 0,
+    "additive_tag_count": 33
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "kind": "proposals",
+  "rows": {
+    "eagle_ai_proposal_runs": [
+      {
+        "taxonomy_slug": "default",
+        "taxonomy_version": "0.3.0",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "status": "pending",
+        "selection": {
+          "artifact_path": "reports/eagle-ai-proposal-run-dry-untagged-reviewed.json",
+          "sha256": "a41df43563a8c5dcf8fb8c2c1589de92df15b427dea6969775c7fa8e604ed521",
+          "bytes": 35075,
+          "item_count": 3
+        },
+        "summary": {
+          "approved": 0,
+          "rejected": 0,
+          "pending": 3
+        },
+        "completed_at": null
+      }
+    ],
+    "eagle_ai_proposals": []
+  }
+}

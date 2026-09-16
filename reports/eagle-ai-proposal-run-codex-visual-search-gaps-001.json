@@ -1,0 +1,1025 @@
+{
+  "created_at": "2026-05-25T03:00:20.331Z",
+  "provider": "codex-visual",
+  "model": "codex-visual-review",
+  "prompt_version": "eagle-metadata-v1:manual",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "status": "completed",
+  "source": "codex-visual-review",
+  "proposals": [
+    {
+      "eagle_id": "LVGK3FGBYYWCC",
+      "name": "Posts liked by sam @cyberjock11  X",
+      "audit_score": 75,
+      "audit_issues": [
+        "normalization_candidates",
+        "unmapped_tags",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "LVGK3FGBYYWCC",
+        "name": "Posts liked by sam @cyberjock11  X",
+        "current_tags": [
+          "Cyber hyper reality",
+          "Video Game Art",
+          "Media Art",
+          "screenshot",
+          "virtual space",
+          "uniform",
+          "pixelated",
+          "light-colored",
+          "dark green",
+          "light blue",
+          "pink",
+          "rectangular frames",
+          "block structures",
+          "inventory bar",
+          "slots",
+          "map-like items",
+          "corners"
+        ],
+        "proposed_tags": [
+          "screenshot",
+          "video game",
+          "virtual environment",
+          "simulation",
+          "game-like",
+          "pixelated",
+          "synthetic",
+          "green",
+          "pink",
+          "blue",
+          "light palette",
+          "pastel",
+          "wide shot",
+          "centered",
+          "front view",
+          "environment reference",
+          "composition reference",
+          "UI reference",
+          "cyber reality"
+        ],
+        "safe_auto_tags": [
+          "screenshot",
+          "video game",
+          "virtual environment",
+          "simulation",
+          "game-like",
+          "pixelated",
+          "synthetic",
+          "green",
+          "pink",
+          "blue",
+          "light palette",
+          "pastel",
+          "wide shot",
+          "centered",
+          "front view",
+          "environment reference",
+          "composition reference",
+          "UI reference"
+        ],
+        "review_tags": [
+          "cyber reality"
+        ],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "interface",
+            "environment"
+          ],
+          "content_type": "environment",
+          "medium": "screenshot",
+          "domain": [
+            "video game",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": "virtual environment",
+          "style": [
+            "cyber reality",
+            "simulation",
+            "game like",
+            "pixelated",
+            "synthetic"
+          ],
+          "lighting": [
+            "even lighting",
+            "soft lighting"
+          ],
+          "color": [
+            "green",
+            "pink",
+            "blue",
+            "light palette",
+            "pastel"
+          ],
+          "composition": [
+            "wide shot",
+            "centered",
+            "front view"
+          ],
+          "mood": [
+            "immersive",
+            "dreamlike"
+          ],
+          "era": "contemporary",
+          "utility": [
+            "environment reference",
+            "composition reference",
+            "ui reference"
+          ],
+          "notable_object": "screen"
+        },
+        "description": "A first-person pixelated video game screenshot showing recursive rectangular map-like frames receding into a synthetic virtual space with pastel block structures and an inventory bar.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [
+          {
+            "tag": "Cyber hyper reality",
+            "action": "normalize",
+            "reason": "Use the controlled review-sensitive umbrella tag cyber reality, with simulation, game-like, pixelated, and virtual environment for concrete search facets."
+          }
+        ],
+        "confidence": 0.91,
+        "review_needed": true,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "LVGK3FGBYYWCC",
+            "response": {
+              "description": "A first-person pixelated video game screenshot showing recursive rectangular map-like frames receding into a synthetic virtual space with pastel block structures and an inventory bar.",
+              "primary_subject": "interface",
+              "secondary_subjects": [
+                "environment"
+              ],
+              "content_type": "environment",
+              "medium": "screenshot",
+              "domain": [
+                "video game",
+                "worldbuilding",
+                "reference"
+              ],
+              "setting": [
+                "virtual environment"
+              ],
+              "style": [
+                "cyber reality",
+                "simulation",
+                "game-like",
+                "pixelated",
+                "synthetic"
+              ],
+              "materials": [],
+              "surface_quality": [],
+              "lighting": [
+                "even lighting",
+                "soft lighting"
+              ],
+              "color": [
+                "green",
+                "pink",
+                "blue",
+                "light palette",
+                "pastel"
+              ],
+              "composition": [
+                "wide shot",
+                "centered",
+                "front view"
+              ],
+              "mood": [
+                "immersive",
+                "dreamlike"
+              ],
+              "era": [
+                "contemporary"
+              ],
+              "utility": [
+                "environment reference",
+                "composition reference",
+                "UI reference"
+              ],
+              "notable_objects": [
+                "screen"
+              ],
+              "search_tags": [
+                "screenshot",
+                "video game",
+                "virtual environment",
+                "cyber reality",
+                "simulation",
+                "game-like",
+                "pixelated",
+                "synthetic",
+                "green",
+                "pink",
+                "blue",
+                "light palette",
+                "pastel",
+                "wide shot",
+                "centered",
+                "front view",
+                "environment reference",
+                "composition reference",
+                "UI reference"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "Cyber hyper reality",
+                  "action": "normalize",
+                  "reason": "Use the controlled review-sensitive umbrella tag cyber reality, with simulation, game-like, pixelated, and virtual environment for concrete search facets."
+                }
+              ],
+              "confidence": 0.91,
+              "review_needed": true,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A first-person pixelated video game screenshot showing recursive rectangular map-like frames receding into a synthetic virtual space with pastel block structures and an inventory bar.",
+          "primary_subject": "interface",
+          "secondary_subjects": [
+            "environment"
+          ],
+          "content_type": "environment",
+          "medium": "screenshot",
+          "domain": [
+            "video game",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "virtual environment"
+          ],
+          "style": [
+            "cyber reality",
+            "simulation",
+            "game-like",
+            "pixelated",
+            "synthetic"
+          ],
+          "materials": [],
+          "surface_quality": [],
+          "lighting": [
+            "even lighting",
+            "soft lighting"
+          ],
+          "color": [
+            "green",
+            "pink",
+            "blue",
+            "light palette",
+            "pastel"
+          ],
+          "composition": [
+            "wide shot",
+            "centered",
+            "front view"
+          ],
+          "mood": [
+            "immersive",
+            "dreamlike"
+          ],
+          "era": [
+            "contemporary"
+          ],
+          "utility": [
+            "environment reference",
+            "composition reference",
+            "UI reference"
+          ],
+          "notable_objects": [
+            "screen"
+          ],
+          "search_tags": [
+            "screenshot",
+            "video game",
+            "virtual environment",
+            "cyber reality",
+            "simulation",
+            "game-like",
+            "pixelated",
+            "synthetic",
+            "green",
+            "pink",
+            "blue",
+            "light palette",
+            "pastel",
+            "wide shot",
+            "centered",
+            "front view",
+            "environment reference",
+            "composition reference",
+            "UI reference"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "Cyber hyper reality",
+              "action": "normalize",
+              "reason": "Use the controlled review-sensitive umbrella tag cyber reality, with simulation, game-like, pixelated, and virtual environment for concrete search facets."
+            }
+          ],
+          "confidence": 0.91,
+          "review_needed": true,
+          "metadata_source": "codex-visual:eagle-kit"
+        }
+      }
+    },
+    {
+      "eagle_id": "LO254IS1MBPHX",
+      "name": "99-screen_shot_2019_11_28_at_9_16_53_am_jpg",
+      "audit_score": 79,
+      "audit_issues": [
+        "normalization_candidates",
+        "unmapped_tags",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "LO254IS1MBPHX",
+        "name": "99-screen_shot_2019_11_28_at_9_16_53_am_jpg",
+        "current_tags": [
+          "Interiors",
+          "photo",
+          "indoor",
+          "soft",
+          "warm",
+          "abstract",
+          "white",
+          "dark",
+          "clear",
+          "mantelpiece",
+          "fireplace",
+          "candles",
+          "table",
+          "console table",
+          "objects"
+        ],
+        "proposed_tags": [
+          "interior",
+          "photo",
+          "indoor",
+          "domestic interior",
+          "warm lighting",
+          "soft lighting",
+          "glowing",
+          "warm palette",
+          "orange",
+          "brown",
+          "white",
+          "wide shot",
+          "reflective",
+          "lighting reference",
+          "mood reference",
+          "color reference",
+          "dreamlike",
+          "cozy"
+        ],
+        "safe_auto_tags": [
+          "interior",
+          "photo",
+          "indoor",
+          "domestic interior",
+          "warm lighting",
+          "soft lighting",
+          "glowing",
+          "warm palette",
+          "orange",
+          "brown",
+          "white",
+          "wide shot",
+          "reflective",
+          "lighting reference",
+          "mood reference",
+          "color reference",
+          "dreamlike",
+          "cozy"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "interior",
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "photo",
+          "domain": [
+            "architecture",
+            "reference",
+            "moodboard"
+          ],
+          "setting": [
+            "indoor",
+            "domestic interior"
+          ],
+          "style": [
+            "abstract",
+            "organic"
+          ],
+          "material": [
+            "wood",
+            "glass"
+          ],
+          "surface_quality": [
+            "reflective",
+            "smooth"
+          ],
+          "lighting": [
+            "warm lighting",
+            "soft lighting",
+            "glowing"
+          ],
+          "color": [
+            "warm palette",
+            "orange",
+            "brown",
+            "white"
+          ],
+          "composition": [
+            "wide shot",
+            "eye level"
+          ],
+          "mood": [
+            "cozy",
+            "dreamlike",
+            "calm"
+          ],
+          "era": "contemporary",
+          "utility": [
+            "lighting reference",
+            "mood reference",
+            "interior reference",
+            "color reference"
+          ],
+          "notable_object": [
+            "table",
+            "wall"
+          ]
+        },
+        "description": "A warm interior photo with amber light reflections cast across the walls and ceiling above a mantelpiece, fireplace, plants, and reflective tabletop objects.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [
+          {
+            "tag": "warm",
+            "action": "normalize",
+            "reason": "The image has warm color and visible warm illumination; use warm lighting plus warm palette for separate facets."
+          }
+        ],
+        "confidence": 0.93,
+        "review_needed": false,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "LO254IS1MBPHX",
+            "response": {
+              "description": "A warm interior photo with amber light reflections cast across the walls and ceiling above a mantelpiece, fireplace, plants, and reflective tabletop objects.",
+              "primary_subject": "interior",
+              "secondary_subjects": [
+                "architecture"
+              ],
+              "content_type": "environment",
+              "medium": "photo",
+              "domain": [
+                "architecture",
+                "reference",
+                "moodboard"
+              ],
+              "setting": [
+                "indoor",
+                "domestic interior"
+              ],
+              "style": [
+                "abstract",
+                "organic"
+              ],
+              "materials": [
+                "wood",
+                "glass"
+              ],
+              "surface_quality": [
+                "reflective",
+                "smooth"
+              ],
+              "lighting": [
+                "warm lighting",
+                "soft lighting",
+                "glowing"
+              ],
+              "color": [
+                "warm palette",
+                "orange",
+                "brown",
+                "white"
+              ],
+              "composition": [
+                "wide shot",
+                "eye level"
+              ],
+              "mood": [
+                "cozy",
+                "dreamlike",
+                "calm"
+              ],
+              "era": [
+                "contemporary"
+              ],
+              "utility": [
+                "lighting reference",
+                "mood reference",
+                "interior reference",
+                "color reference"
+              ],
+              "notable_objects": [
+                "table",
+                "wall"
+              ],
+              "search_tags": [
+                "interior",
+                "photo",
+                "indoor",
+                "domestic interior",
+                "warm lighting",
+                "soft lighting",
+                "glowing",
+                "warm palette",
+                "orange",
+                "brown",
+                "white",
+                "wide shot",
+                "reflective",
+                "lighting reference",
+                "mood reference",
+                "color reference",
+                "dreamlike",
+                "cozy"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "warm",
+                  "action": "normalize",
+                  "reason": "The image has warm color and visible warm illumination; use warm lighting plus warm palette for separate facets."
+                }
+              ],
+              "confidence": 0.93,
+              "review_needed": false,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A warm interior photo with amber light reflections cast across the walls and ceiling above a mantelpiece, fireplace, plants, and reflective tabletop objects.",
+          "primary_subject": "interior",
+          "secondary_subjects": [
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "photo",
+          "domain": [
+            "architecture",
+            "reference",
+            "moodboard"
+          ],
+          "setting": [
+            "indoor",
+            "domestic interior"
+          ],
+          "style": [
+            "abstract",
+            "organic"
+          ],
+          "materials": [
+            "wood",
+            "glass"
+          ],
+          "surface_quality": [
+            "reflective",
+            "smooth"
+          ],
+          "lighting": [
+            "warm lighting",
+            "soft lighting",
+            "glowing"
+          ],
+          "color": [
+            "warm palette",
+            "orange",
+            "brown",
+            "white"
+          ],
+          "composition": [
+            "wide shot",
+            "eye level"
+          ],
+          "mood": [
+            "cozy",
+            "dreamlike",
+            "calm"
+          ],
+          "era": [
+            "contemporary"
+          ],
+          "utility": [
+            "lighting reference",
+            "mood reference",
+            "interior reference",
+            "color reference"
+          ],
+          "notable_objects": [
+            "table",
+            "wall"
+          ],
+          "search_tags": [
+            "interior",
+            "photo",
+            "indoor",
+            "domestic interior",
+            "warm lighting",
+            "soft lighting",
+            "glowing",
+            "warm palette",
+            "orange",
+            "brown",
+            "white",
+            "wide shot",
+            "reflective",
+            "lighting reference",
+            "mood reference",
+            "color reference",
+            "dreamlike",
+            "cozy"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "warm",
+              "action": "normalize",
+              "reason": "The image has warm color and visible warm illumination; use warm lighting plus warm palette for separate facets."
+            }
+          ],
+          "confidence": 0.93,
+          "review_needed": false,
+          "metadata_source": "codex-visual:eagle-kit"
+        }
+      }
+    },
+    {
+      "eagle_id": "MFMI4V74W9QTO",
+      "name": "@liminal_s (3)",
+      "audit_score": 67,
+      "audit_issues": [
+        "blocked_or_vague_tags",
+        "normalization_candidates",
+        "unmapped_tags",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "MFMI4V74W9QTO",
+        "name": "@liminal_s (3)",
+        "current_tags": [
+          "render",
+          "indoor",
+          "corridor",
+          "dim",
+          "warm",
+          "liminal",
+          "architectural",
+          "green",
+          "light",
+          "stone blocks",
+          "arches",
+          "stone slabs",
+          "candles",
+          "glass holders"
+        ],
+        "proposed_tags": [
+          "interior",
+          "render",
+          "indoor",
+          "hallway",
+          "stone",
+          "glass",
+          "rough",
+          "hard",
+          "warm lighting",
+          "low key",
+          "glowing",
+          "green",
+          "warm palette",
+          "wide shot",
+          "centered",
+          "symmetrical",
+          "mysterious",
+          "environment reference",
+          "lighting reference",
+          "material reference"
+        ],
+        "safe_auto_tags": [
+          "interior",
+          "render",
+          "indoor",
+          "hallway",
+          "stone",
+          "glass",
+          "rough",
+          "hard",
+          "warm lighting",
+          "low key",
+          "glowing",
+          "green",
+          "warm palette",
+          "wide shot",
+          "centered",
+          "symmetrical",
+          "mysterious",
+          "environment reference",
+          "lighting reference",
+          "material reference"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "interior",
+            "architecture",
+            "environment"
+          ],
+          "content_type": "environment",
+          "medium": "render",
+          "domain": [
+            "architecture",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": "indoor",
+          "room_type": "hallway",
+          "style": [
+            "fantasy",
+            "organic"
+          ],
+          "material": [
+            "stone",
+            "glass"
+          ],
+          "surface_quality": [
+            "rough",
+            "hard",
+            "reflective"
+          ],
+          "lighting": [
+            "warm lighting",
+            "low key",
+            "glowing"
+          ],
+          "color": [
+            "green",
+            "warm palette",
+            "muted"
+          ],
+          "composition": [
+            "wide shot",
+            "centered",
+            "symmetrical",
+            "eye level"
+          ],
+          "mood": [
+            "mysterious",
+            "calm"
+          ],
+          "era": "timeless",
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "material reference",
+            "composition reference"
+          ],
+          "notable_object": [
+            "floor",
+            "wall"
+          ]
+        },
+        "description": "A long stone corridor render lined with small glowing candle lights, rough block walls, green stone flooring, and a centered vanishing-point composition.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [
+          {
+            "tag": "dim",
+            "action": "normalize",
+            "reason": "Use low key for the controlled lighting facet and warm lighting for the candle illumination."
+          }
+        ],
+        "confidence": 0.92,
+        "review_needed": false,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "MFMI4V74W9QTO",
+            "response": {
+              "description": "A long stone corridor render lined with small glowing candle lights, rough block walls, green stone flooring, and a centered vanishing-point composition.",
+              "primary_subject": "interior",
+              "secondary_subjects": [
+                "architecture",
+                "environment"
+              ],
+              "content_type": "environment",
+              "medium": "render",
+              "domain": [
+                "architecture",
+                "worldbuilding",
+                "reference"
+              ],
+              "setting": [
+                "indoor"
+              ],
+              "room_type": [
+                "hallway"
+              ],
+              "style": [
+                "fantasy",
+                "organic"
+              ],
+              "materials": [
+                "stone",
+                "glass"
+              ],
+              "surface_quality": [
+                "rough",
+                "hard",
+                "reflective"
+              ],
+              "lighting": [
+                "warm lighting",
+                "low key",
+                "glowing"
+              ],
+              "color": [
+                "green",
+                "warm palette",
+                "muted"
+              ],
+              "composition": [
+                "wide shot",
+                "centered",
+                "symmetrical",
+                "eye level"
+              ],
+              "mood": [
+                "mysterious",
+                "calm"
+              ],
+              "era": [
+                "timeless"
+              ],
+              "utility": [
+                "environment reference",
+                "lighting reference",
+                "material reference",
+                "composition reference"
+              ],
+              "notable_objects": [
+                "floor",
+                "wall"
+              ],
+              "search_tags": [
+                "interior",
+                "render",
+                "indoor",
+                "hallway",
+                "stone",
+                "glass",
+                "rough",
+                "hard",
+                "warm lighting",
+                "low key",
+                "glowing",
+                "green",
+                "warm palette",
+                "wide shot",
+                "centered",
+                "symmetrical",
+                "mysterious",
+                "environment reference",
+                "lighting reference",
+                "material reference"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "dim",
+                  "action": "normalize",
+                  "reason": "Use low key for the controlled lighting facet and warm lighting for the candle illumination."
+                }
+              ],
+              "confidence": 0.92,
+              "review_needed": false,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A long stone corridor render lined with small glowing candle lights, rough block walls, green stone flooring, and a centered vanishing-point composition.",
+          "primary_subject": "interior",
+          "secondary_subjects": [
+            "architecture",
+            "environment"
+          ],
+          "content_type": "environment",
+          "medium": "render",
+          "domain": [
+            "architecture",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "indoor"
+          ],
+          "room_type": [
+            "hallway"
+          ],
+          "style": [
+            "fantasy",
+            "organic"
+          ],
+          "materials": [
+            "stone",
+            "glass"
+          ],
+          "surface_quality": [
+            "rough",
+            "hard",
+            "reflective"
+          ],
+          "lighting": [
+            "warm lighting",
+            "low key",
+            "glowing"
+          ],
+          "color": [
+            "green",
+            "warm palette",
+            "muted"
+          ],
+          "composition": [
+            "wide shot",
+            "centered",
+            "symmetrical",
+            "eye level"
+          ],
+          "mood": [
+            "mysterious",
+            "calm"
+          ],
+          "era": [
+            "timeless"
+          ],
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "material reference",
+            "composition reference"
+          ],
+          "notable_objects": [
+            "floor",
+            "wall"
+          ],
+          "search_tags": [
+            "interior",
+            "render",
+            "indoor",
+            "hallway",
+            "stone",
+            "glass",
+            "rough",
+            "hard",
+            "warm lighting",
+            "low key",
+            "glowing",
+            "green",
+            "warm palette",
+            "wide shot",
+            "centered",
+            "symmetrical",
+            "mysterious",
+            "environment reference",
+            "lighting reference",
+            "material reference"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "dim",
+              "action": "normalize",
+              "reason": "Use low key for the controlled lighting facet and warm lighting for the candle illumination."
+            }
+          ],
+          "confidence": 0.92,
+          "review_needed": false,
+          "metadata_source": "codex-visual:eagle-kit"
+        }
+      }
+    }
+  ]
+}

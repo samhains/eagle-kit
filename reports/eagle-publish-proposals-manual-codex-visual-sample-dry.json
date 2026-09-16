@@ -1,0 +1,528 @@
+{
+  "kind": "proposals",
+  "rows": {
+    "eagle_ai_proposal_runs": [
+      {
+        "taxonomy_slug": "default",
+        "taxonomy_version": "0.3.3",
+        "provider": "codex-manual",
+        "model": "codex-visual-review",
+        "prompt_version": "eagle-metadata-v1:manual",
+        "status": "completed",
+        "selection": {
+          "artifact_path": "reports/eagle-ai-proposal-run-manual-codex-visual-sample-reviewed.json",
+          "sha256": "dc65047e4f89fed89922908d6f6a48c4143114867f58ae396ccf17247204d5f7",
+          "bytes": 9941,
+          "item_count": 1
+        },
+        "summary": {
+          "approved": 1,
+          "rejected": 0,
+          "pending": 0,
+          "skipped": 0,
+          "edited": 0
+        },
+        "completed_at": "2026-05-23T07:09:59.208Z"
+      }
+    ],
+    "eagle_ai_proposals": [
+      {
+        "run_id": "__RUN_ID__",
+        "eagle_id": "LYZBSNBV9GRP3",
+        "current_tags": [
+          "Lighting and Color",
+          "Cinema"
+        ],
+        "proposed_tags": [
+          "interior",
+          "environment",
+          "render",
+          "warm lighting",
+          "wide shot",
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "low key",
+          "orange",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "safe_auto_tags": [
+          "interior",
+          "environment",
+          "render",
+          "warm lighting",
+          "wide shot",
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "low key",
+          "orange",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "review_tags": [],
+        "facets": {
+          "subject": [
+            "interior",
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "render",
+          "domain": [
+            "film",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "hallway",
+            "industrial interior"
+          ],
+          "style": [
+            "industrial",
+            "cinematic"
+          ],
+          "material": [
+            "glass",
+            "metal",
+            "stone"
+          ],
+          "surface_quality": [
+            "rough",
+            "reflective"
+          ],
+          "lighting": [
+            "warm lighting",
+            "low key"
+          ],
+          "color": [
+            "orange",
+            "brown",
+            "black",
+            "warm palette"
+          ],
+          "composition": [
+            "wide shot",
+            "symmetrical",
+            "centered",
+            "eye level"
+          ],
+          "mood": [
+            "mysterious",
+            "immersive"
+          ],
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "material reference",
+            "composition reference"
+          ],
+          "notable_object": [
+            "corridor",
+            "glass panels",
+            "metal frame"
+          ]
+        },
+        "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+        "annotation_suggestion": null,
+        "cleanup_suggestions": [
+          {
+            "tag": "Lighting and Color",
+            "action": "split",
+            "reason": "Use specific lighting and color tags instead of a combined facet label."
+          },
+          {
+            "tag": "Cinema",
+            "action": "normalize",
+            "reason": "Use film or cinematic depending on whether the tag is domain or style."
+          }
+        ],
+        "confidence": 0.88,
+        "review_needed": false,
+        "status": "approved",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "LYZBSNBV9GRP3",
+            "response": {
+              "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+              "primary_subject": "interior",
+              "secondary_subjects": [
+                "architecture"
+              ],
+              "content_type": "environment",
+              "medium": "render",
+              "domain": [
+                "film",
+                "worldbuilding",
+                "reference"
+              ],
+              "setting": [
+                "hallway",
+                "industrial interior"
+              ],
+              "style": [
+                "industrial",
+                "cinematic"
+              ],
+              "materials": [
+                "glass",
+                "metal",
+                "stone"
+              ],
+              "surface_quality": [
+                "rough",
+                "reflective"
+              ],
+              "lighting": [
+                "warm lighting",
+                "low key"
+              ],
+              "color": [
+                "orange",
+                "brown",
+                "black",
+                "warm palette"
+              ],
+              "composition": [
+                "wide shot",
+                "symmetrical",
+                "centered",
+                "eye level"
+              ],
+              "mood": [
+                "mysterious",
+                "immersive"
+              ],
+              "utility": [
+                "environment reference",
+                "lighting reference",
+                "material reference",
+                "composition reference"
+              ],
+              "notable_objects": [
+                "corridor",
+                "glass panels",
+                "metal frame"
+              ],
+              "search_tags": [
+                "interior",
+                "industrial interior",
+                "hallway",
+                "architecture",
+                "environment",
+                "render",
+                "glass",
+                "metal",
+                "stone",
+                "rough",
+                "warm lighting",
+                "low key",
+                "orange",
+                "wide shot",
+                "symmetrical",
+                "mysterious",
+                "environment reference"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "Lighting and Color",
+                  "action": "split",
+                  "reason": "Use specific lighting and color tags instead of a combined facet label."
+                },
+                {
+                  "tag": "Cinema",
+                  "action": "normalize",
+                  "reason": "Use film or cinematic depending on whether the tag is domain or style."
+                }
+              ],
+              "confidence": 0.88,
+              "review_needed": true,
+              "metadata_source": "codex:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces.",
+          "primary_subject": "interior",
+          "secondary_subjects": [
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "render",
+          "domain": [
+            "film",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "hallway",
+            "industrial interior"
+          ],
+          "style": [
+            "industrial",
+            "cinematic"
+          ],
+          "materials": [
+            "glass",
+            "metal",
+            "stone"
+          ],
+          "surface_quality": [
+            "rough",
+            "reflective"
+          ],
+          "lighting": [
+            "warm lighting",
+            "low key"
+          ],
+          "color": [
+            "orange",
+            "brown",
+            "black",
+            "warm palette"
+          ],
+          "composition": [
+            "wide shot",
+            "symmetrical",
+            "centered",
+            "eye level"
+          ],
+          "mood": [
+            "mysterious",
+            "immersive"
+          ],
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "material reference",
+            "composition reference"
+          ],
+          "notable_objects": [
+            "corridor",
+            "glass panels",
+            "metal frame"
+          ],
+          "search_tags": [
+            "interior",
+            "industrial interior",
+            "hallway",
+            "architecture",
+            "environment",
+            "render",
+            "glass",
+            "metal",
+            "stone",
+            "rough",
+            "warm lighting",
+            "low key",
+            "orange",
+            "wide shot",
+            "symmetrical",
+            "mysterious",
+            "environment reference"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "Lighting and Color",
+              "action": "split",
+              "reason": "Use specific lighting and color tags instead of a combined facet label."
+            },
+            {
+              "tag": "Cinema",
+              "action": "normalize",
+              "reason": "Use film or cinematic depending on whether the tag is domain or style."
+            }
+          ],
+          "confidence": 0.88,
+          "review_needed": true,
+          "metadata_source": "codex:eagle-kit"
+        },
+        "reviewed_at": "2026-05-23T07:09:33.062Z",
+        "reviewer_note": "Codex visual calibration accepted after taxonomy v0.3.3 canonical facet pass."
+      }
+    ],
+    "eagle_ai_proposal_tags": [
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "interior",
+        "facet": "subject",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "environment",
+        "facet": "content_type",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "render",
+        "facet": "medium",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "warm lighting",
+        "facet": "lighting",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "wide shot",
+        "facet": "composition",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "industrial interior",
+        "facet": "setting",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "hallway",
+        "facet": "setting",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "architecture",
+        "facet": "subject",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "glass",
+        "facet": "material",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "metal",
+        "facet": "material",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "stone",
+        "facet": "material",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "rough",
+        "facet": "surface_quality",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "low key",
+        "facet": "lighting",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "orange",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "symmetrical",
+        "facet": "composition",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "mysterious",
+        "facet": "mood",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "tag": "environment reference",
+        "facet": "utility",
+        "tag_role": "safe_auto",
+        "confidence": 0.88,
+        "status": "approved"
+      }
+    ]
+  }
+}

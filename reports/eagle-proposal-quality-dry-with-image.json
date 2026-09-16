@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-05-23T05:59:13.723Z",
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash",
+  "run_status": "prepared",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.1",
+  "summary": {
+    "item_count": 1,
+    "status_counts": {
+      "prepared": 1
+    },
+    "recommended_action_counts": {
+      "execute_or_import_proposal": 1
+    },
+    "issue_counts": {
+      "missing_proposal_payload": 1
+    },
+    "severity_counts": {
+      "info": 1
+    },
+    "ready_for_apply_count": 0,
+    "human_review_count": 0,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "name": "image1-1.jpg 1920×1080",
+      "status": "prepared",
+      "confidence": null,
+      "proposed_tag_count": 0,
+      "safe_tag_count": 0,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "missing_proposal_payload",
+          "severity": "info",
+          "message": "Entry has no normalized proposal payload yet.",
+          "eagle_id": "LYZBSNBV9GRP3"
+        }
+      ],
+      "worst_severity": "info",
+      "recommended_action": "execute_or_import_proposal"
+    }
+  ]
+}

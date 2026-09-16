@@ -1,0 +1,3634 @@
+{
+  "generated_at": "2026-05-25T01:18:43.627Z",
+  "dry_run": true,
+  "source": "cleanup-plan",
+  "source_cleanup_plan_generated_at": "2026-05-25T01:18:40.314Z",
+  "writes_to_eagle": false,
+  "planned": [
+    {
+      "proposal_id": null,
+      "eagle_id": "LYZBSNBV9GRP3",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "Cinema"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "film"
+      ],
+      "applied_tags": [
+        "film"
+      ],
+      "removed_tags": [
+        "Cinema"
+      ],
+      "skipped_tags": [
+        "Lighting and Color"
+      ],
+      "approved_operation_ids": [
+        "LYZBSNBV9GRP3:2:replace_with_canonical:cinema"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYZBSNBV9GRP3:1:review_remove_blocked_tag:lighting and color"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO25ILXF1UV60",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Environments",
+        "Fantasy Art"
+      ],
+      "after_tags": [
+        "environment",
+        "fantasy"
+      ],
+      "applied_tags": [
+        "environment",
+        "fantasy"
+      ],
+      "removed_tags": [
+        "Environments",
+        "Fantasy Art"
+      ],
+      "skipped_tags": [],
+      "approved_operation_ids": [
+        "LO25ILXF1UV60:1:replace_with_canonical:environments",
+        "LO25ILXF1UV60:2:replace_with_canonical:fantasy art"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [],
+      "rejected_operation_ids": [],
+      "status": "reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO24RLS7YRYBG",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Creature/Clothing",
+        "Fantasy Art"
+      ],
+      "after_tags": [
+        "Creature/Clothing",
+        "fantasy"
+      ],
+      "applied_tags": [
+        "fantasy"
+      ],
+      "removed_tags": [
+        "Fantasy Art"
+      ],
+      "skipped_tags": [
+        "Creature/Clothing"
+      ],
+      "approved_operation_ids": [
+        "LO24RLS7YRYBG:2:replace_with_canonical:fantasy art"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO24RLS7YRYBG:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "MI30PP7OVKHZ5",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Videogame"
+      ],
+      "after_tags": [
+        "video game"
+      ],
+      "applied_tags": [
+        "video game"
+      ],
+      "removed_tags": [
+        "Videogame"
+      ],
+      "skipped_tags": [],
+      "approved_operation_ids": [
+        "MI30PP7OVKHZ5:1:replace_with_canonical:videogame"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [],
+      "rejected_operation_ids": [],
+      "status": "reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO25CH0SRSG3Z",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Video game graphic design"
+      ],
+      "after_tags": [
+        "video game"
+      ],
+      "applied_tags": [
+        "video game"
+      ],
+      "removed_tags": [
+        "Video game graphic design"
+      ],
+      "skipped_tags": [],
+      "approved_operation_ids": [
+        "LO25CH0SRSG3Z:1:replace_with_canonical:video game graphic design"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [],
+      "rejected_operation_ids": [],
+      "status": "reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO254IS17OZGL",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Interiors"
+      ],
+      "after_tags": [
+        "interior"
+      ],
+      "applied_tags": [
+        "interior"
+      ],
+      "removed_tags": [
+        "Interiors"
+      ],
+      "skipped_tags": [],
+      "approved_operation_ids": [
+        "LO254IS17OZGL:1:replace_with_canonical:interiors"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [],
+      "rejected_operation_ids": [],
+      "status": "reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO25CH0S7EVLQ",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Video game graphic design"
+      ],
+      "after_tags": [
+        "video game"
+      ],
+      "applied_tags": [
+        "video game"
+      ],
+      "removed_tags": [
+        "Video game graphic design"
+      ],
+      "skipped_tags": [],
+      "approved_operation_ids": [
+        "LO25CH0S7EVLQ:1:replace_with_canonical:video game graphic design"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [],
+      "rejected_operation_ids": [],
+      "status": "reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO25CH0S5R60P",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Video game graphic design"
+      ],
+      "after_tags": [
+        "video game"
+      ],
+      "applied_tags": [
+        "video game"
+      ],
+      "removed_tags": [
+        "Video game graphic design"
+      ],
+      "skipped_tags": [],
+      "approved_operation_ids": [
+        "LO25CH0S5R60P:1:replace_with_canonical:video game graphic design"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [],
+      "rejected_operation_ids": [],
+      "status": "reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO256OPOXWASU",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Slot Machine",
+        "Video game graphic design"
+      ],
+      "after_tags": [
+        "Slot Machine",
+        "video game"
+      ],
+      "applied_tags": [
+        "video game"
+      ],
+      "removed_tags": [
+        "Video game graphic design"
+      ],
+      "skipped_tags": [],
+      "approved_operation_ids": [
+        "LO256OPOXWASU:1:replace_with_canonical:video game graphic design"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [],
+      "rejected_operation_ids": [],
+      "status": "reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO24RLS7AWQ5D",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Creature/Clothing",
+        "Interiors"
+      ],
+      "after_tags": [
+        "Creature/Clothing",
+        "interior"
+      ],
+      "applied_tags": [
+        "interior"
+      ],
+      "removed_tags": [
+        "Interiors"
+      ],
+      "skipped_tags": [
+        "Creature/Clothing"
+      ],
+      "approved_operation_ids": [
+        "LO24RLS7AWQ5D:2:replace_with_canonical:interiors"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO24RLS7AWQ5D:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "MFJ52UXLORJCP",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "illustration",
+        "artwork",
+        "even",
+        "dark",
+        "reddish",
+        "light",
+        "blue",
+        "scroll",
+        "shapes",
+        "figures",
+        "image",
+        "orb",
+        "symbols"
+      ],
+      "after_tags": [
+        "illustration",
+        "artwork",
+        "reddish",
+        "light",
+        "blue",
+        "scroll",
+        "image",
+        "orb",
+        "symbols",
+        "even lighting",
+        "dark palette",
+        "shape",
+        "character"
+      ],
+      "applied_tags": [
+        "even lighting",
+        "dark palette",
+        "shape",
+        "character"
+      ],
+      "removed_tags": [
+        "even",
+        "dark",
+        "shapes",
+        "figures"
+      ],
+      "skipped_tags": [
+        "artwork",
+        "light",
+        "image"
+      ],
+      "approved_operation_ids": [
+        "MFJ52UXLORJCP:2:replace_with_canonical:even",
+        "MFJ52UXLORJCP:3:replace_with_canonical:dark",
+        "MFJ52UXLORJCP:5:replace_with_canonical:shapes",
+        "MFJ52UXLORJCP:6:replace_with_canonical:figures"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "MFJ52UXLORJCP:1:review_remove_generic_tag:artwork",
+        "MFJ52UXLORJCP:4:review_remove_blocked_tag:light",
+        "MFJ52UXLORJCP:7:review_remove_blocked_tag:image"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQYN4ZVO35PV",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "outdoors",
+        "blurry",
+        "color-shifted",
+        "person",
+        "headband",
+        "top",
+        "dress",
+        "orange",
+        "dark",
+        "light"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "blurry",
+        "color-shifted",
+        "headband",
+        "top",
+        "dress",
+        "orange",
+        "light",
+        "outdoor",
+        "human",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "outdoor",
+        "human",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "outdoors",
+        "person",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYQYN4ZVO35PV:2:replace_with_canonical:outdoors",
+        "LYQYN4ZVO35PV:3:replace_with_canonical:person",
+        "LYQYN4ZVO35PV:4:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQYN4ZVO35PV:1:review_remove_blocked_tag:color",
+        "LYQYN4ZVO35PV:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYLDGA14X0U9U",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "artwork",
+        "soft",
+        "even",
+        "painterly",
+        "dark",
+        "green",
+        "yellowish-brown",
+        "light",
+        "blossoms",
+        "leaves",
+        "branches",
+        "bird"
+      ],
+      "after_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "artwork",
+        "soft",
+        "painterly",
+        "green",
+        "yellowish-brown",
+        "light",
+        "blossoms",
+        "branches",
+        "bird",
+        "even lighting",
+        "dark palette",
+        "foliage"
+      ],
+      "applied_tags": [
+        "even lighting",
+        "dark palette",
+        "foliage"
+      ],
+      "removed_tags": [
+        "even",
+        "dark",
+        "leaves"
+      ],
+      "skipped_tags": [
+        "artwork",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYLDGA14X0U9U:2:replace_with_canonical:even",
+        "LYLDGA14X0U9U:3:replace_with_canonical:dark",
+        "LYLDGA14X0U9U:5:replace_with_canonical:leaves"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYLDGA14X0U9U:1:review_remove_generic_tag:artwork",
+        "LYLDGA14X0U9U:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LVGJYUPK6SA9O",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Painting",
+        "Environments",
+        "painting",
+        "indoor",
+        "cavern",
+        "dark",
+        "contrasted",
+        "dramatic",
+        "art",
+        "romanticism",
+        "baroque",
+        "bright",
+        "deep",
+        "black",
+        "ochre",
+        "white",
+        "tunnel",
+        "light",
+        "figure",
+        "clouds",
+        "walls"
+      ],
+      "after_tags": [
+        "Painting",
+        "painting",
+        "indoor",
+        "cavern",
+        "contrasted",
+        "art",
+        "romanticism",
+        "baroque",
+        "deep",
+        "black",
+        "ochre",
+        "white",
+        "tunnel",
+        "light",
+        "environment",
+        "dark palette",
+        "dramatic lighting",
+        "bright lighting",
+        "character",
+        "sky",
+        "wall"
+      ],
+      "applied_tags": [
+        "environment",
+        "dark palette",
+        "dramatic lighting",
+        "bright lighting",
+        "character",
+        "sky",
+        "wall"
+      ],
+      "removed_tags": [
+        "Environments",
+        "dark",
+        "dramatic",
+        "bright",
+        "figure",
+        "clouds",
+        "walls"
+      ],
+      "skipped_tags": [
+        "art",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LVGJYUPK6SA9O:1:replace_with_canonical:environments",
+        "LVGJYUPK6SA9O:2:replace_with_canonical:dark",
+        "LVGJYUPK6SA9O:3:replace_with_canonical:dramatic",
+        "LVGJYUPK6SA9O:5:replace_with_canonical:bright",
+        "LVGJYUPK6SA9O:7:replace_with_canonical:figure",
+        "LVGJYUPK6SA9O:8:replace_with_canonical:clouds",
+        "LVGJYUPK6SA9O:9:replace_with_canonical:walls"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LVGJYUPK6SA9O:4:review_remove_blocked_tag:art",
+        "LVGJYUPK6SA9O:6:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQY00DFCVE7E",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Color",
+        "photo",
+        "mid-shot",
+        "diffused",
+        "motion blur",
+        "dark",
+        "light",
+        "figures",
+        "skin",
+        "limbs",
+        "shapes"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Color",
+        "photo",
+        "mid-shot",
+        "motion blur",
+        "light",
+        "skin",
+        "limbs",
+        "soft lighting",
+        "dark palette",
+        "character",
+        "shape"
+      ],
+      "applied_tags": [
+        "soft lighting",
+        "dark palette",
+        "character",
+        "shape"
+      ],
+      "removed_tags": [
+        "diffused",
+        "dark",
+        "figures",
+        "shapes"
+      ],
+      "skipped_tags": [
+        "Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYQY00DFCVE7E:2:replace_with_canonical:diffused",
+        "LYQY00DFCVE7E:3:replace_with_canonical:dark",
+        "LYQY00DFCVE7E:5:replace_with_canonical:figures",
+        "LYQY00DFCVE7E:6:replace_with_canonical:shapes"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQY00DFCVE7E:1:review_remove_blocked_tag:color",
+        "LYQY00DFCVE7E:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQY00DFW3WQ1",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "indoor",
+        "diffused",
+        "soft focus",
+        "figure",
+        "staircase",
+        "steps",
+        "hair",
+        "pale",
+        "light"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "indoor",
+        "soft focus",
+        "staircase",
+        "steps",
+        "pale",
+        "light",
+        "soft lighting",
+        "character",
+        "fur"
+      ],
+      "applied_tags": [
+        "soft lighting",
+        "character",
+        "fur"
+      ],
+      "removed_tags": [
+        "diffused",
+        "figure",
+        "hair"
+      ],
+      "skipped_tags": [
+        "Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYQY00DFW3WQ1:2:replace_with_canonical:diffused",
+        "LYQY00DFW3WQ1:3:replace_with_canonical:figure",
+        "LYQY00DFW3WQ1:4:replace_with_canonical:hair"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQY00DFW3WQ1:1:review_remove_blocked_tag:color",
+        "LYQY00DFW3WQ1:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYLDY24SSPLLI",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Cutout",
+        "artwork",
+        "art",
+        "tree branch",
+        "leaves",
+        "fruits",
+        "reeds",
+        "brown",
+        "green",
+        "red",
+        "dark green",
+        "light brown"
+      ],
+      "after_tags": [
+        "Cutout",
+        "artwork",
+        "art",
+        "tree branch",
+        "fruits",
+        "reeds",
+        "brown",
+        "green",
+        "red",
+        "foliage"
+      ],
+      "applied_tags": [
+        "foliage",
+        "green",
+        "brown"
+      ],
+      "removed_tags": [
+        "leaves",
+        "dark green",
+        "light brown"
+      ],
+      "skipped_tags": [
+        "artwork",
+        "art"
+      ],
+      "approved_operation_ids": [
+        "LYLDY24SSPLLI:3:replace_with_canonical:leaves",
+        "LYLDY24SSPLLI:4:replace_with_canonical:dark green",
+        "LYLDY24SSPLLI:5:replace_with_canonical:light brown"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYLDY24SSPLLI:1:review_remove_generic_tag:artwork",
+        "LYLDY24SSPLLI:2:review_remove_blocked_tag:art"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO26QEE4PXJEO",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "Noise",
+        "render",
+        "subdued",
+        "soft gradients",
+        "optical illusion",
+        "abstract",
+        "dark",
+        "light",
+        "purple-tinged gray",
+        "moire pattern",
+        "shapes",
+        "scales",
+        "cells",
+        "border"
+      ],
+      "after_tags": [
+        "Textural",
+        "Noise",
+        "render",
+        "subdued",
+        "soft gradients",
+        "optical illusion",
+        "abstract",
+        "light",
+        "purple-tinged gray",
+        "moire pattern",
+        "scales",
+        "cells",
+        "border",
+        "dark palette",
+        "shape"
+      ],
+      "applied_tags": [
+        "dark palette",
+        "shape"
+      ],
+      "removed_tags": [
+        "dark",
+        "shapes"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO26QEE4PXJEO:2:replace_with_canonical:dark",
+        "LO26QEE4PXJEO:4:replace_with_canonical:shapes"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO26QEE4PXJEO:1:replace_blocked_with_canonical:textural",
+        "LO26QEE4PXJEO:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO26QEE55E78U",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "Noise",
+        "photo",
+        "directional",
+        "gray",
+        "dark",
+        "light",
+        "textured surface",
+        "depressions",
+        "holes"
+      ],
+      "after_tags": [
+        "Textural",
+        "Noise",
+        "photo",
+        "directional",
+        "light",
+        "textured surface",
+        "depressions",
+        "holes",
+        "grey",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "grey",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "gray",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO26QEE55E78U:2:replace_with_canonical:gray",
+        "LO26QEE55E78U:3:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO26QEE55E78U:1:replace_blocked_with_canonical:textural",
+        "LO26QEE55E78U:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LVGLDN8Q3N3MJ",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "Lighting and Color",
+        "illustration",
+        "stark",
+        "highlights",
+        "abstract",
+        "dark gray",
+        "black",
+        "orange",
+        "bright orange",
+        "shapes",
+        "butterfly",
+        "moth",
+        "wings",
+        "structures",
+        "outlines"
+      ],
+      "after_tags": [
+        "Textural",
+        "Lighting and Color",
+        "illustration",
+        "stark",
+        "highlights",
+        "abstract",
+        "black",
+        "orange",
+        "bright orange",
+        "butterfly",
+        "moth",
+        "outlines",
+        "dark grey",
+        "shape",
+        "wing",
+        "architecture"
+      ],
+      "applied_tags": [
+        "dark grey",
+        "shape",
+        "wing",
+        "architecture"
+      ],
+      "removed_tags": [
+        "dark gray",
+        "shapes",
+        "wings",
+        "structures"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "Lighting and Color"
+      ],
+      "approved_operation_ids": [
+        "LVGLDN8Q3N3MJ:3:replace_with_canonical:dark gray",
+        "LVGLDN8Q3N3MJ:4:replace_with_canonical:shapes",
+        "LVGLDN8Q3N3MJ:5:replace_with_canonical:wings",
+        "LVGLDN8Q3N3MJ:6:replace_with_canonical:structures"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LVGLDN8Q3N3MJ:1:replace_blocked_with_canonical:textural",
+        "LVGLDN8Q3N3MJ:2:review_remove_blocked_tag:lighting and color"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQY00DFERXXY",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Color",
+        "painting",
+        "figures",
+        "background",
+        "garments",
+        "book",
+        "light",
+        "indoor",
+        "bright",
+        "red",
+        "white",
+        "dark",
+        "golden"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Color",
+        "painting",
+        "background",
+        "garments",
+        "book",
+        "light",
+        "indoor",
+        "red",
+        "white",
+        "character",
+        "bright lighting",
+        "dark palette",
+        "yellow"
+      ],
+      "applied_tags": [
+        "character",
+        "bright lighting",
+        "dark palette",
+        "yellow"
+      ],
+      "removed_tags": [
+        "figures",
+        "bright",
+        "dark",
+        "golden"
+      ],
+      "skipped_tags": [
+        "Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYQY00DFERXXY:2:replace_with_canonical:figures",
+        "LYQY00DFERXXY:4:replace_with_canonical:bright",
+        "LYQY00DFERXXY:5:replace_with_canonical:dark",
+        "LYQY00DFERXXY:6:replace_with_canonical:golden"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQY00DFERXXY:1:review_remove_blocked_tag:color",
+        "LYQY00DFERXXY:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQY00DFW7K1B",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Color",
+        "photo",
+        "diffused",
+        "soft",
+        "blurry",
+        "out of focus",
+        "red",
+        "purple",
+        "light",
+        "dark",
+        "shapes",
+        "surface"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Color",
+        "photo",
+        "soft",
+        "blurry",
+        "out of focus",
+        "red",
+        "purple",
+        "light",
+        "soft lighting",
+        "dark palette",
+        "shape",
+        "texture"
+      ],
+      "applied_tags": [
+        "soft lighting",
+        "dark palette",
+        "shape",
+        "texture"
+      ],
+      "removed_tags": [
+        "diffused",
+        "dark",
+        "shapes",
+        "surface"
+      ],
+      "skipped_tags": [
+        "Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYQY00DFW7K1B:2:replace_with_canonical:diffused",
+        "LYQY00DFW7K1B:4:replace_with_canonical:dark",
+        "LYQY00DFW7K1B:5:replace_with_canonical:shapes",
+        "LYQY00DFW7K1B:6:replace_with_canonical:surface"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQY00DFW7K1B:1:review_remove_blocked_tag:color",
+        "LYQY00DFW7K1B:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO2401K946A0L",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "Sculptural",
+        "artwork",
+        "abstract",
+        "diffused",
+        "sepia",
+        "charcoal",
+        "figures",
+        "shapes",
+        "background",
+        "arm",
+        "elements",
+        "lines"
+      ],
+      "after_tags": [
+        "Textural",
+        "Sculptural",
+        "artwork",
+        "abstract",
+        "sepia",
+        "charcoal",
+        "background",
+        "arm",
+        "elements",
+        "soft lighting",
+        "character",
+        "shape",
+        "line"
+      ],
+      "applied_tags": [
+        "soft lighting",
+        "character",
+        "shape",
+        "line"
+      ],
+      "removed_tags": [
+        "diffused",
+        "figures",
+        "shapes",
+        "lines"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "artwork"
+      ],
+      "approved_operation_ids": [
+        "LO2401K946A0L:3:replace_with_canonical:diffused",
+        "LO2401K946A0L:4:replace_with_canonical:figures",
+        "LO2401K946A0L:5:replace_with_canonical:shapes",
+        "LO2401K946A0L:6:replace_with_canonical:lines"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO2401K946A0L:1:replace_blocked_with_canonical:textural",
+        "LO2401K946A0L:2:review_remove_generic_tag:artwork"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO2401K9TV0GS",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "Sculptural",
+        "artwork",
+        "indoors",
+        "highlights",
+        "abstract",
+        "geometric",
+        "grayish-white",
+        "gray",
+        "darker areas",
+        "white",
+        "panel",
+        "circular point",
+        "lines",
+        "triangular planes",
+        "surface",
+        "outer edges"
+      ],
+      "after_tags": [
+        "Textural",
+        "Sculptural",
+        "artwork",
+        "indoors",
+        "highlights",
+        "abstract",
+        "geometric",
+        "grayish-white",
+        "darker areas",
+        "white",
+        "panel",
+        "circular point",
+        "triangular planes",
+        "outer edges",
+        "grey",
+        "line",
+        "texture"
+      ],
+      "applied_tags": [
+        "grey",
+        "line",
+        "texture"
+      ],
+      "removed_tags": [
+        "gray",
+        "lines",
+        "surface"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "artwork"
+      ],
+      "approved_operation_ids": [
+        "LO2401K9TV0GS:3:replace_with_canonical:gray",
+        "LO2401K9TV0GS:4:replace_with_canonical:lines",
+        "LO2401K9TV0GS:5:replace_with_canonical:surface"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO2401K9TV0GS:1:replace_blocked_with_canonical:textural",
+        "LO2401K9TV0GS:2:review_remove_generic_tag:artwork"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO24N121UH86I",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "Set Design",
+        "closed",
+        "day",
+        "outdoor",
+        "photo",
+        "storefront",
+        "curtains",
+        "window",
+        "sign",
+        "paint can",
+        "street",
+        "cool",
+        "olive-green",
+        "red",
+        "white",
+        "black",
+        "blue"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "closed",
+        "day",
+        "outdoor",
+        "photo",
+        "storefront",
+        "curtains",
+        "window",
+        "sign",
+        "paint can",
+        "cool",
+        "olive-green",
+        "red",
+        "white",
+        "black",
+        "blue",
+        "production design",
+        "urban"
+      ],
+      "applied_tags": [
+        "production design",
+        "urban"
+      ],
+      "removed_tags": [
+        "Set Design",
+        "street"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "cool"
+      ],
+      "approved_operation_ids": [
+        "LO24N121UH86I:2:replace_with_canonical:set design",
+        "LO24N121UH86I:3:replace_with_canonical:street"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO24N121UH86I:1:review_remove_blocked_tag:lighting and color",
+        "LO24N121UH86I:4:review_remove_blocked_tag:cool"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO24LIYACFQ79",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Cinema",
+        "Frost World",
+        "photo",
+        "natural",
+        "dim",
+        "dark",
+        "light",
+        "cool",
+        "body of water",
+        "rocks",
+        "mountains",
+        "glowing dot",
+        "mist",
+        "fog"
+      ],
+      "after_tags": [
+        "Frost World",
+        "photo",
+        "natural",
+        "light",
+        "cool",
+        "body of water",
+        "rocks",
+        "glowing dot",
+        "film",
+        "low key",
+        "dark palette",
+        "mountain",
+        "smoke"
+      ],
+      "applied_tags": [
+        "film",
+        "low key",
+        "dark palette",
+        "mountain",
+        "smoke"
+      ],
+      "removed_tags": [
+        "Cinema",
+        "dim",
+        "dark",
+        "mountains",
+        "mist",
+        "fog"
+      ],
+      "skipped_tags": [
+        "light",
+        "cool"
+      ],
+      "approved_operation_ids": [
+        "LO24LIYACFQ79:1:replace_with_canonical:cinema",
+        "LO24LIYACFQ79:2:replace_with_canonical:dim",
+        "LO24LIYACFQ79:3:replace_with_canonical:dark",
+        "LO24LIYACFQ79:6:replace_with_canonical:mountains",
+        "LO24LIYACFQ79:7:replace_with_canonical:mist",
+        "LO24LIYACFQ79:8:replace_with_canonical:fog"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO24LIYACFQ79:4:review_remove_blocked_tag:light",
+        "LO24LIYACFQ79:5:review_remove_blocked_tag:cool"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO2401K9EALUS",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "Sculptural",
+        "Textural",
+        "render",
+        "abstract",
+        "metallic",
+        "artificial",
+        "red",
+        "orange",
+        "white",
+        "dark purple",
+        "veins",
+        "patterns",
+        "bubbles",
+        "forms",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "Sculptural",
+        "Textural",
+        "render",
+        "abstract",
+        "red",
+        "orange",
+        "white",
+        "dark purple",
+        "veins",
+        "bubbles",
+        "forms",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack",
+        "metal",
+        "synthetic",
+        "pattern"
+      ],
+      "applied_tags": [
+        "metal",
+        "synthetic",
+        "pattern"
+      ],
+      "removed_tags": [
+        "metallic",
+        "artificial",
+        "patterns"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "Textural",
+        "bunker:abstract-pack",
+        "bunker:downloaded:abstract-pack"
+      ],
+      "approved_operation_ids": [
+        "LO2401K9EALUS:3:replace_with_canonical:metallic",
+        "LO2401K9EALUS:4:replace_with_canonical:artificial",
+        "LO2401K9EALUS:5:replace_with_canonical:patterns"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO2401K9EALUS:1:review_remove_blocked_tag:lighting and color",
+        "LO2401K9EALUS:2:replace_blocked_with_canonical:textural",
+        "LO2401K9EALUS:6:review_compound_or_prefixed_tag:bunker:abstract pack",
+        "LO2401K9EALUS:7:review_compound_or_prefixed_tag:bunker:downloaded:abstract pack"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYLDGA14KS6EK",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "painting",
+        "even",
+        "artwork",
+        "gold",
+        "dark",
+        "light",
+        "tree trunk",
+        "branches",
+        "foliage",
+        "flowers",
+        "stems",
+        "leaves"
+      ],
+      "after_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "painting",
+        "artwork",
+        "light",
+        "tree trunk",
+        "branches",
+        "foliage",
+        "stems",
+        "even lighting",
+        "yellow",
+        "dark palette",
+        "flower"
+      ],
+      "applied_tags": [
+        "even lighting",
+        "yellow",
+        "dark palette",
+        "flower",
+        "foliage"
+      ],
+      "removed_tags": [
+        "even",
+        "gold",
+        "dark",
+        "flowers",
+        "leaves"
+      ],
+      "skipped_tags": [
+        "artwork",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYLDGA14KS6EK:1:replace_with_canonical:even",
+        "LYLDGA14KS6EK:3:replace_with_canonical:gold",
+        "LYLDGA14KS6EK:4:replace_with_canonical:dark",
+        "LYLDGA14KS6EK:6:replace_with_canonical:flowers",
+        "LYLDGA14KS6EK:7:replace_with_canonical:leaves"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYLDGA14KS6EK:2:review_remove_generic_tag:artwork",
+        "LYLDGA14KS6EK:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO26RS2J5CFFY",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "photo",
+        "outdoor",
+        "soft",
+        "abstract",
+        "light gray",
+        "dark gray",
+        "green",
+        "graffiti art",
+        "surface",
+        "vines",
+        "leaves",
+        "design"
+      ],
+      "after_tags": [
+        "Textural",
+        "photo",
+        "outdoor",
+        "soft",
+        "abstract",
+        "green",
+        "graffiti art",
+        "vines",
+        "design",
+        "light grey",
+        "dark grey",
+        "texture",
+        "foliage"
+      ],
+      "applied_tags": [
+        "light grey",
+        "dark grey",
+        "texture",
+        "foliage"
+      ],
+      "removed_tags": [
+        "light gray",
+        "dark gray",
+        "surface",
+        "leaves"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "design"
+      ],
+      "approved_operation_ids": [
+        "LO26RS2J5CFFY:2:replace_with_canonical:light gray",
+        "LO26RS2J5CFFY:3:replace_with_canonical:dark gray",
+        "LO26RS2J5CFFY:4:replace_with_canonical:surface",
+        "LO26RS2J5CFFY:5:replace_with_canonical:leaves"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO26RS2J5CFFY:1:replace_blocked_with_canonical:textural",
+        "LO26RS2J5CFFY:6:review_remove_blocked_tag:design"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQYN4ZVKI6ET",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "outdoor",
+        "dim",
+        "ethereal",
+        "dark",
+        "green",
+        "blue",
+        "light",
+        "human figure",
+        "foliage",
+        "shadows"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "outdoor",
+        "ethereal",
+        "green",
+        "blue",
+        "light",
+        "human figure",
+        "foliage",
+        "low key",
+        "dark palette",
+        "shadowed lighting"
+      ],
+      "applied_tags": [
+        "low key",
+        "dark palette",
+        "shadowed lighting"
+      ],
+      "removed_tags": [
+        "dim",
+        "dark",
+        "shadows"
+      ],
+      "skipped_tags": [
+        "Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYQYN4ZVKI6ET:2:replace_with_canonical:dim",
+        "LYQYN4ZVKI6ET:3:replace_with_canonical:dark",
+        "LYQYN4ZVKI6ET:5:replace_with_canonical:shadows"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQYN4ZVKI6ET:1:review_remove_blocked_tag:color",
+        "LYQYN4ZVKI6ET:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LX2N7E00FGGEU",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Lighting and Color",
+        "Painting",
+        "Textural",
+        "photo",
+        "outdoor",
+        "muted",
+        "red",
+        "white",
+        "green",
+        "brown",
+        "gray",
+        "railroad tracks",
+        "paint streaks",
+        "building",
+        "metal structure",
+        "trees"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Lighting and Color",
+        "Painting",
+        "Textural",
+        "photo",
+        "outdoor",
+        "muted",
+        "red",
+        "white",
+        "green",
+        "brown",
+        "railroad tracks",
+        "paint streaks",
+        "metal structure",
+        "grey",
+        "architecture",
+        "tree"
+      ],
+      "applied_tags": [
+        "grey",
+        "architecture",
+        "tree"
+      ],
+      "removed_tags": [
+        "gray",
+        "building",
+        "trees"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "Textural"
+      ],
+      "approved_operation_ids": [
+        "LX2N7E00FGGEU:3:replace_with_canonical:gray",
+        "LX2N7E00FGGEU:4:replace_with_canonical:building",
+        "LX2N7E00FGGEU:5:replace_with_canonical:trees"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LX2N7E00FGGEU:1:review_remove_blocked_tag:lighting and color",
+        "LX2N7E00FGGEU:2:replace_blocked_with_canonical:textural"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO252WHH7MH9E",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Prison Planet",
+        "illustration",
+        "architectural",
+        "labyrinthine",
+        "indoor",
+        "chiaroscuro",
+        "dark",
+        "dramatic",
+        "etching",
+        "complex",
+        "intricate",
+        "light",
+        "arches",
+        "bridges",
+        "platforms",
+        "pillars",
+        "windows",
+        "stairs"
+      ],
+      "after_tags": [
+        "Prison Planet",
+        "illustration",
+        "architectural",
+        "labyrinthine",
+        "indoor",
+        "chiaroscuro",
+        "etching",
+        "complex",
+        "intricate",
+        "light",
+        "arches",
+        "bridges",
+        "pillars",
+        "stairs",
+        "dark palette",
+        "dramatic lighting",
+        "platform",
+        "window"
+      ],
+      "applied_tags": [
+        "dark palette",
+        "dramatic lighting",
+        "platform",
+        "window"
+      ],
+      "removed_tags": [
+        "dark",
+        "dramatic",
+        "platforms",
+        "windows"
+      ],
+      "skipped_tags": [
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO252WHH7MH9E:1:replace_with_canonical:dark",
+        "LO252WHH7MH9E:2:replace_with_canonical:dramatic",
+        "LO252WHH7MH9E:4:replace_with_canonical:platforms",
+        "LO252WHH7MH9E:5:replace_with_canonical:windows"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO252WHH7MH9E:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYLDGA14A8AME",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "artwork",
+        "diffused",
+        "blue",
+        "red",
+        "yellow",
+        "white",
+        "green",
+        "light",
+        "flora",
+        "blossoms",
+        "vine",
+        "leaf",
+        "flowers"
+      ],
+      "after_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "artwork",
+        "blue",
+        "red",
+        "yellow",
+        "white",
+        "green",
+        "light",
+        "flora",
+        "blossoms",
+        "vine",
+        "leaf",
+        "soft lighting",
+        "flower"
+      ],
+      "applied_tags": [
+        "soft lighting",
+        "flower"
+      ],
+      "removed_tags": [
+        "diffused",
+        "flowers"
+      ],
+      "skipped_tags": [
+        "artwork",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYLDGA14A8AME:2:replace_with_canonical:diffused",
+        "LYLDGA14A8AME:4:replace_with_canonical:flowers"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYLDGA14A8AME:1:review_remove_generic_tag:artwork",
+        "LYLDGA14A8AME:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO273IB3VKDZN",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Digital Beauties",
+        "render",
+        "indoor",
+        "bright",
+        "futuristic",
+        "light",
+        "cool",
+        "woman",
+        "top",
+        "architectural shapes",
+        "circular shapes",
+        "linear elements"
+      ],
+      "after_tags": [
+        "Digital Beauties",
+        "render",
+        "indoor",
+        "futuristic",
+        "light",
+        "cool",
+        "woman",
+        "top",
+        "architectural shapes",
+        "circular shapes",
+        "linear elements",
+        "bright lighting"
+      ],
+      "applied_tags": [
+        "bright lighting"
+      ],
+      "removed_tags": [
+        "bright"
+      ],
+      "skipped_tags": [
+        "light",
+        "cool"
+      ],
+      "approved_operation_ids": [
+        "LO273IB3VKDZN:1:replace_with_canonical:bright"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO273IB3VKDZN:2:review_remove_blocked_tag:light",
+        "LO273IB3VKDZN:3:review_remove_blocked_tag:cool"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO257X8RDT6JL",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "render",
+        "indoor",
+        "dimly lit",
+        "light",
+        "green",
+        "dark",
+        "red",
+        "cat",
+        "eyes",
+        "surface"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "render",
+        "indoor",
+        "light",
+        "green",
+        "red",
+        "cat",
+        "low key",
+        "dark palette",
+        "eye",
+        "texture"
+      ],
+      "applied_tags": [
+        "low key",
+        "dark palette",
+        "eye",
+        "texture"
+      ],
+      "removed_tags": [
+        "dimly lit",
+        "dark",
+        "eyes",
+        "surface"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO257X8RDT6JL:2:replace_with_canonical:dimly lit",
+        "LO257X8RDT6JL:4:replace_with_canonical:dark",
+        "LO257X8RDT6JL:5:replace_with_canonical:eyes",
+        "LO257X8RDT6JL:6:replace_with_canonical:surface"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO257X8RDT6JL:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8RDT6JL:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYGYGYN8XN9E5",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "graphic border",
+        "floral patterns",
+        "buds",
+        "flowers",
+        "stems",
+        "leaves",
+        "light",
+        "art nouveau",
+        "ornament",
+        "gold",
+        "brown",
+        "black",
+        "dark"
+      ],
+      "after_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "graphic border",
+        "floral patterns",
+        "buds",
+        "stems",
+        "light",
+        "art nouveau",
+        "brown",
+        "black",
+        "flower",
+        "foliage",
+        "pattern",
+        "yellow",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "flower",
+        "foliage",
+        "pattern",
+        "yellow",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "flowers",
+        "leaves",
+        "ornament",
+        "gold",
+        "dark"
+      ],
+      "skipped_tags": [
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYGYGYN8XN9E5:1:replace_with_canonical:flowers",
+        "LYGYGYN8XN9E5:2:replace_with_canonical:leaves",
+        "LYGYGYN8XN9E5:4:replace_with_canonical:ornament",
+        "LYGYGYN8XN9E5:5:replace_with_canonical:gold",
+        "LYGYGYN8XN9E5:6:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYGYGYN8XN9E5:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LZOOROF0J0271",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Sculptural",
+        "Textural",
+        "painting",
+        "indoor",
+        "even",
+        "conceptual art",
+        "translucent",
+        "beige",
+        "white",
+        "dark",
+        "light",
+        "wooden",
+        "paintings",
+        "plastic sheeting",
+        "ropes",
+        "frames"
+      ],
+      "after_tags": [
+        "Sculptural",
+        "Textural",
+        "painting",
+        "indoor",
+        "conceptual art",
+        "translucent",
+        "white",
+        "light",
+        "wooden",
+        "paintings",
+        "plastic sheeting",
+        "ropes",
+        "frames",
+        "even lighting",
+        "brown",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "even lighting",
+        "brown",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "even",
+        "beige",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LZOOROF0J0271:2:replace_with_canonical:even",
+        "LZOOROF0J0271:3:replace_with_canonical:beige",
+        "LZOOROF0J0271:4:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LZOOROF0J0271:1:replace_blocked_with_canonical:textural",
+        "LZOOROF0J0271:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO257X8QYCZ6B",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "photo",
+        "indoor",
+        "spotlight",
+        "dark",
+        "brightly lit",
+        "blue",
+        "light",
+        "figures",
+        "room",
+        "coat",
+        "trousers",
+        "shirt",
+        "floor"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "photo",
+        "indoor",
+        "spotlight",
+        "blue",
+        "light",
+        "room",
+        "coat",
+        "trousers",
+        "shirt",
+        "floor",
+        "dark palette",
+        "bright lighting",
+        "character"
+      ],
+      "applied_tags": [
+        "dark palette",
+        "bright lighting",
+        "character"
+      ],
+      "removed_tags": [
+        "dark",
+        "brightly lit",
+        "figures"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO257X8QYCZ6B:2:replace_with_canonical:dark",
+        "LO257X8QYCZ6B:3:replace_with_canonical:brightly lit",
+        "LO257X8QYCZ6B:5:replace_with_canonical:figures"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO257X8QYCZ6B:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8QYCZ6B:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYGYGYN8Z8U2R",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "art nouveau",
+        "floral",
+        "flowers",
+        "leaves",
+        "stems",
+        "tendrils",
+        "yellow",
+        "light green",
+        "dark gray",
+        "light",
+        "contrast"
+      ],
+      "after_tags": [
+        "Art Nouveau Floral",
+        "illustration",
+        "art nouveau",
+        "floral",
+        "stems",
+        "tendrils",
+        "yellow",
+        "light",
+        "contrast",
+        "flower",
+        "foliage",
+        "green",
+        "dark grey"
+      ],
+      "applied_tags": [
+        "flower",
+        "foliage",
+        "green",
+        "dark grey"
+      ],
+      "removed_tags": [
+        "flowers",
+        "leaves",
+        "light green",
+        "dark gray"
+      ],
+      "skipped_tags": [
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYGYGYN8Z8U2R:1:replace_with_canonical:flowers",
+        "LYGYGYN8Z8U2R:2:replace_with_canonical:leaves",
+        "LYGYGYN8Z8U2R:3:replace_with_canonical:light green",
+        "LYGYGYN8Z8U2R:4:replace_with_canonical:dark gray"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYGYGYN8Z8U2R:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYFXZLVS7E0DQ",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textures",
+        "photo",
+        "seamless",
+        "diffuse",
+        "beige",
+        "brown",
+        "light",
+        "dark",
+        "texture",
+        "surface",
+        "bumps",
+        "depressions",
+        "sand",
+        "stucco"
+      ],
+      "after_tags": [
+        "photo",
+        "seamless",
+        "diffuse",
+        "brown",
+        "light",
+        "texture",
+        "bumps",
+        "depressions",
+        "sand",
+        "stucco",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "texture",
+        "brown",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "Textures",
+        "beige",
+        "dark",
+        "surface"
+      ],
+      "skipped_tags": [
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LYFXZLVS7E0DQ:1:replace_with_canonical:textures",
+        "LYFXZLVS7E0DQ:2:replace_with_canonical:beige",
+        "LYFXZLVS7E0DQ:4:replace_with_canonical:dark",
+        "LYFXZLVS7E0DQ:5:replace_with_canonical:surface"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYFXZLVS7E0DQ:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO273IB3WT1AP",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Digital Beauties",
+        "render",
+        "stage",
+        "cool",
+        "digital",
+        "figures",
+        "tops",
+        "skirts",
+        "suit",
+        "squares",
+        "blue",
+        "orange",
+        "dark",
+        "metallic"
+      ],
+      "after_tags": [
+        "Digital Beauties",
+        "render",
+        "stage",
+        "cool",
+        "tops",
+        "skirts",
+        "suit",
+        "squares",
+        "blue",
+        "orange",
+        "digital art",
+        "character",
+        "dark palette",
+        "metal"
+      ],
+      "applied_tags": [
+        "digital art",
+        "character",
+        "dark palette",
+        "metal"
+      ],
+      "removed_tags": [
+        "digital",
+        "figures",
+        "dark",
+        "metallic"
+      ],
+      "skipped_tags": [
+        "cool"
+      ],
+      "approved_operation_ids": [
+        "LO273IB3WT1AP:2:replace_with_canonical:digital",
+        "LO273IB3WT1AP:3:replace_with_canonical:figures",
+        "LO273IB3WT1AP:4:replace_with_canonical:dark",
+        "LO273IB3WT1AP:5:replace_with_canonical:metallic"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO273IB3WT1AP:1:review_remove_blocked_tag:cool"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO273IB3YWWU7",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Digital Beauties",
+        "painting",
+        "underwater",
+        "dim",
+        "artwork",
+        "pale",
+        "blonde",
+        "dark",
+        "blue-green",
+        "female figure",
+        "fish tail",
+        "water",
+        "light"
+      ],
+      "after_tags": [
+        "Digital Beauties",
+        "painting",
+        "underwater",
+        "artwork",
+        "pale",
+        "blonde",
+        "blue-green",
+        "female figure",
+        "fish tail",
+        "light",
+        "low key",
+        "dark palette",
+        "liquid"
+      ],
+      "applied_tags": [
+        "low key",
+        "dark palette",
+        "liquid"
+      ],
+      "removed_tags": [
+        "dim",
+        "dark",
+        "water"
+      ],
+      "skipped_tags": [
+        "artwork",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO273IB3YWWU7:1:replace_with_canonical:dim",
+        "LO273IB3YWWU7:3:replace_with_canonical:dark",
+        "LO273IB3YWWU7:4:replace_with_canonical:water"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO273IB3YWWU7:2:review_remove_generic_tag:artwork",
+        "LO273IB3YWWU7:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO282XEQP7DIR",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Anime",
+        "Lighting and Color",
+        "illustration",
+        "character art",
+        "bright",
+        "evenly distributed",
+        "blue",
+        "white",
+        "dark",
+        "light",
+        "red",
+        "character illustrations",
+        "head",
+        "arm",
+        "choker",
+        "beret",
+        "pants"
+      ],
+      "after_tags": [
+        "Anime",
+        "Lighting and Color",
+        "illustration",
+        "character art",
+        "evenly distributed",
+        "blue",
+        "white",
+        "light",
+        "red",
+        "character illustrations",
+        "head",
+        "arm",
+        "choker",
+        "beret",
+        "pants",
+        "bright lighting",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "bright lighting",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "bright",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO282XEQP7DIR:2:replace_with_canonical:bright",
+        "LO282XEQP7DIR:3:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO282XEQP7DIR:1:review_remove_blocked_tag:lighting and color",
+        "LO282XEQP7DIR:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO281YATB2DK2",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Anime",
+        "Lighting and Color",
+        "illustration",
+        "women",
+        "bandana",
+        "sunflowers",
+        "top",
+        "front",
+        "anime",
+        "magenta",
+        "black",
+        "dark",
+        "brown",
+        "orange",
+        "light"
+      ],
+      "after_tags": [
+        "Anime",
+        "Lighting and Color",
+        "illustration",
+        "women",
+        "bandana",
+        "sunflowers",
+        "top",
+        "front",
+        "anime",
+        "black",
+        "brown",
+        "orange",
+        "light",
+        "pink",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "pink",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "magenta",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO281YATB2DK2:2:replace_with_canonical:magenta",
+        "LO281YATB2DK2:3:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO281YATB2DK2:1:review_remove_blocked_tag:lighting and color",
+        "LO281YATB2DK2:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQY00DFS8P0H",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "indoor",
+        "soft diffused",
+        "soft-focus high-grain",
+        "dark brown",
+        "light blue",
+        "person",
+        "baby",
+        "top",
+        "blanket",
+        "hands"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "indoor",
+        "soft diffused",
+        "soft-focus high-grain",
+        "baby",
+        "top",
+        "blanket",
+        "hands",
+        "brown",
+        "blue",
+        "human"
+      ],
+      "applied_tags": [
+        "brown",
+        "blue",
+        "human"
+      ],
+      "removed_tags": [
+        "dark brown",
+        "light blue",
+        "person"
+      ],
+      "skipped_tags": [
+        "Color"
+      ],
+      "approved_operation_ids": [
+        "LYQY00DFS8P0H:2:replace_with_canonical:dark brown",
+        "LYQY00DFS8P0H:3:replace_with_canonical:light blue",
+        "LYQY00DFS8P0H:4:replace_with_canonical:person"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQY00DFS8P0H:1:review_remove_blocked_tag:color"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO24N121WBKQS",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "Set Design",
+        "photo",
+        "outdoor",
+        "sunset",
+        "white",
+        "dark",
+        "red",
+        "light",
+        "orange",
+        "purple",
+        "girl",
+        "egg chair",
+        "man",
+        "golf",
+        "balcony",
+        "window"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "photo",
+        "outdoor",
+        "sunset",
+        "white",
+        "red",
+        "light",
+        "orange",
+        "purple",
+        "girl",
+        "egg chair",
+        "man",
+        "golf",
+        "balcony",
+        "window",
+        "production design",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "production design",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "Set Design",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO24N121WBKQS:2:replace_with_canonical:set design",
+        "LO24N121WBKQS:3:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO24N121WBKQS:1:review_remove_blocked_tag:lighting and color",
+        "LO24N121WBKQS:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO2401KAK1GH8",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "Sculptural",
+        "render",
+        "strong illumination",
+        "internal glow",
+        "abstract",
+        "green",
+        "blue",
+        "dark",
+        "organic shapes",
+        "liquids",
+        "material",
+        "forms",
+        "light",
+        "patterns"
+      ],
+      "after_tags": [
+        "Textural",
+        "Sculptural",
+        "render",
+        "strong illumination",
+        "internal glow",
+        "abstract",
+        "green",
+        "blue",
+        "organic shapes",
+        "liquids",
+        "material",
+        "forms",
+        "light",
+        "dark palette",
+        "pattern"
+      ],
+      "applied_tags": [
+        "dark palette",
+        "pattern"
+      ],
+      "removed_tags": [
+        "dark",
+        "patterns"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO2401KAK1GH8:2:replace_with_canonical:dark",
+        "LO2401KAK1GH8:4:replace_with_canonical:patterns"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO2401KAK1GH8:1:replace_blocked_with_canonical:textural",
+        "LO2401KAK1GH8:3:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYQY00DFHHGSK",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "indoor",
+        "highlighted",
+        "blonde",
+        "dark",
+        "white",
+        "red-brown",
+        "person",
+        "garment",
+        "ponytail",
+        "earring",
+        "necklace",
+        "document"
+      ],
+      "after_tags": [
+        "Gerhard Richter",
+        "Blurred",
+        "Color",
+        "photo",
+        "indoor",
+        "highlighted",
+        "blonde",
+        "white",
+        "red-brown",
+        "garment",
+        "ponytail",
+        "earring",
+        "necklace",
+        "document",
+        "dark palette",
+        "human"
+      ],
+      "applied_tags": [
+        "dark palette",
+        "human"
+      ],
+      "removed_tags": [
+        "dark",
+        "person"
+      ],
+      "skipped_tags": [
+        "Color"
+      ],
+      "approved_operation_ids": [
+        "LYQY00DFHHGSK:2:replace_with_canonical:dark",
+        "LYQY00DFHHGSK:3:replace_with_canonical:person"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYQY00DFHHGSK:1:review_remove_blocked_tag:color"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO257X8RNLF4F",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "red background",
+        "running legs",
+        "floral pattern",
+        "two girls",
+        "holding object",
+        "dynamic pose",
+        "indoor setting",
+        "colorful clothing",
+        "abstract art",
+        "surreal composition."
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "red background",
+        "running legs",
+        "floral pattern",
+        "two girls",
+        "holding object",
+        "dynamic pose",
+        "indoor setting",
+        "colorful clothing",
+        "surreal composition.",
+        "abstract"
+      ],
+      "applied_tags": [
+        "abstract"
+      ],
+      "removed_tags": [
+        "abstract art"
+      ],
+      "skipped_tags": [
+        "Lighting and Color"
+      ],
+      "approved_operation_ids": [
+        "LO257X8RNLF4F:2:replace_with_canonical:abstract art"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO257X8RNLF4F:1:review_remove_blocked_tag:lighting and color"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO24LIYAKVSZO",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Cinema",
+        "Lighting and Color",
+        "Set Design",
+        "film_still",
+        "outdoor",
+        "night",
+        "dark",
+        "green",
+        "blue",
+        "light",
+        "person",
+        "garment",
+        "bridge",
+        "wall",
+        "chain",
+        "foliage"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "outdoor",
+        "green",
+        "blue",
+        "light",
+        "garment",
+        "bridge",
+        "wall",
+        "chain",
+        "foliage",
+        "film",
+        "production design",
+        "screenshot",
+        "night lighting",
+        "dark palette",
+        "human"
+      ],
+      "applied_tags": [
+        "film",
+        "production design",
+        "screenshot",
+        "night lighting",
+        "dark palette",
+        "human"
+      ],
+      "removed_tags": [
+        "Cinema",
+        "Set Design",
+        "film_still",
+        "night",
+        "dark",
+        "person"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO24LIYAKVSZO:1:replace_with_canonical:cinema",
+        "LO24LIYAKVSZO:3:replace_with_canonical:set design",
+        "LO24LIYAKVSZO:4:replace_with_canonical:film still",
+        "LO24LIYAKVSZO:5:replace_with_canonical:night",
+        "LO24LIYAKVSZO:6:replace_with_canonical:dark",
+        "LO24LIYAKVSZO:8:replace_with_canonical:person"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO24LIYAKVSZO:2:review_remove_blocked_tag:lighting and color",
+        "LO24LIYAKVSZO:7:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO24N1214RF20",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Lighting and Color",
+        "Set Design",
+        "film_still",
+        "outdoor",
+        "red",
+        "dramatic",
+        "man",
+        "balcony",
+        "columns",
+        "figures",
+        "debris",
+        "smoke",
+        "dark",
+        "black",
+        "light"
+      ],
+      "after_tags": [
+        "Lighting and Color",
+        "outdoor",
+        "red",
+        "man",
+        "balcony",
+        "columns",
+        "debris",
+        "smoke",
+        "black",
+        "light",
+        "production design",
+        "screenshot",
+        "dramatic lighting",
+        "character",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "production design",
+        "screenshot",
+        "dramatic lighting",
+        "character",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "Set Design",
+        "film_still",
+        "dramatic",
+        "figures",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Lighting and Color",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO24N1214RF20:2:replace_with_canonical:set design",
+        "LO24N1214RF20:3:replace_with_canonical:film still",
+        "LO24N1214RF20:4:replace_with_canonical:dramatic",
+        "LO24N1214RF20:5:replace_with_canonical:figures",
+        "LO24N1214RF20:6:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO24N1214RF20:1:review_remove_blocked_tag:lighting and color",
+        "LO24N1214RF20:7:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LXL457SKJB569",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Creature/Clothing",
+        "Textural",
+        "film_still",
+        "dim space",
+        "dramatic",
+        "gothic",
+        "cinematic",
+        "reddish-brown",
+        "dark",
+        "armor suit",
+        "cat-like ears",
+        "face mask",
+        "eye slits",
+        "articulated segments"
+      ],
+      "after_tags": [
+        "Creature/Clothing",
+        "Textural",
+        "dim space",
+        "gothic",
+        "cinematic",
+        "armor suit",
+        "cat-like ears",
+        "face mask",
+        "eye slits",
+        "articulated segments",
+        "screenshot",
+        "dramatic lighting",
+        "brown",
+        "dark palette"
+      ],
+      "applied_tags": [
+        "screenshot",
+        "dramatic lighting",
+        "brown",
+        "dark palette"
+      ],
+      "removed_tags": [
+        "film_still",
+        "dramatic",
+        "reddish-brown",
+        "dark"
+      ],
+      "skipped_tags": [
+        "Creature/Clothing",
+        "Textural"
+      ],
+      "approved_operation_ids": [
+        "LXL457SKJB569:3:replace_with_canonical:film still",
+        "LXL457SKJB569:4:replace_with_canonical:dramatic",
+        "LXL457SKJB569:5:replace_with_canonical:reddish brown",
+        "LXL457SKJB569:6:replace_with_canonical:dark"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LXL457SKJB569:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LXL457SKJB569:2:replace_blocked_with_canonical:textural"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYFXYPW5LOT7B",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textures",
+        "photo",
+        "textural",
+        "abstract",
+        "dark green",
+        "light blue-green",
+        "brown",
+        "even",
+        "surface",
+        "areas",
+        "variations",
+        "color",
+        "texture"
+      ],
+      "after_tags": [
+        "photo",
+        "textural",
+        "abstract",
+        "light blue-green",
+        "brown",
+        "areas",
+        "variations",
+        "color",
+        "texture",
+        "green",
+        "even lighting"
+      ],
+      "applied_tags": [
+        "texture",
+        "green",
+        "even lighting"
+      ],
+      "removed_tags": [
+        "Textures",
+        "dark green",
+        "even",
+        "surface"
+      ],
+      "skipped_tags": [
+        "textural",
+        "color"
+      ],
+      "approved_operation_ids": [
+        "LYFXYPW5LOT7B:1:replace_with_canonical:textures",
+        "LYFXYPW5LOT7B:3:replace_with_canonical:dark green",
+        "LYFXYPW5LOT7B:4:replace_with_canonical:even",
+        "LYFXYPW5LOT7B:5:replace_with_canonical:surface"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYFXYPW5LOT7B:2:replace_blocked_with_canonical:textural",
+        "LYFXYPW5LOT7B:6:review_remove_blocked_tag:color"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LYLDY24S8PDI1",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "artwork",
+        "naturalistic setting",
+        "even",
+        "plants",
+        "vine",
+        "flowers",
+        "stalks",
+        "shoots",
+        "leaves",
+        "dark green",
+        "pink",
+        "red-orange",
+        "blue",
+        "brown",
+        "light gold"
+      ],
+      "after_tags": [
+        "Elegance",
+        "Japanese",
+        "Botannical Illustration",
+        "artwork",
+        "naturalistic setting",
+        "vine",
+        "stalks",
+        "shoots",
+        "pink",
+        "red-orange",
+        "blue",
+        "brown",
+        "light gold",
+        "even lighting",
+        "foliage",
+        "flower",
+        "green"
+      ],
+      "applied_tags": [
+        "even lighting",
+        "foliage",
+        "flower",
+        "green"
+      ],
+      "removed_tags": [
+        "even",
+        "plants",
+        "flowers",
+        "leaves",
+        "dark green"
+      ],
+      "skipped_tags": [
+        "artwork"
+      ],
+      "approved_operation_ids": [
+        "LYLDY24S8PDI1:2:replace_with_canonical:even",
+        "LYLDY24S8PDI1:3:replace_with_canonical:plants",
+        "LYLDY24S8PDI1:4:replace_with_canonical:flowers",
+        "LYLDY24S8PDI1:5:replace_with_canonical:leaves",
+        "LYLDY24S8PDI1:6:replace_with_canonical:dark green"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LYLDY24S8PDI1:1:review_remove_generic_tag:artwork"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LWONN91C5B4H0",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Installation Art",
+        "Media Art",
+        "photo",
+        "indoor",
+        "front",
+        "gray",
+        "dark gray",
+        "reddish-brown",
+        "colorful",
+        "television monitor",
+        "sculpture",
+        "screen",
+        "image",
+        "rocks"
+      ],
+      "after_tags": [
+        "Installation Art",
+        "Media Art",
+        "photo",
+        "indoor",
+        "front",
+        "television monitor",
+        "sculpture",
+        "screen",
+        "image",
+        "rocks",
+        "grey",
+        "dark grey",
+        "brown",
+        "saturated"
+      ],
+      "applied_tags": [
+        "grey",
+        "dark grey",
+        "brown",
+        "saturated"
+      ],
+      "removed_tags": [
+        "gray",
+        "dark gray",
+        "reddish-brown",
+        "colorful"
+      ],
+      "skipped_tags": [
+        "image"
+      ],
+      "approved_operation_ids": [
+        "LWONN91C5B4H0:1:replace_with_canonical:gray",
+        "LWONN91C5B4H0:2:replace_with_canonical:dark gray",
+        "LWONN91C5B4H0:3:replace_with_canonical:reddish brown",
+        "LWONN91C5B4H0:4:replace_with_canonical:colorful"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LWONN91C5B4H0:5:review_remove_blocked_tag:image"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    },
+    {
+      "proposal_id": null,
+      "eagle_id": "LO2401K98MPJ4",
+      "action": "cleanup_tags",
+      "before_tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "diffused",
+        "dark",
+        "light",
+        "purple",
+        "white",
+        "textured elements",
+        "holes",
+        "ridges",
+        "band",
+        "bumps",
+        "surface"
+      ],
+      "after_tags": [
+        "Textural",
+        "Sculptural",
+        "photo",
+        "light",
+        "purple",
+        "white",
+        "textured elements",
+        "holes",
+        "ridges",
+        "band",
+        "bumps",
+        "soft lighting",
+        "dark palette",
+        "texture"
+      ],
+      "applied_tags": [
+        "soft lighting",
+        "dark palette",
+        "texture"
+      ],
+      "removed_tags": [
+        "diffused",
+        "dark",
+        "surface"
+      ],
+      "skipped_tags": [
+        "Textural",
+        "light"
+      ],
+      "approved_operation_ids": [
+        "LO2401K98MPJ4:2:replace_with_canonical:diffused",
+        "LO2401K98MPJ4:3:replace_with_canonical:dark",
+        "LO2401K98MPJ4:5:replace_with_canonical:surface"
+      ],
+      "edited_operation_ids": [],
+      "pending_operation_ids": [
+        "LO2401K98MPJ4:1:replace_blocked_with_canonical:textural",
+        "LO2401K98MPJ4:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": [],
+      "status": "partially_reviewed"
+    }
+  ],
+  "skipped": [
+    {
+      "eagle_id": "LXL457SKZMY25",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LXL457SKZMY25:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LXL457SKZMY25:2:replace_blocked_with_canonical:textural"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7EY59G",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7EY59G:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7EY59G:2:review_remove_blocked_tag:lighting and color"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7PJ4AY",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7PJ4AY:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7HRF50",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7HRF50:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS74SU9M",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS74SU9M:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7T4YWP",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7T4YWP:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7ILAS0",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7ILAS0:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7DGGOQ",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7DGGOQ:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7IYTOI",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7IYTOI:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS74G7MK",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS74G7MK:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7OC81F",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7OC81F:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7HTC98",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7HTC98:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS75BNR7",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS75BNR7:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7309Q2",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7309Q2:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7UMH11",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7UMH11:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7W2D3G",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7W2D3G:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS79S3KD",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS79S3KD:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7TEKNL",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7TEKNL:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7HQE2X",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7HQE2X:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7X0PGM",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7X0PGM:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7YT8JK",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7YT8JK:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7Z57JD",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7Z57JD:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7SKJZM",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7SKJZM:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7UPGMN",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7UPGMN:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7TUNW8",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7TUNW8:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS75W7PN",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS75W7PN:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7C6BTA",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7C6BTA:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS73CY6W",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS73CY6W:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7CQJ73",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7CQJ73:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7PWH23",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7PWH23:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7YL886",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7YL886:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS71VBVX",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS71VBVX:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS8ZP3IN",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS8ZP3IN:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXF4POK7",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXF4POK7:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXF94KPI",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXF94KPI:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7E8468",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7E8468:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXFP72WO",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXFP72WO:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7162NS",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7162NS:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7SKCN8",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7SKCN8:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXFQ06PF",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXFQ06PF:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7R3ES1",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7R3ES1:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7UF77O",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7UF77O:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7Y49BR",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7Y49BR:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS704JE9",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS704JE9:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    }
+  ],
+  "summary": {
+    "planned_count": 56,
+    "skipped_count": 44,
+    "cleanup_add_tag_count": 165,
+    "cleanup_remove_tag_count": 169,
+    "approved_operation_count": 169,
+    "edited_operation_count": 0,
+    "rejected_operation_count": 0,
+    "pending_decision_count": 134
+  }
+}

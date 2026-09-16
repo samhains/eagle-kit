@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-05-23T07:09:49.811Z",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "run_status": "completed",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "summary": {
+    "item_count": 1,
+    "status_counts": {
+      "approved": 1
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 1
+    },
+    "issue_counts": {
+      "needs_confidence_review": 1
+    },
+    "severity_counts": {
+      "warning": 1
+    },
+    "ready_for_apply_count": 1,
+    "human_review_count": 0,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "name": "image1-1.jpg 1920×1080",
+      "status": "approved",
+      "confidence": 0.88,
+      "proposed_tag_count": 17,
+      "safe_tag_count": 17,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "needs_confidence_review",
+          "severity": "warning",
+          "message": "Confidence 0.88 is below auto-apply threshold 0.9.",
+          "eagle_id": "LYZBSNBV9GRP3"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "ready_for_apply_dry_run"
+    }
+  ]
+}

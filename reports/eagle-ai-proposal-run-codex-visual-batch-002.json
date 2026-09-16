@@ -1,0 +1,1026 @@
+{
+  "created_at": "2026-05-25T01:02:55.416Z",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "prompt_version": "eagle-metadata-v1:manual",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "status": "completed",
+  "source": "codex-visual-review",
+  "proposals": [
+    {
+      "eagle_id": "LO2401K90EJ0U",
+      "name": "18-tumblr_p1dx8mm16e1v0jfsto8_1280_jpg",
+      "audit_score": 73,
+      "audit_issues": [
+        "blocked_or_vague_tags",
+        "normalization_candidates",
+        "prefixed_or_review_tags",
+        "unmapped_tags",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "LO2401K90EJ0U",
+        "name": "18-tumblr_p1dx8mm16e1v0jfsto8_1280_jpg",
+        "current_tags": [
+          "Sculptural",
+          "Textural",
+          "render",
+          "bright",
+          "abstract",
+          "fractal",
+          "kaleidoscopic",
+          "geometric",
+          "blue",
+          "green",
+          "fractal image",
+          "circular element",
+          "patterns",
+          "forms",
+          "bunker:abstract-pack",
+          "bunker:downloaded:abstract-pack"
+        ],
+        "proposed_tags": [
+          "render",
+          "abstract",
+          "blue",
+          "green",
+          "symmetrical",
+          "centered",
+          "glossy",
+          "transparent",
+          "glass",
+          "cool palette",
+          "texture reference",
+          "material reference",
+          "composition reference",
+          "sculptural",
+          "futuristic"
+        ],
+        "safe_auto_tags": [
+          "render",
+          "abstract",
+          "blue",
+          "green",
+          "symmetrical",
+          "centered",
+          "glossy",
+          "transparent",
+          "glass",
+          "cool palette",
+          "texture reference",
+          "material reference",
+          "composition reference",
+          "sculptural",
+          "futuristic"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "object",
+            "graphic"
+          ],
+          "content_type": "object",
+          "medium": "render",
+          "domain": [
+            "moodboard",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": "virtual environment",
+          "style": [
+            "abstract",
+            "sculptural",
+            "synthetic",
+            "futuristic"
+          ],
+          "material": [
+            "glass",
+            "plastic"
+          ],
+          "surface_quality": [
+            "glossy",
+            "transparent",
+            "reflective",
+            "smooth"
+          ],
+          "lighting": [
+            "bright lighting",
+            "cool lighting",
+            "glowing"
+          ],
+          "color": [
+            "blue",
+            "green",
+            "cyan",
+            "cool palette",
+            "saturated"
+          ],
+          "composition": [
+            "symmetrical",
+            "centered",
+            "close up"
+          ],
+          "mood": [
+            "immersive",
+            "dreamlike"
+          ],
+          "utility": [
+            "texture reference",
+            "material reference",
+            "color reference",
+            "composition reference"
+          ],
+          "notable_object": "shape"
+        },
+        "description": "A glossy blue and green abstract 3D render with radial kaleidoscopic symmetry, transparent tube-like forms, and a centered circular core.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [
+          {
+            "tag": "Textural",
+            "action": "normalize",
+            "reason": "The visible surface qualities are better captured by transparent, glossy, reflective, and texture reference."
+          }
+        ],
+        "confidence": 0.92,
+        "review_needed": false,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "LO2401K90EJ0U",
+            "response": {
+              "description": "A glossy blue and green abstract 3D render with radial kaleidoscopic symmetry, transparent tube-like forms, and a centered circular core.",
+              "primary_subject": "object",
+              "secondary_subjects": [
+                "graphic"
+              ],
+              "content_type": "object",
+              "medium": "render",
+              "domain": [
+                "moodboard",
+                "worldbuilding",
+                "reference"
+              ],
+              "setting": [
+                "virtual environment"
+              ],
+              "style": [
+                "abstract",
+                "sculptural",
+                "synthetic",
+                "futuristic"
+              ],
+              "materials": [
+                "glass",
+                "plastic"
+              ],
+              "surface_quality": [
+                "glossy",
+                "transparent",
+                "reflective",
+                "smooth"
+              ],
+              "lighting": [
+                "bright lighting",
+                "cool lighting",
+                "glowing"
+              ],
+              "color": [
+                "blue",
+                "green",
+                "cyan",
+                "cool palette",
+                "saturated"
+              ],
+              "composition": [
+                "symmetrical",
+                "centered",
+                "close up"
+              ],
+              "mood": [
+                "immersive",
+                "dreamlike"
+              ],
+              "utility": [
+                "texture reference",
+                "material reference",
+                "color reference",
+                "composition reference"
+              ],
+              "notable_objects": [
+                "shape"
+              ],
+              "search_tags": [
+                "render",
+                "abstract",
+                "blue",
+                "green",
+                "symmetrical",
+                "centered",
+                "glossy",
+                "transparent",
+                "glass",
+                "cool palette",
+                "texture reference",
+                "material reference",
+                "composition reference",
+                "sculptural",
+                "futuristic"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "Textural",
+                  "action": "normalize",
+                  "reason": "The visible surface qualities are better captured by transparent, glossy, reflective, and texture reference."
+                }
+              ],
+              "confidence": 0.92,
+              "review_needed": false,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A glossy blue and green abstract 3D render with radial kaleidoscopic symmetry, transparent tube-like forms, and a centered circular core.",
+          "primary_subject": "object",
+          "secondary_subjects": [
+            "graphic"
+          ],
+          "content_type": "object",
+          "medium": "render",
+          "domain": [
+            "moodboard",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "virtual environment"
+          ],
+          "style": [
+            "abstract",
+            "sculptural",
+            "synthetic",
+            "futuristic"
+          ],
+          "materials": [
+            "glass",
+            "plastic"
+          ],
+          "surface_quality": [
+            "glossy",
+            "transparent",
+            "reflective",
+            "smooth"
+          ],
+          "lighting": [
+            "bright lighting",
+            "cool lighting",
+            "glowing"
+          ],
+          "color": [
+            "blue",
+            "green",
+            "cyan",
+            "cool palette",
+            "saturated"
+          ],
+          "composition": [
+            "symmetrical",
+            "centered",
+            "close up"
+          ],
+          "mood": [
+            "immersive",
+            "dreamlike"
+          ],
+          "utility": [
+            "texture reference",
+            "material reference",
+            "color reference",
+            "composition reference"
+          ],
+          "notable_objects": [
+            "shape"
+          ],
+          "search_tags": [
+            "render",
+            "abstract",
+            "blue",
+            "green",
+            "symmetrical",
+            "centered",
+            "glossy",
+            "transparent",
+            "glass",
+            "cool palette",
+            "texture reference",
+            "material reference",
+            "composition reference",
+            "sculptural",
+            "futuristic"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "Textural",
+              "action": "normalize",
+              "reason": "The visible surface qualities are better captured by transparent, glossy, reflective, and texture reference."
+            }
+          ],
+          "confidence": 0.92,
+          "review_needed": false,
+          "metadata_source": "codex-visual:eagle-kit"
+        }
+      }
+    },
+    {
+      "eagle_id": "LO2401K91TM2F",
+      "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+      "audit_score": 74,
+      "audit_issues": [
+        "blocked_or_vague_tags",
+        "normalization_candidates",
+        "unmapped_tags",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "LO2401K91TM2F",
+        "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+        "current_tags": [
+          "Interiors",
+          "Sculptural",
+          "Textural",
+          "photo",
+          "indoor",
+          "low",
+          "green",
+          "blue",
+          "orange",
+          "crowd",
+          "people",
+          "runway",
+          "phones",
+          "displays",
+          "ceiling"
+        ],
+        "proposed_tags": [
+          "interior",
+          "photo",
+          "fashion",
+          "commercial interior",
+          "wide shot",
+          "symmetrical",
+          "neon lighting",
+          "reflective",
+          "glossy",
+          "futuristic",
+          "immersive",
+          "cyan",
+          "blue",
+          "green",
+          "high contrast",
+          "environment reference",
+          "lighting reference",
+          "composition reference",
+          "runway"
+        ],
+        "safe_auto_tags": [
+          "interior",
+          "photo",
+          "fashion",
+          "commercial interior",
+          "wide shot",
+          "symmetrical",
+          "neon lighting",
+          "reflective",
+          "glossy",
+          "futuristic",
+          "immersive",
+          "cyan",
+          "blue",
+          "green",
+          "high contrast",
+          "environment reference",
+          "lighting reference",
+          "composition reference"
+        ],
+        "review_tags": [
+          "runway"
+        ],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "interior",
+            "installation",
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "photo",
+          "domain": [
+            "fashion",
+            "production design",
+            "architecture",
+            "moodboard"
+          ],
+          "setting": [
+            "commercial interior",
+            "indoor"
+          ],
+          "style": [
+            "futuristic",
+            "high tech",
+            "immersive",
+            "luxury"
+          ],
+          "material": [
+            "glass",
+            "metal"
+          ],
+          "surface_quality": [
+            "glossy",
+            "reflective",
+            "smooth"
+          ],
+          "lighting": [
+            "neon lighting",
+            "dramatic lighting",
+            "cool lighting",
+            "bright lighting"
+          ],
+          "color": [
+            "cyan",
+            "blue",
+            "green",
+            "orange",
+            "high contrast",
+            "saturated"
+          ],
+          "composition": [
+            "wide shot",
+            "symmetrical",
+            "centered",
+            "eye level"
+          ],
+          "mood": [
+            "immersive",
+            "energetic",
+            "luxurious"
+          ],
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "composition reference",
+            "mood reference"
+          ],
+          "notable_object": [
+            "floor",
+            "screen",
+            "light fixture"
+          ]
+        },
+        "description": "A photo of a fashion runway inside a reflective tunnel-like interior, with an audience seated along both sides and saturated city-light graphics wrapping the walls and floor.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [
+          {
+            "tag": "Interiors",
+            "action": "normalize",
+            "reason": "Use the plain singular tag interior plus commercial interior for the specific setting."
+          }
+        ],
+        "confidence": 0.93,
+        "review_needed": true,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "LO2401K91TM2F",
+            "response": {
+              "description": "A photo of a fashion runway inside a reflective tunnel-like interior, with an audience seated along both sides and saturated city-light graphics wrapping the walls and floor.",
+              "primary_subject": "interior",
+              "secondary_subjects": [
+                "installation",
+                "architecture"
+              ],
+              "content_type": "environment",
+              "medium": "photo",
+              "domain": [
+                "fashion",
+                "production design",
+                "architecture",
+                "moodboard"
+              ],
+              "setting": [
+                "commercial interior",
+                "indoor"
+              ],
+              "style": [
+                "futuristic",
+                "high-tech",
+                "immersive",
+                "luxury"
+              ],
+              "materials": [
+                "glass",
+                "metal"
+              ],
+              "surface_quality": [
+                "glossy",
+                "reflective",
+                "smooth"
+              ],
+              "lighting": [
+                "neon lighting",
+                "dramatic lighting",
+                "cool lighting",
+                "bright lighting"
+              ],
+              "color": [
+                "cyan",
+                "blue",
+                "green",
+                "orange",
+                "high contrast",
+                "saturated"
+              ],
+              "composition": [
+                "wide shot",
+                "symmetrical",
+                "centered",
+                "eye level"
+              ],
+              "mood": [
+                "immersive",
+                "energetic",
+                "luxurious"
+              ],
+              "utility": [
+                "environment reference",
+                "lighting reference",
+                "composition reference",
+                "mood reference"
+              ],
+              "notable_objects": [
+                "floor",
+                "screen",
+                "light fixture"
+              ],
+              "search_tags": [
+                "interior",
+                "photo",
+                "fashion",
+                "commercial interior",
+                "wide shot",
+                "symmetrical",
+                "neon lighting",
+                "reflective",
+                "glossy",
+                "futuristic",
+                "immersive",
+                "cyan",
+                "blue",
+                "green",
+                "high contrast",
+                "environment reference",
+                "lighting reference",
+                "composition reference",
+                "runway"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "Interiors",
+                  "action": "normalize",
+                  "reason": "Use the plain singular tag interior plus commercial interior for the specific setting."
+                }
+              ],
+              "confidence": 0.93,
+              "review_needed": true,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A photo of a fashion runway inside a reflective tunnel-like interior, with an audience seated along both sides and saturated city-light graphics wrapping the walls and floor.",
+          "primary_subject": "interior",
+          "secondary_subjects": [
+            "installation",
+            "architecture"
+          ],
+          "content_type": "environment",
+          "medium": "photo",
+          "domain": [
+            "fashion",
+            "production design",
+            "architecture",
+            "moodboard"
+          ],
+          "setting": [
+            "commercial interior",
+            "indoor"
+          ],
+          "style": [
+            "futuristic",
+            "high-tech",
+            "immersive",
+            "luxury"
+          ],
+          "materials": [
+            "glass",
+            "metal"
+          ],
+          "surface_quality": [
+            "glossy",
+            "reflective",
+            "smooth"
+          ],
+          "lighting": [
+            "neon lighting",
+            "dramatic lighting",
+            "cool lighting",
+            "bright lighting"
+          ],
+          "color": [
+            "cyan",
+            "blue",
+            "green",
+            "orange",
+            "high contrast",
+            "saturated"
+          ],
+          "composition": [
+            "wide shot",
+            "symmetrical",
+            "centered",
+            "eye level"
+          ],
+          "mood": [
+            "immersive",
+            "energetic",
+            "luxurious"
+          ],
+          "utility": [
+            "environment reference",
+            "lighting reference",
+            "composition reference",
+            "mood reference"
+          ],
+          "notable_objects": [
+            "floor",
+            "screen",
+            "light fixture"
+          ],
+          "search_tags": [
+            "interior",
+            "photo",
+            "fashion",
+            "commercial interior",
+            "wide shot",
+            "symmetrical",
+            "neon lighting",
+            "reflective",
+            "glossy",
+            "futuristic",
+            "immersive",
+            "cyan",
+            "blue",
+            "green",
+            "high contrast",
+            "environment reference",
+            "lighting reference",
+            "composition reference",
+            "runway"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "Interiors",
+              "action": "normalize",
+              "reason": "Use the plain singular tag interior plus commercial interior for the specific setting."
+            }
+          ],
+          "confidence": 0.93,
+          "review_needed": true,
+          "metadata_source": "codex-visual:eagle-kit"
+        }
+      }
+    },
+    {
+      "eagle_id": "LO2401K9BHO4N",
+      "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+      "audit_score": 71,
+      "audit_issues": [
+        "blocked_or_vague_tags",
+        "normalization_candidates",
+        "unmapped_tags",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "LO2401K9BHO4N",
+        "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+        "current_tags": [
+          "Textural",
+          "Sculptural",
+          "render",
+          "studio",
+          "bright",
+          "clear",
+          "transparent",
+          "robot figurine",
+          "plastic",
+          "components",
+          "shell",
+          "feet",
+          "surface"
+        ],
+        "proposed_tags": [
+          "object",
+          "robot",
+          "photo",
+          "transparent",
+          "plastic",
+          "glossy",
+          "front view",
+          "centered",
+          "full body",
+          "armor",
+          "sci-fi",
+          "product design",
+          "material reference",
+          "character reference",
+          "bright lighting"
+        ],
+        "safe_auto_tags": [
+          "object",
+          "robot",
+          "photo",
+          "transparent",
+          "plastic",
+          "glossy",
+          "front view",
+          "centered",
+          "full body",
+          "armor",
+          "sci-fi",
+          "product design",
+          "material reference",
+          "character reference",
+          "bright lighting"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "object",
+            "character",
+            "robot"
+          ],
+          "content_type": "object",
+          "medium": "photo",
+          "domain": [
+            "product design",
+            "reference",
+            "worldbuilding"
+          ],
+          "setting": "indoor",
+          "style": [
+            "sci fi",
+            "high tech",
+            "sculptural"
+          ],
+          "material": [
+            "plastic",
+            "metal"
+          ],
+          "surface_quality": [
+            "transparent",
+            "glossy",
+            "hard",
+            "smooth"
+          ],
+          "lighting": [
+            "bright lighting",
+            "even lighting",
+            "soft lighting"
+          ],
+          "color": [
+            "grey",
+            "yellow",
+            "red",
+            "blue"
+          ],
+          "composition": [
+            "front view",
+            "centered",
+            "eye level"
+          ],
+          "utility": [
+            "character reference",
+            "material reference"
+          ],
+          "notable_object": "shell",
+          "character_type": [
+            "robot",
+            "armor",
+            "full body"
+          ]
+        },
+        "description": "A studio product photo of a transparent plastic robot action figure with visible internal parts, colored armor panels, and a centered full-body front view.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [
+          {
+            "tag": "Sculptural",
+            "action": "normalize",
+            "reason": "Keep sculptural as a style/form facet, but pair it with object, robot, plastic, and transparent for search."
+          }
+        ],
+        "confidence": 0.91,
+        "review_needed": false,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "LO2401K9BHO4N",
+            "response": {
+              "description": "A studio product photo of a transparent plastic robot action figure with visible internal parts, colored armor panels, and a centered full-body front view.",
+              "primary_subject": "object",
+              "secondary_subjects": [
+                "character",
+                "robot"
+              ],
+              "content_type": "object",
+              "medium": "photo",
+              "domain": [
+                "product design",
+                "reference",
+                "worldbuilding"
+              ],
+              "setting": [
+                "indoor"
+              ],
+              "style": [
+                "sci-fi",
+                "high-tech",
+                "sculptural"
+              ],
+              "materials": [
+                "plastic",
+                "metal"
+              ],
+              "surface_quality": [
+                "transparent",
+                "glossy",
+                "hard",
+                "smooth"
+              ],
+              "lighting": [
+                "bright lighting",
+                "even lighting",
+                "soft lighting"
+              ],
+              "color": [
+                "grey",
+                "yellow",
+                "red",
+                "blue"
+              ],
+              "composition": [
+                "front view",
+                "centered",
+                "eye level"
+              ],
+              "character_type": [
+                "robot",
+                "armor",
+                "full body"
+              ],
+              "utility": [
+                "character reference",
+                "material reference"
+              ],
+              "notable_objects": [
+                "shell"
+              ],
+              "search_tags": [
+                "object",
+                "robot",
+                "photo",
+                "transparent",
+                "plastic",
+                "glossy",
+                "front view",
+                "centered",
+                "full body",
+                "armor",
+                "sci-fi",
+                "product design",
+                "material reference",
+                "character reference",
+                "bright lighting"
+              ],
+              "cleanup_suggestions": [
+                {
+                  "tag": "Sculptural",
+                  "action": "normalize",
+                  "reason": "Keep sculptural as a style/form facet, but pair it with object, robot, plastic, and transparent for search."
+                }
+              ],
+              "confidence": 0.91,
+              "review_needed": false,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A studio product photo of a transparent plastic robot action figure with visible internal parts, colored armor panels, and a centered full-body front view.",
+          "primary_subject": "object",
+          "secondary_subjects": [
+            "character",
+            "robot"
+          ],
+          "content_type": "object",
+          "medium": "photo",
+          "domain": [
+            "product design",
+            "reference",
+            "worldbuilding"
+          ],
+          "setting": [
+            "indoor"
+          ],
+          "style": [
+            "sci-fi",
+            "high-tech",
+            "sculptural"
+          ],
+          "materials": [
+            "plastic",
+            "metal"
+          ],
+          "surface_quality": [
+            "transparent",
+            "glossy",
+            "hard",
+            "smooth"
+          ],
+          "lighting": [
+            "bright lighting",
+            "even lighting",
+            "soft lighting"
+          ],
+          "color": [
+            "grey",
+            "yellow",
+            "red",
+            "blue"
+          ],
+          "composition": [
+            "front view",
+            "centered",
+            "eye level"
+          ],
+          "character_type": [
+            "robot",
+            "armor",
+            "full body"
+          ],
+          "utility": [
+            "character reference",
+            "material reference"
+          ],
+          "notable_objects": [
+            "shell"
+          ],
+          "search_tags": [
+            "object",
+            "robot",
+            "photo",
+            "transparent",
+            "plastic",
+            "glossy",
+            "front view",
+            "centered",
+            "full body",
+            "armor",
+            "sci-fi",
+            "product design",
+            "material reference",
+            "character reference",
+            "bright lighting"
+          ],
+          "cleanup_suggestions": [
+            {
+              "tag": "Sculptural",
+              "action": "normalize",
+              "reason": "Keep sculptural as a style/form facet, but pair it with object, robot, plastic, and transparent for search."
+            }
+          ],
+          "confidence": 0.91,
+          "review_needed": false,
+          "metadata_source": "codex-visual:eagle-kit"
+        }
+      }
+    }
+  ]
+}

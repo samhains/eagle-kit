@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-05-25T01:04:52.323Z",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "run_status": "completed",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "summary": {
+    "item_count": 3,
+    "status_counts": {
+      "approved": 3
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 3
+    },
+    "issue_counts": {
+      "review_tags_present": 1
+    },
+    "severity_counts": {
+      "warning": 1
+    },
+    "ready_for_apply_count": 3,
+    "human_review_count": 0,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "LO2401K90EJ0U",
+      "name": "18-tumblr_p1dx8mm16e1v0jfsto8_1280_jpg",
+      "status": "approved",
+      "confidence": 0.92,
+      "proposed_tag_count": 15,
+      "safe_tag_count": 15,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "LO2401K91TM2F",
+      "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+      "status": "approved",
+      "confidence": 0.93,
+      "proposed_tag_count": 19,
+      "safe_tag_count": 18,
+      "review_tag_count": 1,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags are retained for later decision and will not be applied: runway.",
+          "eagle_id": "LO2401K91TM2F"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "LO2401K9BHO4N",
+      "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+      "status": "approved",
+      "confidence": 0.91,
+      "proposed_tag_count": 15,
+      "safe_tag_count": 15,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    }
+  ]
+}

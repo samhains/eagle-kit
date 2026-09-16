@@ -1,0 +1,1023 @@
+{
+  "generated_at": "2026-05-25T00:55:59.228Z",
+  "dry_run": true,
+  "source": "cleanup-plan",
+  "source_cleanup_plan_generated_at": "2026-05-25T00:49:24.257Z",
+  "writes_to_eagle": false,
+  "planned": [],
+  "skipped": [
+    {
+      "eagle_id": "LXL457SKZMY25",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LXL457SKZMY25:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LXL457SKZMY25:2:replace_blocked_with_canonical:textural"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7EY59G",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7EY59G:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7EY59G:2:review_remove_blocked_tag:lighting and color"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYZBSNBV9GRP3",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYZBSNBV9GRP3:1:review_remove_blocked_tag:lighting and color",
+        "LYZBSNBV9GRP3:2:replace_with_canonical:cinema"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXF1UV60",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXF1UV60:1:replace_with_canonical:environments",
+        "LO25ILXF1UV60:2:replace_with_canonical:fantasy art"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7YRYBG",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7YRYBG:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7YRYBG:2:replace_with_canonical:fantasy art"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "MI30PP7OVKHZ5",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "MI30PP7OVKHZ5:1:replace_with_canonical:videogame"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7PJ4AY",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7PJ4AY:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7HRF50",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7HRF50:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS74SU9M",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS74SU9M:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7T4YWP",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7T4YWP:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7ILAS0",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7ILAS0:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7DGGOQ",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7DGGOQ:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7IYTOI",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7IYTOI:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS74G7MK",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS74G7MK:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7OC81F",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7OC81F:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7HTC98",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7HTC98:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS75BNR7",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS75BNR7:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7309Q2",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7309Q2:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7UMH11",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7UMH11:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25CH0SRSG3Z",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25CH0SRSG3Z:1:replace_with_canonical:video game graphic design"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7W2D3G",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7W2D3G:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS79S3KD",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS79S3KD:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7TEKNL",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7TEKNL:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7HQE2X",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7HQE2X:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7X0PGM",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7X0PGM:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7YT8JK",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7YT8JK:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7Z57JD",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7Z57JD:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7SKJZM",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7SKJZM:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7UPGMN",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7UPGMN:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7TUNW8",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7TUNW8:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS75W7PN",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS75W7PN:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7C6BTA",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7C6BTA:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS73CY6W",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS73CY6W:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7CQJ73",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7CQJ73:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7PWH23",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7PWH23:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7YL886",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7YL886:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS71VBVX",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS71VBVX:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS8ZP3IN",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS8ZP3IN:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO254IS17OZGL",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO254IS17OZGL:1:replace_with_canonical:interiors"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXF4POK7",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXF4POK7:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXF94KPI",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXF94KPI:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7E8468",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7E8468:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXFP72WO",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXFP72WO:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25CH0S7EVLQ",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25CH0S7EVLQ:1:replace_with_canonical:video game graphic design"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25CH0S5R60P",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25CH0S5R60P:1:replace_with_canonical:video game graphic design"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7162NS",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7162NS:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7SKCN8",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7SKCN8:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO25ILXFQ06PF",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO25ILXFQ06PF:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7R3ES1",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7R3ES1:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7UF77O",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7UF77O:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7Y49BR",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7Y49BR:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS704JE9",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS704JE9:1:review_compound_or_prefixed_tag:creature/clothing"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO256OPOXWASU",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO256OPOXWASU:1:replace_with_canonical:video game graphic design"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24RLS7AWQ5D",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24RLS7AWQ5D:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LO24RLS7AWQ5D:2:replace_with_canonical:interiors"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "MFJ52UXLORJCP",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "MFJ52UXLORJCP:1:review_remove_generic_tag:artwork",
+        "MFJ52UXLORJCP:2:replace_with_canonical:even",
+        "MFJ52UXLORJCP:3:replace_with_canonical:dark",
+        "MFJ52UXLORJCP:4:review_remove_blocked_tag:light",
+        "MFJ52UXLORJCP:5:replace_with_canonical:shapes",
+        "MFJ52UXLORJCP:6:replace_with_canonical:figures",
+        "MFJ52UXLORJCP:7:review_remove_blocked_tag:image"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQYN4ZVO35PV",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQYN4ZVO35PV:1:review_remove_blocked_tag:color",
+        "LYQYN4ZVO35PV:2:replace_with_canonical:outdoors",
+        "LYQYN4ZVO35PV:3:replace_with_canonical:person",
+        "LYQYN4ZVO35PV:4:replace_with_canonical:dark",
+        "LYQYN4ZVO35PV:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYLDGA14X0U9U",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYLDGA14X0U9U:1:review_remove_generic_tag:artwork",
+        "LYLDGA14X0U9U:2:replace_with_canonical:even",
+        "LYLDGA14X0U9U:3:replace_with_canonical:dark",
+        "LYLDGA14X0U9U:4:review_remove_blocked_tag:light",
+        "LYLDGA14X0U9U:5:replace_with_canonical:leaves"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LVGJYUPK6SA9O",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LVGJYUPK6SA9O:1:replace_with_canonical:environments",
+        "LVGJYUPK6SA9O:2:replace_with_canonical:dark",
+        "LVGJYUPK6SA9O:3:replace_with_canonical:dramatic",
+        "LVGJYUPK6SA9O:4:review_remove_blocked_tag:art",
+        "LVGJYUPK6SA9O:5:replace_with_canonical:bright",
+        "LVGJYUPK6SA9O:6:review_remove_blocked_tag:light",
+        "LVGJYUPK6SA9O:7:replace_with_canonical:figure",
+        "LVGJYUPK6SA9O:8:replace_with_canonical:clouds",
+        "LVGJYUPK6SA9O:9:replace_with_canonical:walls"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQY00DFCVE7E",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQY00DFCVE7E:1:review_remove_blocked_tag:color",
+        "LYQY00DFCVE7E:2:replace_with_canonical:diffused",
+        "LYQY00DFCVE7E:3:replace_with_canonical:dark",
+        "LYQY00DFCVE7E:4:review_remove_blocked_tag:light",
+        "LYQY00DFCVE7E:5:replace_with_canonical:figures",
+        "LYQY00DFCVE7E:6:replace_with_canonical:shapes"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQY00DFW3WQ1",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQY00DFW3WQ1:1:review_remove_blocked_tag:color",
+        "LYQY00DFW3WQ1:2:replace_with_canonical:diffused",
+        "LYQY00DFW3WQ1:3:replace_with_canonical:figure",
+        "LYQY00DFW3WQ1:4:replace_with_canonical:hair",
+        "LYQY00DFW3WQ1:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYLDY24SSPLLI",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYLDY24SSPLLI:1:review_remove_generic_tag:artwork",
+        "LYLDY24SSPLLI:2:review_remove_blocked_tag:art",
+        "LYLDY24SSPLLI:3:replace_with_canonical:leaves",
+        "LYLDY24SSPLLI:4:replace_with_canonical:dark green",
+        "LYLDY24SSPLLI:5:replace_with_canonical:light brown"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO26QEE4PXJEO",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO26QEE4PXJEO:1:replace_blocked_with_canonical:textural",
+        "LO26QEE4PXJEO:2:replace_with_canonical:dark",
+        "LO26QEE4PXJEO:3:review_remove_blocked_tag:light",
+        "LO26QEE4PXJEO:4:replace_with_canonical:shapes"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO26QEE55E78U",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO26QEE55E78U:1:replace_blocked_with_canonical:textural",
+        "LO26QEE55E78U:2:replace_with_canonical:gray",
+        "LO26QEE55E78U:3:replace_with_canonical:dark",
+        "LO26QEE55E78U:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LVGLDN8Q3N3MJ",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LVGLDN8Q3N3MJ:1:replace_blocked_with_canonical:textural",
+        "LVGLDN8Q3N3MJ:2:review_remove_blocked_tag:lighting and color",
+        "LVGLDN8Q3N3MJ:3:replace_with_canonical:dark gray",
+        "LVGLDN8Q3N3MJ:4:replace_with_canonical:shapes",
+        "LVGLDN8Q3N3MJ:5:replace_with_canonical:wings",
+        "LVGLDN8Q3N3MJ:6:replace_with_canonical:structures"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQY00DFERXXY",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQY00DFERXXY:1:review_remove_blocked_tag:color",
+        "LYQY00DFERXXY:2:replace_with_canonical:figures",
+        "LYQY00DFERXXY:3:review_remove_blocked_tag:light",
+        "LYQY00DFERXXY:4:replace_with_canonical:bright",
+        "LYQY00DFERXXY:5:replace_with_canonical:dark",
+        "LYQY00DFERXXY:6:replace_with_canonical:golden"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQY00DFW7K1B",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQY00DFW7K1B:1:review_remove_blocked_tag:color",
+        "LYQY00DFW7K1B:2:replace_with_canonical:diffused",
+        "LYQY00DFW7K1B:3:review_remove_blocked_tag:light",
+        "LYQY00DFW7K1B:4:replace_with_canonical:dark",
+        "LYQY00DFW7K1B:5:replace_with_canonical:shapes",
+        "LYQY00DFW7K1B:6:replace_with_canonical:surface"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO2401K946A0L",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO2401K946A0L:1:replace_blocked_with_canonical:textural",
+        "LO2401K946A0L:2:review_remove_generic_tag:artwork",
+        "LO2401K946A0L:3:replace_with_canonical:diffused",
+        "LO2401K946A0L:4:replace_with_canonical:figures",
+        "LO2401K946A0L:5:replace_with_canonical:shapes",
+        "LO2401K946A0L:6:replace_with_canonical:lines"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO2401K9TV0GS",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO2401K9TV0GS:1:replace_blocked_with_canonical:textural",
+        "LO2401K9TV0GS:2:review_remove_generic_tag:artwork",
+        "LO2401K9TV0GS:3:replace_with_canonical:gray",
+        "LO2401K9TV0GS:4:replace_with_canonical:lines",
+        "LO2401K9TV0GS:5:replace_with_canonical:surface"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24N121UH86I",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24N121UH86I:1:review_remove_blocked_tag:lighting and color",
+        "LO24N121UH86I:2:replace_with_canonical:set design",
+        "LO24N121UH86I:3:replace_with_canonical:street",
+        "LO24N121UH86I:4:review_remove_blocked_tag:cool"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24LIYACFQ79",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24LIYACFQ79:1:replace_with_canonical:cinema",
+        "LO24LIYACFQ79:2:replace_with_canonical:dim",
+        "LO24LIYACFQ79:3:replace_with_canonical:dark",
+        "LO24LIYACFQ79:4:review_remove_blocked_tag:light",
+        "LO24LIYACFQ79:5:review_remove_blocked_tag:cool",
+        "LO24LIYACFQ79:6:replace_with_canonical:mountains",
+        "LO24LIYACFQ79:7:replace_with_canonical:mist",
+        "LO24LIYACFQ79:8:replace_with_canonical:fog"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO2401K9EALUS",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO2401K9EALUS:1:review_remove_blocked_tag:lighting and color",
+        "LO2401K9EALUS:2:replace_blocked_with_canonical:textural",
+        "LO2401K9EALUS:3:replace_with_canonical:metallic",
+        "LO2401K9EALUS:4:replace_with_canonical:artificial",
+        "LO2401K9EALUS:5:replace_with_canonical:patterns",
+        "LO2401K9EALUS:6:review_compound_or_prefixed_tag:bunker:abstract pack",
+        "LO2401K9EALUS:7:review_compound_or_prefixed_tag:bunker:downloaded:abstract pack"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYLDGA14KS6EK",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYLDGA14KS6EK:1:replace_with_canonical:even",
+        "LYLDGA14KS6EK:2:review_remove_generic_tag:artwork",
+        "LYLDGA14KS6EK:3:replace_with_canonical:gold",
+        "LYLDGA14KS6EK:4:replace_with_canonical:dark",
+        "LYLDGA14KS6EK:5:review_remove_blocked_tag:light",
+        "LYLDGA14KS6EK:6:replace_with_canonical:flowers",
+        "LYLDGA14KS6EK:7:replace_with_canonical:leaves"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO26RS2J5CFFY",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO26RS2J5CFFY:1:replace_blocked_with_canonical:textural",
+        "LO26RS2J5CFFY:2:replace_with_canonical:light gray",
+        "LO26RS2J5CFFY:3:replace_with_canonical:dark gray",
+        "LO26RS2J5CFFY:4:replace_with_canonical:surface",
+        "LO26RS2J5CFFY:5:replace_with_canonical:leaves",
+        "LO26RS2J5CFFY:6:review_remove_blocked_tag:design"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQYN4ZVKI6ET",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQYN4ZVKI6ET:1:review_remove_blocked_tag:color",
+        "LYQYN4ZVKI6ET:2:replace_with_canonical:dim",
+        "LYQYN4ZVKI6ET:3:replace_with_canonical:dark",
+        "LYQYN4ZVKI6ET:4:review_remove_blocked_tag:light",
+        "LYQYN4ZVKI6ET:5:replace_with_canonical:shadows"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LX2N7E00FGGEU",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LX2N7E00FGGEU:1:review_remove_blocked_tag:lighting and color",
+        "LX2N7E00FGGEU:2:replace_blocked_with_canonical:textural",
+        "LX2N7E00FGGEU:3:replace_with_canonical:gray",
+        "LX2N7E00FGGEU:4:replace_with_canonical:building",
+        "LX2N7E00FGGEU:5:replace_with_canonical:trees"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO252WHH7MH9E",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO252WHH7MH9E:1:replace_with_canonical:dark",
+        "LO252WHH7MH9E:2:replace_with_canonical:dramatic",
+        "LO252WHH7MH9E:3:review_remove_blocked_tag:light",
+        "LO252WHH7MH9E:4:replace_with_canonical:platforms",
+        "LO252WHH7MH9E:5:replace_with_canonical:windows"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYLDGA14A8AME",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYLDGA14A8AME:1:review_remove_generic_tag:artwork",
+        "LYLDGA14A8AME:2:replace_with_canonical:diffused",
+        "LYLDGA14A8AME:3:review_remove_blocked_tag:light",
+        "LYLDGA14A8AME:4:replace_with_canonical:flowers"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO273IB3VKDZN",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO273IB3VKDZN:1:replace_with_canonical:bright",
+        "LO273IB3VKDZN:2:review_remove_blocked_tag:light",
+        "LO273IB3VKDZN:3:review_remove_blocked_tag:cool"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO257X8RDT6JL",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO257X8RDT6JL:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8RDT6JL:2:replace_with_canonical:dimly lit",
+        "LO257X8RDT6JL:3:review_remove_blocked_tag:light",
+        "LO257X8RDT6JL:4:replace_with_canonical:dark",
+        "LO257X8RDT6JL:5:replace_with_canonical:eyes",
+        "LO257X8RDT6JL:6:replace_with_canonical:surface"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYGYGYN8XN9E5",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYGYGYN8XN9E5:1:replace_with_canonical:flowers",
+        "LYGYGYN8XN9E5:2:replace_with_canonical:leaves",
+        "LYGYGYN8XN9E5:3:review_remove_blocked_tag:light",
+        "LYGYGYN8XN9E5:4:replace_with_canonical:ornament",
+        "LYGYGYN8XN9E5:5:replace_with_canonical:gold",
+        "LYGYGYN8XN9E5:6:replace_with_canonical:dark"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LZOOROF0J0271",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LZOOROF0J0271:1:replace_blocked_with_canonical:textural",
+        "LZOOROF0J0271:2:replace_with_canonical:even",
+        "LZOOROF0J0271:3:replace_with_canonical:beige",
+        "LZOOROF0J0271:4:replace_with_canonical:dark",
+        "LZOOROF0J0271:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO257X8QYCZ6B",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO257X8QYCZ6B:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8QYCZ6B:2:replace_with_canonical:dark",
+        "LO257X8QYCZ6B:3:replace_with_canonical:brightly lit",
+        "LO257X8QYCZ6B:4:review_remove_blocked_tag:light",
+        "LO257X8QYCZ6B:5:replace_with_canonical:figures"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYGYGYN8Z8U2R",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYGYGYN8Z8U2R:1:replace_with_canonical:flowers",
+        "LYGYGYN8Z8U2R:2:replace_with_canonical:leaves",
+        "LYGYGYN8Z8U2R:3:replace_with_canonical:light green",
+        "LYGYGYN8Z8U2R:4:replace_with_canonical:dark gray",
+        "LYGYGYN8Z8U2R:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYFXZLVS7E0DQ",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYFXZLVS7E0DQ:1:replace_with_canonical:textures",
+        "LYFXZLVS7E0DQ:2:replace_with_canonical:beige",
+        "LYFXZLVS7E0DQ:3:review_remove_blocked_tag:light",
+        "LYFXZLVS7E0DQ:4:replace_with_canonical:dark",
+        "LYFXZLVS7E0DQ:5:replace_with_canonical:surface"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO273IB3WT1AP",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO273IB3WT1AP:1:review_remove_blocked_tag:cool",
+        "LO273IB3WT1AP:2:replace_with_canonical:digital",
+        "LO273IB3WT1AP:3:replace_with_canonical:figures",
+        "LO273IB3WT1AP:4:replace_with_canonical:dark",
+        "LO273IB3WT1AP:5:replace_with_canonical:metallic"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO273IB3YWWU7",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO273IB3YWWU7:1:replace_with_canonical:dim",
+        "LO273IB3YWWU7:2:review_remove_generic_tag:artwork",
+        "LO273IB3YWWU7:3:replace_with_canonical:dark",
+        "LO273IB3YWWU7:4:replace_with_canonical:water",
+        "LO273IB3YWWU7:5:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO282XEQP7DIR",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO282XEQP7DIR:1:review_remove_blocked_tag:lighting and color",
+        "LO282XEQP7DIR:2:replace_with_canonical:bright",
+        "LO282XEQP7DIR:3:replace_with_canonical:dark",
+        "LO282XEQP7DIR:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO281YATB2DK2",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO281YATB2DK2:1:review_remove_blocked_tag:lighting and color",
+        "LO281YATB2DK2:2:replace_with_canonical:magenta",
+        "LO281YATB2DK2:3:replace_with_canonical:dark",
+        "LO281YATB2DK2:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQY00DFS8P0H",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQY00DFS8P0H:1:review_remove_blocked_tag:color",
+        "LYQY00DFS8P0H:2:replace_with_canonical:dark brown",
+        "LYQY00DFS8P0H:3:replace_with_canonical:light blue",
+        "LYQY00DFS8P0H:4:replace_with_canonical:person"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24N121WBKQS",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24N121WBKQS:1:review_remove_blocked_tag:lighting and color",
+        "LO24N121WBKQS:2:replace_with_canonical:set design",
+        "LO24N121WBKQS:3:replace_with_canonical:dark",
+        "LO24N121WBKQS:4:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO2401KAK1GH8",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO2401KAK1GH8:1:replace_blocked_with_canonical:textural",
+        "LO2401KAK1GH8:2:replace_with_canonical:dark",
+        "LO2401KAK1GH8:3:review_remove_blocked_tag:light",
+        "LO2401KAK1GH8:4:replace_with_canonical:patterns"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYQY00DFHHGSK",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYQY00DFHHGSK:1:review_remove_blocked_tag:color",
+        "LYQY00DFHHGSK:2:replace_with_canonical:dark",
+        "LYQY00DFHHGSK:3:replace_with_canonical:person"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO257X8RNLF4F",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO257X8RNLF4F:1:review_remove_blocked_tag:lighting and color",
+        "LO257X8RNLF4F:2:replace_with_canonical:abstract art"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24LIYAKVSZO",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24LIYAKVSZO:1:replace_with_canonical:cinema",
+        "LO24LIYAKVSZO:2:review_remove_blocked_tag:lighting and color",
+        "LO24LIYAKVSZO:3:replace_with_canonical:set design",
+        "LO24LIYAKVSZO:4:replace_with_canonical:film still",
+        "LO24LIYAKVSZO:5:replace_with_canonical:night",
+        "LO24LIYAKVSZO:6:replace_with_canonical:dark",
+        "LO24LIYAKVSZO:7:review_remove_blocked_tag:light",
+        "LO24LIYAKVSZO:8:replace_with_canonical:person"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO24N1214RF20",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO24N1214RF20:1:review_remove_blocked_tag:lighting and color",
+        "LO24N1214RF20:2:replace_with_canonical:set design",
+        "LO24N1214RF20:3:replace_with_canonical:film still",
+        "LO24N1214RF20:4:replace_with_canonical:dramatic",
+        "LO24N1214RF20:5:replace_with_canonical:figures",
+        "LO24N1214RF20:6:replace_with_canonical:dark",
+        "LO24N1214RF20:7:review_remove_blocked_tag:light"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LXL457SKJB569",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LXL457SKJB569:1:review_compound_or_prefixed_tag:creature/clothing",
+        "LXL457SKJB569:2:replace_blocked_with_canonical:textural",
+        "LXL457SKJB569:3:replace_with_canonical:film still",
+        "LXL457SKJB569:4:replace_with_canonical:dramatic",
+        "LXL457SKJB569:5:replace_with_canonical:reddish brown",
+        "LXL457SKJB569:6:replace_with_canonical:dark"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYFXYPW5LOT7B",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYFXYPW5LOT7B:1:replace_with_canonical:textures",
+        "LYFXYPW5LOT7B:2:replace_blocked_with_canonical:textural",
+        "LYFXYPW5LOT7B:3:replace_with_canonical:dark green",
+        "LYFXYPW5LOT7B:4:replace_with_canonical:even",
+        "LYFXYPW5LOT7B:5:replace_with_canonical:surface",
+        "LYFXYPW5LOT7B:6:review_remove_blocked_tag:color"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LYLDY24S8PDI1",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LYLDY24S8PDI1:1:review_remove_generic_tag:artwork",
+        "LYLDY24S8PDI1:2:replace_with_canonical:even",
+        "LYLDY24S8PDI1:3:replace_with_canonical:plants",
+        "LYLDY24S8PDI1:4:replace_with_canonical:flowers",
+        "LYLDY24S8PDI1:5:replace_with_canonical:leaves",
+        "LYLDY24S8PDI1:6:replace_with_canonical:dark green"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LWONN91C5B4H0",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LWONN91C5B4H0:1:replace_with_canonical:gray",
+        "LWONN91C5B4H0:2:replace_with_canonical:dark gray",
+        "LWONN91C5B4H0:3:replace_with_canonical:reddish brown",
+        "LWONN91C5B4H0:4:replace_with_canonical:colorful",
+        "LWONN91C5B4H0:5:review_remove_blocked_tag:image"
+      ],
+      "rejected_operation_ids": []
+    },
+    {
+      "eagle_id": "LO2401K98MPJ4",
+      "reason": "no approved cleanup operations; decisions still pending",
+      "pending_operation_ids": [
+        "LO2401K98MPJ4:1:replace_blocked_with_canonical:textural",
+        "LO2401K98MPJ4:2:replace_with_canonical:diffused",
+        "LO2401K98MPJ4:3:replace_with_canonical:dark",
+        "LO2401K98MPJ4:4:review_remove_blocked_tag:light",
+        "LO2401K98MPJ4:5:replace_with_canonical:surface"
+      ],
+      "rejected_operation_ids": []
+    }
+  ],
+  "summary": {
+    "planned_count": 0,
+    "skipped_count": 100,
+    "cleanup_add_tag_count": 0,
+    "cleanup_remove_tag_count": 0,
+    "approved_operation_count": 0,
+    "edited_operation_count": 0,
+    "rejected_operation_count": 0,
+    "pending_decision_count": 303
+  }
+}

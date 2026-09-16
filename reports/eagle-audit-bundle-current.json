@@ -1,0 +1,1024 @@
+{
+  "kind": "eagle_audit_bundle",
+  "generated_at": "2026-05-26T04:47:22.425Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "report_dir": "reports",
+  "safety_gates": [
+    {
+      "label": "Baseline audit",
+      "ready": true,
+      "blocked": false,
+      "unknown": false,
+      "detail": "Supabase mirror can be audited."
+    },
+    {
+      "label": "Proposal preparation",
+      "ready": true,
+      "blocked": false,
+      "unknown": false,
+      "detail": "Prompt/proposal artifacts can be prepared locally."
+    },
+    {
+      "label": "Live AI execution",
+      "ready": false,
+      "blocked": true,
+      "unknown": false,
+      "detail": "Blocked by missing OPENROUTER_API_KEY."
+    },
+    {
+      "label": "Reviewed Eagle apply",
+      "ready": true,
+      "blocked": false,
+      "unknown": false,
+      "detail": "Available only with reviewed proposals, explicit paths, resolved drift, and --apply."
+    },
+    {
+      "label": "Supabase workflow publish",
+      "ready": false,
+      "blocked": true,
+      "unknown": false,
+      "detail": "Blocked by missing SUPABASE_DB_URL. Schema safety: ready (9/9 RLS tables, 2/2 security-invoker views)."
+    }
+  ],
+  "milestones": [
+    {
+      "id": "baseline_preserved",
+      "label": "Baseline preserved",
+      "status": "done",
+      "detail": "7973 rows captured."
+    },
+    {
+      "id": "metadata_audited",
+      "label": "Existing metadata audited",
+      "status": "done",
+      "detail": "Score 71/100; 996 untagged; 1165 missing descriptions."
+    },
+    {
+      "id": "taxonomy_reviewed",
+      "label": "Taxonomy candidates reviewed",
+      "status": "done",
+      "detail": "0 promote/map candidates; 2 blocked/vague; 1 split/prefixed."
+    },
+    {
+      "id": "drift_reviewed",
+      "label": "Eagle/Supabase drift reviewed",
+      "status": "done",
+      "detail": "0 pending drift decisions; 8 high risk."
+    },
+    {
+      "id": "proposal_loop",
+      "label": "Proposal/review/apply dry-run loop",
+      "status": "needs_work",
+      "detail": "12 proposal items; 0 ready; 0 dry-run apply items."
+    },
+    {
+      "id": "search_checked",
+      "label": "Search quality checked",
+      "status": "done",
+      "detail": "8/8 search checks pass; 0 warnings."
+    },
+    {
+      "id": "cleanup_reviewed",
+      "label": "Legacy cleanup reviewed",
+      "status": "needs_review",
+      "detail": "8 impact warnings; 1 blockers; 5 in-sheet review warnings across 2 broad-change groups; 59/59 sample images; suggested preview yes."
+    }
+  ],
+  "write_guard_checks": [
+    {
+      "id": "proposal-apply-dry-run",
+      "path": "proposal apply",
+      "status": "missing",
+      "evidence": "No current proposal apply plan proves dry-run/no-write state.",
+      "required_gate": "Real writes still require explicit --apply and an explicit reviewed proposal path.",
+      "blockers": [],
+      "next_step": "Create a dry-run apply plan from the reviewed proposal run."
+    },
+    {
+      "id": "proposal-real-apply",
+      "path": "proposal apply --apply",
+      "status": "blocked",
+      "evidence": "Reviewed proposal quality or apply plan is missing; 12 proposal items still need human review; Latest proposal apply plan is not proven dry-run/no-write",
+      "required_gate": "Ready Eagle Web API, explicit reviewed proposal path, resolved drift, reviewed safe tags, and --apply.",
+      "blockers": [
+        "Reviewed proposal quality or apply plan is missing",
+        "12 proposal items still need human review",
+        "Latest proposal apply plan is not proven dry-run/no-write"
+      ],
+      "next_step": "Resolve blockers before attempting real proposal apply."
+    },
+    {
+      "id": "cleanup-apply-dry-run",
+      "path": "cleanup apply",
+      "status": "verified",
+      "evidence": "100 planned cleanup item(s); suggested preview yes; dry_run=true; writes_to_eagle=false; writes_to_supabase=false.",
+      "required_gate": "Real cleanup writes require a human-reviewed cleanup plan, resolved drift, and --apply.",
+      "blockers": [],
+      "next_step": ""
+    },
+    {
+      "id": "cleanup-real-apply",
+      "path": "cleanup apply --apply",
+      "status": "blocked",
+      "evidence": "Cleanup plan/apply/impact artifact is suggested-preview only; 134 grouped cleanup operations still need review; 1 cleanup impact blockers remain",
+      "required_gate": "Ready Eagle Web API, non-preview cleanup plan, no pending cleanup/drift decisions, reviewed broad changes, and --apply.",
+      "blockers": [
+        "Cleanup plan/apply/impact artifact is suggested-preview only",
+        "134 grouped cleanup operations still need review",
+        "1 cleanup impact blockers remain"
+      ],
+      "next_step": "Review cleanup warnings/groups and regenerate a human-reviewed cleanup plan before real cleanup apply."
+    },
+    {
+      "id": "supabase-publish",
+      "path": "publish --write",
+      "status": "blocked",
+      "evidence": "Missing SUPABASE_DB_URL",
+      "required_gate": "Workflow migration applied, schema safety passing, service-role/server credentials only, and --write.",
+      "blockers": [
+        "Missing SUPABASE_DB_URL"
+      ],
+      "next_step": "Apply the workflow schema after configuring the database URL."
+    }
+  ],
+  "trust_checklist": [
+    {
+      "id": "baseline-preserved",
+      "requirement": "Preserve the current Supabase/Eagle metadata baseline before enrichment.",
+      "status": "done",
+      "evidence": "7973 baseline rows and 7973 active audited items.",
+      "next_step": ""
+    },
+    {
+      "id": "tags-audited",
+      "requirement": "Audit existing Eagle-visible tags instead of wiping them.",
+      "status": "done",
+      "evidence": "9755 unique tag entries; 57693 assignments in review/normalization queues; no writes.",
+      "next_step": ""
+    },
+    {
+      "id": "descriptions-audited",
+      "requirement": "Audit existing descriptions and preserve usable annotations.",
+      "status": "done",
+      "evidence": "6650 usable, 1165 missing, 1323 weak; no writes.",
+      "next_step": ""
+    },
+    {
+      "id": "taxonomy-controlled",
+      "requirement": "Keep AI metadata faceted and taxonomy-controlled before Eagle-visible tags are applied.",
+      "status": "done",
+      "evidence": "0 promote/map candidates; 2 blocked/vague; 1 split/prefixed.",
+      "next_step": ""
+    },
+    {
+      "id": "drift-reviewed",
+      "requirement": "Resolve Eagle/Supabase drift before mirror refresh, model execution, or real apply.",
+      "status": "done",
+      "evidence": "0 pending drift decisions; 8 high risk; no writes.",
+      "next_step": ""
+    },
+    {
+      "id": "prepared-ai-audited",
+      "requirement": "Prepare OpenRouter/Gemini enrichment as audited proposals before any model call.",
+      "status": "done",
+      "evidence": "12 prepared items; manifest has 12 prompts and 12/12 images; execution plan is no-call/no-write.",
+      "next_step": ""
+    },
+    {
+      "id": "live-ai-gated",
+      "requirement": "Use current image-capable OpenRouter model execution only when credentials are present.",
+      "status": "blocked",
+      "evidence": "Blocked by missing OPENROUTER_API_KEY.",
+      "next_step": "Set OPENROUTER_API_KEY before running propose --execute."
+    },
+    {
+      "id": "reviewed-apply-only",
+      "requirement": "Apply only reviewed safe tags, and keep Eagle writes dry-run by default.",
+      "status": "missing",
+      "evidence": "Reviewed proposal quality or dry-run apply plan is missing.",
+      "next_step": "Review/edit the latest packet before any real apply."
+    },
+    {
+      "id": "search-checked",
+      "requirement": "Keep the library searchable from baseline tags plus reviewed proposal metadata.",
+      "status": "done",
+      "evidence": "7973 search documents; 19 enriched; 8/8 search checks pass.",
+      "next_step": ""
+    },
+    {
+      "id": "supabase-schema-safety",
+      "requirement": "Keep the Supabase workflow schema safe before apply/publish.",
+      "status": "done",
+      "evidence": "9/9 public tables have RLS; 2/2 views use security_invoker; 0 security definer blocks; migration matches generated schema yes.",
+      "next_step": ""
+    },
+    {
+      "id": "supabase-publish-gated",
+      "requirement": "Store durable workflow history in Supabase only after the workflow schema is ready.",
+      "status": "blocked",
+      "evidence": "Blocked by missing SUPABASE_DB_URL. Schema safety passes.",
+      "next_step": "Apply the workflow schema after configuring the database URL."
+    }
+  ],
+  "review_focus": [
+    {
+      "id": "review-suggested-cleanup",
+      "label": "Review cleanup impact and image-backed cleanup sheet before any real apply",
+      "ready": true,
+      "blocked_by": [],
+      "command": "open reports/eagle-cleanup-impact-suggested-preview.md reports/eagle-cleanup-review-groups-current.md",
+      "reason": "Impact report has 8 warnings, including 1 blocker warnings for preview-only state. Also inspect the image-backed grouped review sheet with 59/59 sample images and 5 in-sheet review warnings across 2 broad-change groups, edit reports/eagle-cleanup-review-groups-current.json, then validate with cleanup-plan --approve-low-risk --edits reports/eagle-cleanup-review-groups-current.json."
+    },
+    {
+      "id": "human-review",
+      "label": "Review and feed back curated edits",
+      "ready": true,
+      "blocked_by": [],
+      "command": "node bin/eagle-kit.js review --proposals reports/eagle-ai-proposal-run-description-gaps-executed.json --edits reports/eagle-review-packet-description-gaps-executed.json",
+      "reason": "Apply only reads curated safe_auto_tags from reviewed proposals."
+    },
+    {
+      "id": "schema-apply",
+      "label": "Apply the Supabase workflow schema",
+      "ready": false,
+      "blocked_by": [
+        "Missing SUPABASE_DB_URL"
+      ],
+      "command": "node bin/eagle-kit.js schema-apply --apply",
+      "reason": "Workflow tables/views are required before publish --write can store audits, proposals, and apply logs."
+    }
+  ],
+  "key_metrics": {
+    "active_items": 7973,
+    "average_score": 71,
+    "untagged_items": 996,
+    "missing_description_items": 1165,
+    "missing_core_facets": 7972,
+    "tag_inventory_unique_tags": 9755,
+    "tag_inventory_review_entries": 9565,
+    "tag_inventory_review_assignments": 57693,
+    "description_missing_items": 1165,
+    "description_weak_items": 1323,
+    "description_usable_items": 6650,
+    "enrichment_batch_count": 7,
+    "enrichment_proposal_batch_count": 6,
+    "proposal_execution_ready": false,
+    "proposal_execution_blockers": 1,
+    "search_documents": 7973,
+    "search_enriched_items": 19,
+    "search_review_tagged_items": 2,
+    "search_eval_pass_count": 8,
+    "search_eval_warning_count": 0,
+    "cleanup_impact_warnings": 8,
+    "cleanup_impact_blockers": 1,
+    "cleanup_review_warnings": 5,
+    "cleanup_review_broad_change_groups": 2,
+    "write_guard_blocker_count": 7,
+    "write_guard_blocked_paths": 3,
+    "artifact_provenance_warning_count": 0,
+    "artifact_provenance_blocker_count": 0
+  },
+  "artifact_map": {
+    "snapshot": {
+      "path": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:15.942Z",
+        "source": "supabase:eagle_items",
+        "row_count": 7973,
+        "active_rows": 7973
+      }
+    },
+    "audit": {
+      "path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:16.029Z",
+        "taxonomy_version": "0.3.4",
+        "active_items": 7973,
+        "average_score": 71,
+        "tagged_items": 6977,
+        "untagged_items": 996,
+        "missing_description_items": 1165,
+        "missing_core_facets": 7972,
+        "top_missing_facets": [
+          {
+            "facet": "composition",
+            "count": 7716
+          },
+          {
+            "facet": "subject",
+            "count": 6099
+          },
+          {
+            "facet": "domain",
+            "count": 5571
+          },
+          {
+            "facet": "style",
+            "count": 5501
+          },
+          {
+            "facet": "lighting",
+            "count": 3916
+          }
+        ],
+        "top_issues": [
+          {
+            "issue": "missing_core_facets",
+            "count": 7972
+          },
+          {
+            "issue": "unmapped_tags",
+            "count": 6893
+          },
+          {
+            "issue": "normalization_candidates",
+            "count": 6458
+          },
+          {
+            "issue": "missing_description",
+            "count": 1165
+          },
+          {
+            "issue": "untagged",
+            "count": 996
+          },
+          {
+            "issue": "blocked_or_vague_tags",
+            "count": 678
+          }
+        ]
+      }
+    },
+    "drift": {
+      "path": "reports/eagle-sync-diff-api-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:20.272Z",
+        "active_only": true,
+        "added_count": 0,
+        "removed_count": 8,
+        "changed_count": 1,
+        "unchanged_count": 7964
+      }
+    },
+    "drift_review": {
+      "path": "reports/eagle-drift-review-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T01:15:31.830Z",
+        "source_diff_path": "reports/eagle-sync-diff-api-current.json",
+        "review_item_count": 9,
+        "pending_decision_count": 0,
+        "high_risk_count": 8,
+        "safe_suggestion_count": 0,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false
+      }
+    },
+    "taxonomy_suggestions": {
+      "path": "reports/eagle-taxonomy-candidates-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-25T10:47:25.555Z",
+        "taxonomy_version": "0.3.4",
+        "normalization": 50,
+        "blocked_or_vague": 2,
+        "split_or_prefixed": 1,
+        "promote_or_map": 0,
+        "review_or_ignore": 4
+      }
+    },
+    "tag_inventory": {
+      "path": "reports/eagle-tag-inventory-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:49.187Z",
+        "source_audit_path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+        "taxonomy_version": "0.3.4",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "unique_tag_count": 9755,
+        "total_tag_assignments": 93809,
+        "review_queue_unique_count": 9565,
+        "review_queue_assignment_count": 57693,
+        "untagged_items": 996
+      }
+    },
+    "description_audit": {
+      "path": "reports/eagle-description-audit-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:49.339Z",
+        "source_snapshot_path": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json",
+        "source_audit_path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "active_items": 7973,
+        "with_description_count": 6808,
+        "missing_description_count": 1165,
+        "weak_description_count": 1323,
+        "usable_description_count": 6650
+      }
+    },
+    "enrichment_plan": {
+      "path": "reports/eagle-enrichment-plan-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:59.312Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "batch_count": 7,
+        "proposal_batch_count": 6,
+        "missing_description_count": 1165,
+        "weak_description_count": 1323,
+        "search_eval_warning_count": 0,
+        "top_proposal_batch": {
+          "id": "description-gaps",
+          "label": "Generate missing visual descriptions",
+          "rank": 1,
+          "item_count": 50,
+          "prepare_command": "node bin/eagle-kit.js propose --ids MPGJ1R1KTQXC0,MMAJI5HSB6X10,MMAJI5HQ3ELJG,MI30PG4J83F8P,MI30PHQ9RW6NB,MLH8DCEHEAID4,MI30PI2566OKC,MM7OQH878DOLO,MLH8DBQM2UVHC,MI30PMM2PAJOX,MI30PGG5BM7PV,MI30PLM35LI7P --include-images --limit 12 --out reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+          "manifest_command": "node bin/eagle-kit.js proposal-manifest --proposals reports/eagle-ai-proposal-run-description-gaps-prepared.json"
+        }
+      }
+    },
+    "cleanup_plan": {
+      "path": "reports/eagle-cleanup-plan-suggested-preview.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:28.414Z",
+        "taxonomy_version": "0.3.4",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "suggested_review_only": true,
+        "review_required": true,
+        "candidate_item_count": 6542,
+        "item_count": 100,
+        "operation_count": 303,
+        "add_tag_count": 317,
+        "remove_tag_count": 303,
+        "low_risk_operation_count": 169,
+        "manual_review_operation_count": 134,
+        "destructive_review_count": 134,
+        "approved_operation_count": 254,
+        "edited_operation_count": 49,
+        "rejected_operation_count": 0,
+        "pending_decision_count": 0
+      }
+    },
+    "cleanup_review": {
+      "path": "reports/eagle-cleanup-review-groups-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:15.287Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "group_count": 12,
+        "pending_operation_count": 134,
+        "destructive_review_count": 134,
+        "review_warning_count": 5,
+        "broad_change_group_count": 2,
+        "sample_count": 59,
+        "sample_image_count": 59
+      }
+    },
+    "cleanup_impact": {
+      "path": "reports/eagle-cleanup-impact-suggested-preview.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:38.320Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "suggested_review_only": true,
+        "planned_count": 100,
+        "net_tag_change": 7,
+        "warnings_count": 8,
+        "blocker_count": 1,
+        "review_warning_count": 7
+      }
+    },
+    "cleanup_apply": {
+      "path": "reports/eagle-cleanup-apply-plan-suggested-preview.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:31:34.424Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "suggested_review_only": true,
+        "planned_count": 100,
+        "skipped_count": 0,
+        "applied_count": 0
+      }
+    },
+    "proposal": {
+      "path": "reports/eagle-ai-proposal-run-description-gaps-executed.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:21:14.629Z",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "status": "completed",
+        "item_count": 12,
+        "executed_count": 12,
+        "prepared_count": 0,
+        "status_counts": {
+          "pending": 12
+        },
+        "safe_tag_count": 30,
+        "review_tag_count": 110,
+        "blocked_tag_count": 0,
+        "selection": {
+          "limit": 12,
+          "issue": null,
+          "missing_facets": [],
+          "ids": [
+            "MPGJ1R1KTQXC0",
+            "MMAJI5HSB6X10",
+            "MMAJI5HQ3ELJG",
+            "MI30PG4J83F8P",
+            "MI30PHQ9RW6NB",
+            "MLH8DCEHEAID4",
+            "MI30PI2566OKC",
+            "MM7OQH878DOLO",
+            "MLH8DBQM2UVHC",
+            "MI30PMM2PAJOX",
+            "MI30PGG5BM7PV",
+            "MI30PLM35LI7P"
+          ]
+        }
+      }
+    },
+    "prepared_proposal": {
+      "path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:21:14.629Z",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "status": "prepared",
+        "item_count": 12,
+        "executed_count": 0,
+        "prepared_count": 12,
+        "status_counts": {
+          "prepared": 12
+        },
+        "safe_tag_count": 0,
+        "review_tag_count": 0,
+        "blocked_tag_count": 0,
+        "selection": {
+          "limit": 12,
+          "issue": null,
+          "missing_facets": [],
+          "ids": [
+            "MPGJ1R1KTQXC0",
+            "MMAJI5HSB6X10",
+            "MMAJI5HQ3ELJG",
+            "MI30PG4J83F8P",
+            "MI30PHQ9RW6NB",
+            "MLH8DCEHEAID4",
+            "MI30PI2566OKC",
+            "MM7OQH878DOLO",
+            "MLH8DBQM2UVHC",
+            "MI30PMM2PAJOX",
+            "MI30PGG5BM7PV",
+            "MI30PLM35LI7P"
+          ]
+        }
+      }
+    },
+    "proposal_manifest": {
+      "path": "reports/eagle-proposal-manifest-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:21:20.406Z",
+        "source_proposal_path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "run_status": "prepared",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "item_count": 12,
+        "prompt_count": 12,
+        "image_requested_count": 12,
+        "image_available_count": 12,
+        "image_missing_count": 0,
+        "model_calls_made": false
+      }
+    },
+    "proposal_execution_plan": {
+      "path": "reports/eagle-proposal-execution-plan-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T04:47:20.073Z",
+        "prepared_run_path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+        "manifest_path": "reports/eagle-proposal-manifest-current.json",
+        "output_path": "reports/eagle-ai-proposal-run-description-gaps-executed.json",
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "model_calls_made": false,
+        "ready": false,
+        "blocker_count": 1,
+        "blockers": [
+          {
+            "id": "missing_ai_key",
+            "message": "Missing OPENROUTER_API_KEY"
+          }
+        ],
+        "item_count": 12,
+        "manifest_valid": true,
+        "prepared_run_valid": true,
+        "pending_drift_decision_count": 0
+      }
+    },
+    "proposal_quality": {
+      "path": "reports/eagle-proposal-quality-description-gaps-executed.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T03:45:20.583Z",
+        "run_status": "completed",
+        "item_count": 12,
+        "ready_for_apply_count": 0,
+        "human_review_count": 12,
+        "error_item_count": 0,
+        "recommended_action_counts": {
+          "human_review": 12
+        }
+      }
+    },
+    "review_packet": {
+      "path": "reports/eagle-review-packet-description-gaps-executed.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T04:15:00.741Z",
+        "item_count": 12,
+        "edit_count": 12,
+        "issue_count": 12,
+        "status_counts": {
+          "pending": 12
+        }
+      }
+    },
+    "apply_plan": {
+      "path": "",
+      "present": false,
+      "read_error": null,
+      "summary": null
+    },
+    "search_index": {
+      "path": "reports/eagle-search-index-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:54.197Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "document_count": 7973,
+        "with_enriched_tags_count": 19,
+        "with_safe_tags_count": 19,
+        "with_review_tags_count": 2,
+        "with_descriptions_count": 6821,
+        "with_facets_count": 6718,
+        "unique_eagle_tag_count": 9755,
+        "unique_enriched_tag_count": 128
+      }
+    },
+    "search_eval": {
+      "path": "reports/eagle-search-eval-current.json",
+      "present": true,
+      "read_error": null,
+      "summary": {
+        "generated_at": "2026-05-26T01:27:59.170Z",
+        "dry_run": true,
+        "writes_to_eagle": false,
+        "writes_to_supabase": false,
+        "document_count": 7973,
+        "query_count": 8,
+        "pass_count": 8,
+        "observed_count": 0,
+        "low_recall_count": 0,
+        "zero_result_count": 0,
+        "warning_count": 0
+      }
+    }
+  },
+  "artifact_integrity": {
+    "snapshot": {
+      "path": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json",
+      "present": true,
+      "bytes": 29107337,
+      "mtime": "2026-05-25T10:47:16.139Z",
+      "sha256": "ac59c1db74a6f84464522a8fc1df9351ab47c583492d7c1898963eeb07c639c2",
+      "sha256_short": "ac59c1db74a6",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-25T10:47:15.942Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "audit": {
+      "path": "reports/eagle-metadata-audit-2026-05-25T10-47-09-176Z.json",
+      "present": true,
+      "bytes": 26844645,
+      "mtime": "2026-05-25T10:47:16.208Z",
+      "sha256": "d92a4455e803ccd9d88aac0fa5ea8e820be36439075960b32f90fdab3aa27069",
+      "sha256_short": "d92a4455e803",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-25T10:47:16.029Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "drift": {
+      "path": "reports/eagle-sync-diff-api-current.json",
+      "present": true,
+      "bytes": 5879,
+      "mtime": "2026-05-25T10:47:20.273Z",
+      "sha256": "f4818e9462b828cd3d416a4eb4986bd04cf2f0d2d75c74badff22735463a5b38",
+      "sha256_short": "f4818e9462b8",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-25T10:47:20.272Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "drift_review": {
+      "path": "reports/eagle-drift-review-current.json",
+      "present": true,
+      "bytes": 16428,
+      "mtime": "2026-05-25T01:15:31.831Z",
+      "sha256": "f1928771b0c438c66dafbe2ec4217aeab3a5209f3e733b7f8e950d08a24f4eb1",
+      "sha256_short": "f1928771b0c4",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-25T01:15:31.830Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "taxonomy_suggestions": {
+      "path": "reports/eagle-taxonomy-candidates-current.json",
+      "present": true,
+      "bytes": 66308,
+      "mtime": "2026-05-25T10:47:25.556Z",
+      "sha256": "59f3ed04019682de97e4875f3098663b4bbc806e18e597b07a9e739b30fb8415",
+      "sha256_short": "59f3ed040196",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-25T10:47:25.555Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "tag_inventory": {
+      "path": "reports/eagle-tag-inventory-current.json",
+      "present": true,
+      "bytes": 18305788,
+      "mtime": "2026-05-26T01:27:49.247Z",
+      "sha256": "ee4e51f5ac408aa11fac9833c79d80203a6ac52c701d0f393d2def5c6ddd8ea3",
+      "sha256_short": "ee4e51f5ac40",
+      "json_parse_ok": true,
+      "kind": "eagle_tag_inventory",
+      "generated_at": "2026-05-26T01:27:49.187Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "description_audit": {
+      "path": "reports/eagle-description-audit-current.json",
+      "present": true,
+      "bytes": 9589991,
+      "mtime": "2026-05-26T01:27:49.369Z",
+      "sha256": "59ef1b89ff4fe2bebd30bbe6d211667c22fbe58e716d2ecafa516b29421436da",
+      "sha256_short": "59ef1b89ff4f",
+      "json_parse_ok": true,
+      "kind": "eagle_description_audit",
+      "generated_at": "2026-05-26T01:27:49.339Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "enrichment_plan": {
+      "path": "reports/eagle-enrichment-plan-current.json",
+      "present": true,
+      "bytes": 57772,
+      "mtime": "2026-05-26T01:27:59.313Z",
+      "sha256": "dcb61b8da16476ab7e43018a819efffd044754dcbf3974658451f0556091a5aa",
+      "sha256_short": "dcb61b8da164",
+      "json_parse_ok": true,
+      "kind": "eagle_enrichment_plan",
+      "generated_at": "2026-05-26T01:27:59.312Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "cleanup_plan": {
+      "path": "reports/eagle-cleanup-plan-suggested-preview.json",
+      "present": true,
+      "bytes": 599382,
+      "mtime": "2026-05-26T01:31:28.418Z",
+      "sha256": "ca3e09b668eb8e5146a57a2cc7874b22ad3424a7ef3c7b51cf7a8cadb70533d5",
+      "sha256_short": "ca3e09b668eb",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-26T01:31:28.414Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "cleanup_review": {
+      "path": "reports/eagle-cleanup-review-groups-current.json",
+      "present": true,
+      "bytes": 97042,
+      "mtime": "2026-05-26T01:31:15.289Z",
+      "sha256": "15166e66d33614c8e637f6f99a463b1c4b2e1475a82926bae781a47f5c3ff3c1",
+      "sha256_short": "15166e66d336",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-26T01:31:15.287Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "cleanup_impact": {
+      "path": "reports/eagle-cleanup-impact-suggested-preview.json",
+      "present": true,
+      "bytes": 46519,
+      "mtime": "2026-05-26T01:31:38.321Z",
+      "sha256": "62e2c72bd1d763b327b1b0e07fcd37dfaff878966b07ed738361da11f22ee0bb",
+      "sha256_short": "62e2c72bd1d7",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-26T01:31:38.320Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "cleanup_apply": {
+      "path": "reports/eagle-cleanup-apply-plan-suggested-preview.json",
+      "present": true,
+      "bytes": 110178,
+      "mtime": "2026-05-26T01:31:34.426Z",
+      "sha256": "d164dea047ed8ca3866c48560dc8e022a9d53d5a9523414e6ca37471f1f8f961",
+      "sha256_short": "d164dea047ed",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-26T01:31:34.424Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "proposal": {
+      "path": "reports/eagle-ai-proposal-run-description-gaps-executed.json",
+      "present": true,
+      "bytes": 233966,
+      "mtime": "2026-05-26T03:28:38.992Z",
+      "sha256": "a72307d1d1cf0e3f1094d2b4d25d24c0f2932f05e204534b499a6670ece34669",
+      "sha256_short": "a72307d1d1cf",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-26T01:21:14.629Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "prepared_proposal": {
+      "path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+      "present": true,
+      "bytes": 155865,
+      "mtime": "2026-05-26T01:21:14.637Z",
+      "sha256": "65e0947fcd6b84fc494029723b03d5a2212a988c142940af75cf0e6170ae1900",
+      "sha256_short": "65e0947fcd6b",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-26T01:21:14.629Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "proposal_manifest": {
+      "path": "reports/eagle-proposal-manifest-current.json",
+      "present": true,
+      "bytes": 23705,
+      "mtime": "2026-05-26T01:21:20.407Z",
+      "sha256": "e8e0f4bd83a5424a55976253d42dad24724f845f7cc754438d1013a542fb53d9",
+      "sha256_short": "e8e0f4bd83a5",
+      "json_parse_ok": true,
+      "kind": "eagle_proposal_manifest",
+      "generated_at": "2026-05-26T01:21:20.406Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "proposal_execution_plan": {
+      "path": "reports/eagle-proposal-execution-plan-current.json",
+      "present": true,
+      "bytes": 3732,
+      "mtime": "2026-05-26T04:47:20.074Z",
+      "sha256": "5ac3f4bf11e300cd4af902f569cbdc3e46269c72c57ce5dd741000d975b1d918",
+      "sha256_short": "5ac3f4bf11e3",
+      "json_parse_ok": true,
+      "kind": "eagle_proposal_execution_plan",
+      "generated_at": "2026-05-26T04:47:20.073Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "proposal_quality": {
+      "path": "reports/eagle-proposal-quality-description-gaps-executed.json",
+      "present": true,
+      "bytes": 9621,
+      "mtime": "2026-05-26T03:45:20.584Z",
+      "sha256": "38fd5db0b3ef4b9a5b7b89213a9c83da14a66dce2051dcc2736384a8cb3196ed",
+      "sha256_short": "38fd5db0b3ef",
+      "json_parse_ok": true,
+      "kind": null,
+      "generated_at": "2026-05-26T03:45:20.583Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "review_packet": {
+      "path": "reports/eagle-review-packet-description-gaps-executed.json",
+      "present": true,
+      "bytes": 40339,
+      "mtime": "2026-05-26T04:15:00.742Z",
+      "sha256": "506514ad17cd31bff969a992048aad0c8e301a21d3b76705536a2dee41e32e86",
+      "sha256_short": "506514ad17cd",
+      "json_parse_ok": true,
+      "kind": "eagle_review_packet",
+      "generated_at": "2026-05-26T04:15:00.741Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "apply_plan": {
+      "path": "",
+      "present": false,
+      "read_error": null
+    },
+    "search_index": {
+      "path": "reports/eagle-search-index-current.json",
+      "present": true,
+      "bytes": 20365770,
+      "mtime": "2026-05-26T01:27:54.282Z",
+      "sha256": "a5741c2b14e58da0dd3b539060f43ae692446ac523a7bd0863c3dda43b239003",
+      "sha256_short": "a5741c2b14e5",
+      "json_parse_ok": true,
+      "kind": "eagle_search_index",
+      "generated_at": "2026-05-26T01:27:54.197Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    },
+    "search_eval": {
+      "path": "reports/eagle-search-eval-current.json",
+      "present": true,
+      "bytes": 79240,
+      "mtime": "2026-05-26T01:27:59.287Z",
+      "sha256": "5169a6bc9597892da6b6acde2dccf36bfeefa07f20be8c91d5ab53036ae7e0f2",
+      "sha256_short": "5169a6bc9597",
+      "json_parse_ok": true,
+      "kind": "eagle_search_evaluation",
+      "generated_at": "2026-05-26T01:27:59.170Z",
+      "dry_run": true,
+      "writes_to_eagle": false,
+      "writes_to_supabase": false
+    }
+  },
+  "artifact_provenance_warnings": [],
+  "source_status_generated_at": "2026-05-26T04:47:22.237Z"
+}

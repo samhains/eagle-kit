@@ -1,0 +1,456 @@
+{
+  "generated_at": "2026-05-25T01:15:31.830Z",
+  "source_diff_path": "reports/eagle-sync-diff-api-current.json",
+  "evidence_diff_path": "reports/eagle-sync-diff-current-full.json",
+  "source_diff_generated_at": "2026-05-25T00:27:18.447Z",
+  "baseline": {
+    "generated_at": "2026-05-23T13:17:38.676Z",
+    "row_count": 7973,
+    "source": "supabase:eagle_items"
+  },
+  "current": {
+    "source_row_count": 7965,
+    "row_count": 7965,
+    "complete_source_scan": true,
+    "active_only": true
+  },
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "review_required": true,
+  "summary": {
+    "added_count": 0,
+    "removed_count": 8,
+    "changed_count": 1,
+    "unchanged_count": 7964,
+    "complete_source_scan": true,
+    "omitted": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    "review_item_count": 9,
+    "pending_decision_count": 0,
+    "high_risk_count": 8,
+    "decision_counts": {
+      "accept_eagle_removal": 8,
+      "accept_eagle_change": 1
+    },
+    "suggested_decision_counts": {
+      "accept_eagle_removal": 8,
+      "accept_eagle_change": 1
+    },
+    "safe_suggestion_count": 0
+  },
+  "entries": [
+    {
+      "review_id": "removed:MD7BW5RI1K9UQ:1",
+      "drift_type": "removed",
+      "eagle_id": "MD7BW5RI1K9UQ",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "film_still",
+        "pale glow",
+        "bright yellow",
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "face",
+        "mouth",
+        "teeth",
+        "lips",
+        "eyes",
+        "nose"
+      ],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "removed:MD7BW69VGNGNB:2",
+      "drift_type": "removed",
+      "eagle_id": "MD7BW69VGNGNB",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "film_still",
+        "stage",
+        "dimly lit",
+        "red",
+        "dark",
+        "spotlight",
+        "curtain",
+        "foliage",
+        "trees",
+        "ground",
+        "depression"
+      ],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "removed:MD7BWEIY9E7MV:3",
+      "drift_type": "removed",
+      "eagle_id": "MD7BWEIY9E7MV",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "photo",
+        "indoor",
+        "direct",
+        "dark",
+        "red",
+        "bright",
+        "person",
+        "top",
+        "skirt",
+        "room",
+        "wall",
+        "shadow"
+      ],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "removed:MD7BWG5H6OXY8:4",
+      "drift_type": "removed",
+      "eagle_id": "MD7BWG5H6OXY8",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "indoor",
+        "dimly lit",
+        "man",
+        "folding chair",
+        "landline phone",
+        "books",
+        "cardboard boxes",
+        "sketches",
+        "white",
+        "warm"
+      ],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "removed:MP6I8QDHC7MMV:5",
+      "drift_type": "removed",
+      "eagle_id": "MP6I8QDHC7MMV",
+      "name": "jcartuqwen-bench Hub for ongoing Qwen inference benchmarks on NVIDIA B",
+      "tags": [],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "removed:MP6VJD7X7ZH0S:6",
+      "drift_type": "removed",
+      "eagle_id": "MP6VJD7X7ZH0S",
+      "name": "crayon-dreamfortress-qwen-vision-ltx23_full_sequence",
+      "tags": [],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "removed:MPCLK900522TH:7",
+      "drift_type": "removed",
+      "eagle_id": "MPCLK900522TH",
+      "name": "Dream 24, scene A1.1. Small tilted childhood bathroom held inside a wa",
+      "tags": [],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "removed:MPGJ1QIBOFL2S:8",
+      "drift_type": "removed",
+      "eagle_id": "MPGJ1QIBOFL2S",
+      "name": "@nostalgicfile",
+      "tags": [],
+      "changed_fields": [],
+      "changes": {},
+      "risk": "high",
+      "decision": "accept_eagle_removal",
+      "default_decision": "pending",
+      "recommended_decision": "review_before_mark_deleted",
+      "allowed_decisions": [
+        "accept_eagle_removal",
+        "restore_or_keep_baseline",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item exists in the preserved baseline but not in the current Eagle scan. Confirm this is an intentional removal before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_removal",
+      "suggestion_confidence": 0.9,
+      "can_auto_accept_suggestion": true,
+      "evidence": {
+        "kind": "full_diff_deleted",
+        "changed_fields": [
+          "is_deleted"
+        ],
+        "confidence": 0.9,
+        "reason": "A full local metadata-file diff confirms this item changed from active to is_deleted=true."
+      },
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "The active diff reports the item as removed.",
+          "A full local metadata-file diff confirms this item changed from active to is_deleted=true.",
+          "Accepting this updates the review artifact to follow Eagle's current deleted state; it still writes nothing by itself."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    },
+    {
+      "review_id": "changed:MP3GFD8PMVINC:1",
+      "drift_type": "changed",
+      "eagle_id": "MP3GFD8PMVINC",
+      "name": "Jim Shaw A–Z",
+      "tags": [],
+      "changed_fields": [
+        "annotation"
+      ],
+      "changes": {
+        "annotation": {
+          "before": "",
+          "after": "Jim Shaw, The Alexander Romances, 2024 (detail), mural commissioned by Palazzo Diedo – Berggruen Arts & Culture"
+        }
+      },
+      "risk": "review",
+      "decision": "accept_eagle_change",
+      "default_decision": "pending",
+      "recommended_decision": "accept_eagle_change",
+      "allowed_decisions": [
+        "accept_eagle_change",
+        "keep_baseline_value",
+        "edit_before_sync",
+        "ignore_until_next_sync"
+      ],
+      "reason": "Item changed between the preserved baseline and current Eagle scan. Review field-level changes before refreshing the mirror.",
+      "suggested_decision": "accept_eagle_change",
+      "suggestion_confidence": 0.95,
+      "can_auto_accept_suggestion": true,
+      "suggestion": {
+        "can_auto_accept": true,
+        "reasons": [
+          "Only the annotation changed.",
+          "The baseline annotation was empty and Eagle now has descriptive text.",
+          "Accepting this keeps the richer current Eagle metadata in the Supabase mirror."
+        ]
+      },
+      "reviewer_note": "Accepted safe drift suggestion in no-write review artifact."
+    }
+  ],
+  "notes": [
+    "This is a no-write drift review artifact.",
+    "Use it to decide whether the current Eagle state should update the Supabase mirror.",
+    "Do not run sync --write or a larger enrichment batch until removals and field changes are understood."
+  ],
+  "safe_suggestion_accept_summary": {
+    "accepted_count": 9
+  }
+}

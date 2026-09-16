@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-05-25T03:00:26.675Z",
+  "provider": "codex-visual",
+  "model": "codex-visual-review",
+  "run_status": "completed",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "summary": {
+    "item_count": 3,
+    "status_counts": {
+      "pending": 3
+    },
+    "recommended_action_counts": {
+      "human_review": 1,
+      "safe_review_candidate": 2
+    },
+    "issue_counts": {
+      "review_tags_present": 1
+    },
+    "severity_counts": {
+      "warning": 1
+    },
+    "ready_for_apply_count": 0,
+    "human_review_count": 1,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "LVGK3FGBYYWCC",
+      "name": "Posts liked by sam @cyberjock11  X",
+      "status": "pending",
+      "confidence": 0.91,
+      "proposed_tag_count": 19,
+      "safe_tag_count": 18,
+      "review_tag_count": 1,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: cyber reality.",
+          "eagle_id": "LVGK3FGBYYWCC"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "LO254IS1MBPHX",
+      "name": "99-screen_shot_2019_11_28_at_9_16_53_am_jpg",
+      "status": "pending",
+      "confidence": 0.93,
+      "proposed_tag_count": 18,
+      "safe_tag_count": 18,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "safe_review_candidate"
+    },
+    {
+      "eagle_id": "MFMI4V74W9QTO",
+      "name": "@liminal_s (3)",
+      "status": "pending",
+      "confidence": 0.92,
+      "proposed_tag_count": 20,
+      "safe_tag_count": 20,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "safe_review_candidate"
+    }
+  ]
+}

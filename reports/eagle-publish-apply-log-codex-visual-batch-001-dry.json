@@ -1,0 +1,149 @@
+{
+  "kind": "apply-log",
+  "rows": {
+    "eagle_apply_logs": [
+      {
+        "proposal_id": null,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "action": "dry_run",
+        "before_tags": [],
+        "after_tags": [
+          "illustration",
+          "graphic",
+          "blue",
+          "cyan",
+          "outdoor",
+          "urban",
+          "natural light",
+          "wide shot",
+          "playful",
+          "pattern",
+          "color reference"
+        ],
+        "applied_tags": [
+          "illustration",
+          "graphic",
+          "blue",
+          "cyan",
+          "outdoor",
+          "urban",
+          "natural light",
+          "wide shot",
+          "playful",
+          "pattern",
+          "color reference"
+        ],
+        "skipped_tags": [
+          "mural",
+          "duck",
+          "liquid",
+          "construction wall"
+        ],
+        "eagle_response": {
+          "dry_run": true,
+          "artifact_path": "reports/eagle-apply-plan-codex-visual-batch-001-reviewed.json",
+          "sha256": "c88753241fbec3889100f72f0a5ac912e6307c25c22b3d8f9762694b6b54a585",
+          "bytes": 2517,
+          "planned_status": "approved"
+        },
+        "verification": {},
+        "applied_at": "2026-05-23T07:19:52.284Z",
+        "verified_at": null
+      },
+      {
+        "proposal_id": null,
+        "eagle_id": "MMAJI5HSB6X10",
+        "action": "dry_run",
+        "before_tags": [],
+        "after_tags": [
+          "photo",
+          "collage",
+          "architecture",
+          "metal",
+          "pattern",
+          "white",
+          "black",
+          "urban",
+          "close up",
+          "material reference",
+          "texture reference"
+        ],
+        "applied_tags": [
+          "photo",
+          "collage",
+          "architecture",
+          "metal",
+          "pattern",
+          "white",
+          "black",
+          "urban",
+          "close up",
+          "material reference",
+          "texture reference"
+        ],
+        "skipped_tags": [
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "eagle_response": {
+          "dry_run": true,
+          "artifact_path": "reports/eagle-apply-plan-codex-visual-batch-001-reviewed.json",
+          "sha256": "c88753241fbec3889100f72f0a5ac912e6307c25c22b3d8f9762694b6b54a585",
+          "bytes": 2517,
+          "planned_status": "approved"
+        },
+        "verification": {},
+        "applied_at": "2026-05-23T07:19:52.284Z",
+        "verified_at": null
+      },
+      {
+        "proposal_id": null,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "action": "dry_run",
+        "before_tags": [],
+        "after_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "metal",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "line",
+          "close up",
+          "texture reference"
+        ],
+        "applied_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "metal",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "line",
+          "close up",
+          "texture reference"
+        ],
+        "skipped_tags": [
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "eagle_response": {
+          "dry_run": true,
+          "artifact_path": "reports/eagle-apply-plan-codex-visual-batch-001-reviewed.json",
+          "sha256": "c88753241fbec3889100f72f0a5ac912e6307c25c22b3d8f9762694b6b54a585",
+          "bytes": 2517,
+          "planned_status": "approved"
+        },
+        "verification": {},
+        "applied_at": "2026-05-23T07:19:52.284Z",
+        "verified_at": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,1307 @@
+{
+  "kind": "proposals",
+  "rows": {
+    "eagle_ai_proposal_runs": [
+      {
+        "taxonomy_slug": "default",
+        "taxonomy_version": "0.3.3",
+        "provider": "codex-manual",
+        "model": "codex-visual-review",
+        "prompt_version": "eagle-metadata-v1:manual",
+        "status": "completed",
+        "selection": {
+          "artifact_path": "reports/eagle-ai-proposal-run-codex-visual-batch-001-reviewed.json",
+          "sha256": "2023796c3c9c4903b8c9a17adca68bafbba2af30bca994a111bdebcb8b555670",
+          "bytes": 24809,
+          "item_count": 3
+        },
+        "summary": {
+          "approved": 3,
+          "rejected": 0,
+          "pending": 0,
+          "skipped": 0,
+          "edited": 3
+        },
+        "completed_at": "2026-05-23T07:20:09.144Z"
+      }
+    ],
+    "eagle_ai_proposals": [
+      {
+        "run_id": "__RUN_ID__",
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "current_tags": [],
+        "proposed_tags": [
+          "illustration",
+          "graphic",
+          "blue",
+          "cyan",
+          "outdoor",
+          "urban",
+          "natural light",
+          "wide shot",
+          "playful",
+          "pattern",
+          "color reference",
+          "mural",
+          "duck",
+          "liquid",
+          "construction wall"
+        ],
+        "safe_auto_tags": [
+          "illustration",
+          "graphic",
+          "blue",
+          "cyan",
+          "outdoor",
+          "urban",
+          "natural light",
+          "wide shot",
+          "playful",
+          "pattern",
+          "color reference"
+        ],
+        "review_tags": [
+          "mural",
+          "duck",
+          "liquid",
+          "construction wall"
+        ],
+        "facets": {
+          "subject": "graphic",
+          "content_type": "environment",
+          "medium": "illustration",
+          "domain": [
+            "reference",
+            "worldbuilding"
+          ],
+          "setting": [
+            "outdoor",
+            "urban"
+          ],
+          "style": [
+            "playful",
+            "stylized"
+          ],
+          "material": "foliage",
+          "surface_quality": "smooth",
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "blue",
+            "cyan",
+            "green",
+            "white",
+            "saturated"
+          ],
+          "composition": [
+            "wide shot",
+            "side view",
+            "repeating pattern"
+          ],
+          "mood": "playful",
+          "utility": [
+            "color reference",
+            "composition reference",
+            "mood reference"
+          ],
+          "notable_object": [
+            "duck",
+            "water",
+            "flower",
+            "tree",
+            "construction wall"
+          ]
+        },
+        "description": "A photographed construction wall mural with repeated ducks, blue water bands, splash motifs, reeds, and flowers in an outdoor park setting.",
+        "annotation_suggestion": null,
+        "cleanup_suggestions": [],
+        "confidence": 0.87,
+        "review_needed": true,
+        "status": "approved",
+        "raw_response": {
+          "source": "codex-visual-batch-001",
+          "observation": {
+            "eagle_id": "MPGJ1R1KTQXC0",
+            "response": {
+              "description": "A photographed construction wall mural with repeated ducks, blue water bands, splash motifs, reeds, and flowers in an outdoor park setting.",
+              "primary_subject": "graphic",
+              "content_type": "environment",
+              "medium": "illustration",
+              "domain": [
+                "reference",
+                "worldbuilding"
+              ],
+              "setting": [
+                "outdoor",
+                "urban"
+              ],
+              "style": [
+                "playful",
+                "stylized"
+              ],
+              "materials": [
+                "foliage"
+              ],
+              "surface_quality": [
+                "smooth"
+              ],
+              "lighting": [
+                "natural light",
+                "even lighting"
+              ],
+              "color": [
+                "blue",
+                "cyan",
+                "green",
+                "white",
+                "saturated"
+              ],
+              "composition": [
+                "wide shot",
+                "side view",
+                "repeating pattern"
+              ],
+              "mood": [
+                "playful"
+              ],
+              "utility": [
+                "color reference",
+                "composition reference",
+                "mood reference"
+              ],
+              "notable_objects": [
+                "duck",
+                "water",
+                "flower",
+                "tree",
+                "construction wall"
+              ],
+              "search_tags": [
+                "graphic",
+                "illustration",
+                "mural",
+                "duck",
+                "water",
+                "blue",
+                "cyan",
+                "outdoor",
+                "urban",
+                "natural light",
+                "wide shot",
+                "playful",
+                "pattern",
+                "color reference"
+              ],
+              "confidence": 0.87,
+              "review_needed": true,
+              "metadata_source": "ai:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A photographed construction wall mural with repeated ducks, blue water bands, splash motifs, reeds, and flowers in an outdoor park setting.",
+          "primary_subject": "graphic",
+          "content_type": "environment",
+          "medium": "illustration",
+          "domain": [
+            "reference",
+            "worldbuilding"
+          ],
+          "setting": [
+            "outdoor",
+            "urban"
+          ],
+          "style": [
+            "playful",
+            "stylized"
+          ],
+          "materials": [
+            "foliage"
+          ],
+          "surface_quality": [
+            "smooth"
+          ],
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "blue",
+            "cyan",
+            "green",
+            "white",
+            "saturated"
+          ],
+          "composition": [
+            "wide shot",
+            "side view",
+            "repeating pattern"
+          ],
+          "mood": [
+            "playful"
+          ],
+          "utility": [
+            "color reference",
+            "composition reference",
+            "mood reference"
+          ],
+          "notable_objects": [
+            "duck",
+            "water",
+            "flower",
+            "tree",
+            "construction wall"
+          ],
+          "search_tags": [
+            "graphic",
+            "illustration",
+            "mural",
+            "duck",
+            "water",
+            "blue",
+            "cyan",
+            "outdoor",
+            "urban",
+            "natural light",
+            "wide shot",
+            "playful",
+            "pattern",
+            "color reference"
+          ],
+          "confidence": 0.87,
+          "review_needed": true,
+          "metadata_source": "ai:eagle-kit",
+          "review_edits": [
+            {
+              "edited_at": "2026-05-23T07:19:30.253Z",
+              "note": "Approve broad searchable visual tags; keep mural/duck/construction wall specifics review-only until taxonomy curation decides whether they belong.",
+              "changes": {
+                "safe_auto_tags": {
+                  "before": [
+                    "illustration",
+                    "blue",
+                    "wide shot"
+                  ],
+                  "after": [
+                    "illustration",
+                    "graphic",
+                    "blue",
+                    "cyan",
+                    "outdoor",
+                    "urban",
+                    "natural light",
+                    "wide shot",
+                    "playful",
+                    "pattern",
+                    "color reference"
+                  ]
+                },
+                "review_tags": {
+                  "before": [
+                    "graphic",
+                    "mural",
+                    "duck",
+                    "liquid",
+                    "cyan",
+                    "outdoor",
+                    "urban",
+                    "natural light",
+                    "playful",
+                    "pattern",
+                    "color reference"
+                  ],
+                  "after": [
+                    "mural",
+                    "duck",
+                    "liquid",
+                    "construction wall"
+                  ]
+                },
+                "proposed_tags": {
+                  "before": [
+                    "illustration",
+                    "blue",
+                    "wide shot",
+                    "graphic",
+                    "mural",
+                    "duck",
+                    "liquid",
+                    "cyan",
+                    "outdoor",
+                    "urban",
+                    "natural light",
+                    "playful",
+                    "pattern",
+                    "color reference"
+                  ],
+                  "after": [
+                    "illustration",
+                    "graphic",
+                    "blue",
+                    "cyan",
+                    "outdoor",
+                    "urban",
+                    "natural light",
+                    "wide shot",
+                    "playful",
+                    "pattern",
+                    "color reference",
+                    "mural",
+                    "duck",
+                    "liquid",
+                    "construction wall"
+                  ]
+                },
+                "status": {
+                  "before": "pending",
+                  "after": "approved"
+                }
+              }
+            }
+          ]
+        },
+        "reviewed_at": "2026-05-23T07:19:30.253Z",
+        "reviewer_note": "Approve broad searchable visual tags; keep mural/duck/construction wall specifics review-only until taxonomy curation decides whether they belong."
+      },
+      {
+        "run_id": "__RUN_ID__",
+        "eagle_id": "MMAJI5HSB6X10",
+        "current_tags": [],
+        "proposed_tags": [
+          "photo",
+          "collage",
+          "architecture",
+          "metal",
+          "pattern",
+          "white",
+          "black",
+          "urban",
+          "close up",
+          "material reference",
+          "texture reference",
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "safe_auto_tags": [
+          "photo",
+          "collage",
+          "architecture",
+          "metal",
+          "pattern",
+          "white",
+          "black",
+          "urban",
+          "close up",
+          "material reference",
+          "texture reference"
+        ],
+        "review_tags": [
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "facets": {
+          "subject": "architecture",
+          "content_type": "object",
+          "medium": [
+            "photo",
+            "collage"
+          ],
+          "domain": [
+            "architecture",
+            "reference",
+            "product design"
+          ],
+          "setting": [
+            "urban",
+            "residential"
+          ],
+          "style": "ornamental",
+          "material": "metal",
+          "surface_quality": [
+            "worn",
+            "painted"
+          ],
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "white",
+            "black",
+            "grey",
+            "muted"
+          ],
+          "composition": [
+            "collage",
+            "close up",
+            "repeating pattern"
+          ],
+          "utility": [
+            "material reference",
+            "texture reference",
+            "composition reference"
+          ],
+          "notable_object": [
+            "railing",
+            "gate",
+            "window",
+            "wall"
+          ]
+        },
+        "description": "A photographic collage of ornate white and black metal balcony railings and gates, focused on scrollwork, geometric patterns, and residential facade details.",
+        "annotation_suggestion": null,
+        "cleanup_suggestions": [],
+        "confidence": 0.9,
+        "review_needed": true,
+        "status": "approved",
+        "raw_response": {
+          "source": "codex-visual-batch-001",
+          "observation": {
+            "eagle_id": "MMAJI5HSB6X10",
+            "response": {
+              "description": "A photographic collage of ornate white and black metal balcony railings and gates, focused on scrollwork, geometric patterns, and residential facade details.",
+              "primary_subject": "architecture",
+              "content_type": "object",
+              "medium": [
+                "photo",
+                "collage"
+              ],
+              "domain": [
+                "architecture",
+                "reference",
+                "product design"
+              ],
+              "setting": [
+                "urban",
+                "residential"
+              ],
+              "style": [
+                "ornamental"
+              ],
+              "materials": [
+                "metal"
+              ],
+              "surface_quality": [
+                "worn",
+                "painted"
+              ],
+              "lighting": [
+                "natural light",
+                "even lighting"
+              ],
+              "color": [
+                "white",
+                "black",
+                "grey",
+                "muted"
+              ],
+              "composition": [
+                "collage",
+                "close up",
+                "repeating pattern"
+              ],
+              "utility": [
+                "material reference",
+                "texture reference",
+                "composition reference"
+              ],
+              "notable_objects": [
+                "railing",
+                "gate",
+                "window",
+                "wall"
+              ],
+              "search_tags": [
+                "photo",
+                "collage",
+                "architecture",
+                "metal",
+                "railing",
+                "gate",
+                "ornamental",
+                "pattern",
+                "white",
+                "black",
+                "urban",
+                "close up",
+                "material reference",
+                "texture reference"
+              ],
+              "confidence": 0.9,
+              "review_needed": true,
+              "metadata_source": "ai:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A photographic collage of ornate white and black metal balcony railings and gates, focused on scrollwork, geometric patterns, and residential facade details.",
+          "primary_subject": "architecture",
+          "content_type": "object",
+          "medium": [
+            "photo",
+            "collage"
+          ],
+          "domain": [
+            "architecture",
+            "reference",
+            "product design"
+          ],
+          "setting": [
+            "urban",
+            "residential"
+          ],
+          "style": [
+            "ornamental"
+          ],
+          "materials": [
+            "metal"
+          ],
+          "surface_quality": [
+            "worn",
+            "painted"
+          ],
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "white",
+            "black",
+            "grey",
+            "muted"
+          ],
+          "composition": [
+            "collage",
+            "close up",
+            "repeating pattern"
+          ],
+          "utility": [
+            "material reference",
+            "texture reference",
+            "composition reference"
+          ],
+          "notable_objects": [
+            "railing",
+            "gate",
+            "window",
+            "wall"
+          ],
+          "search_tags": [
+            "photo",
+            "collage",
+            "architecture",
+            "metal",
+            "railing",
+            "gate",
+            "ornamental",
+            "pattern",
+            "white",
+            "black",
+            "urban",
+            "close up",
+            "material reference",
+            "texture reference"
+          ],
+          "confidence": 0.9,
+          "review_needed": true,
+          "metadata_source": "ai:eagle-kit",
+          "review_edits": [
+            {
+              "edited_at": "2026-05-23T07:19:30.253Z",
+              "note": "Approve clear broad tags for the railing photo collage; keep object/style specifics review-only.",
+              "changes": {
+                "status": {
+                  "before": "pending",
+                  "after": "approved"
+                }
+              }
+            }
+          ]
+        },
+        "reviewed_at": "2026-05-23T07:19:30.253Z",
+        "reviewer_note": "Approve clear broad tags for the railing photo collage; keep object/style specifics review-only."
+      },
+      {
+        "run_id": "__RUN_ID__",
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "current_tags": [],
+        "proposed_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "metal",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "line",
+          "close up",
+          "texture reference",
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "safe_auto_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "metal",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "line",
+          "close up",
+          "texture reference"
+        ],
+        "review_tags": [
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "facets": {
+          "subject": "graphic",
+          "content_type": "texture",
+          "medium": [
+            "graphic design",
+            "pattern"
+          ],
+          "domain": [
+            "architecture",
+            "reference",
+            "product design"
+          ],
+          "style": [
+            "ornamental",
+            "graphic"
+          ],
+          "material": "metal",
+          "surface_quality": [
+            "hard",
+            "worn"
+          ],
+          "lighting": "even lighting",
+          "color": [
+            "black",
+            "white",
+            "monochrome",
+            "high contrast"
+          ],
+          "composition": [
+            "collage",
+            "close up",
+            "repeating pattern"
+          ],
+          "utility": [
+            "texture reference",
+            "material reference",
+            "layout reference"
+          ],
+          "notable_object": [
+            "railing",
+            "gate",
+            "line"
+          ]
+        },
+        "description": "A high-contrast black-and-white graphic collage extracting ornamental metal railing patterns into bold linework and repeating scroll motifs.",
+        "annotation_suggestion": null,
+        "cleanup_suggestions": [],
+        "confidence": 0.9,
+        "review_needed": true,
+        "status": "approved",
+        "raw_response": {
+          "source": "codex-visual-batch-001",
+          "observation": {
+            "eagle_id": "MMAJI5HQ3ELJG",
+            "response": {
+              "description": "A high-contrast black-and-white graphic collage extracting ornamental metal railing patterns into bold linework and repeating scroll motifs.",
+              "primary_subject": "graphic",
+              "content_type": "texture",
+              "medium": [
+                "graphic design",
+                "pattern"
+              ],
+              "domain": [
+                "architecture",
+                "reference",
+                "product design"
+              ],
+              "style": [
+                "ornamental",
+                "graphic"
+              ],
+              "materials": [
+                "metal"
+              ],
+              "surface_quality": [
+                "hard",
+                "worn"
+              ],
+              "lighting": [
+                "even lighting"
+              ],
+              "color": [
+                "black",
+                "white",
+                "monochrome",
+                "high contrast"
+              ],
+              "composition": [
+                "collage",
+                "close up",
+                "repeating pattern"
+              ],
+              "utility": [
+                "texture reference",
+                "material reference",
+                "layout reference"
+              ],
+              "notable_objects": [
+                "railing",
+                "gate",
+                "line"
+              ],
+              "search_tags": [
+                "graphic",
+                "graphic design",
+                "pattern",
+                "metal",
+                "railing",
+                "gate",
+                "ornamental",
+                "black",
+                "white",
+                "monochrome",
+                "high contrast",
+                "line",
+                "close up",
+                "texture reference"
+              ],
+              "confidence": 0.9,
+              "review_needed": true,
+              "metadata_source": "ai:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A high-contrast black-and-white graphic collage extracting ornamental metal railing patterns into bold linework and repeating scroll motifs.",
+          "primary_subject": "graphic",
+          "content_type": "texture",
+          "medium": [
+            "graphic design",
+            "pattern"
+          ],
+          "domain": [
+            "architecture",
+            "reference",
+            "product design"
+          ],
+          "style": [
+            "ornamental",
+            "graphic"
+          ],
+          "materials": [
+            "metal"
+          ],
+          "surface_quality": [
+            "hard",
+            "worn"
+          ],
+          "lighting": [
+            "even lighting"
+          ],
+          "color": [
+            "black",
+            "white",
+            "monochrome",
+            "high contrast"
+          ],
+          "composition": [
+            "collage",
+            "close up",
+            "repeating pattern"
+          ],
+          "utility": [
+            "texture reference",
+            "material reference",
+            "layout reference"
+          ],
+          "notable_objects": [
+            "railing",
+            "gate",
+            "line"
+          ],
+          "search_tags": [
+            "graphic",
+            "graphic design",
+            "pattern",
+            "metal",
+            "railing",
+            "gate",
+            "ornamental",
+            "black",
+            "white",
+            "monochrome",
+            "high contrast",
+            "line",
+            "close up",
+            "texture reference"
+          ],
+          "confidence": 0.9,
+          "review_needed": true,
+          "metadata_source": "ai:eagle-kit",
+          "review_edits": [
+            {
+              "edited_at": "2026-05-23T07:19:30.253Z",
+              "note": "Approve safe graphic/pattern tags; retain railing/gate/ornamental as review-only terms.",
+              "changes": {
+                "status": {
+                  "before": "pending",
+                  "after": "approved"
+                }
+              }
+            }
+          ]
+        },
+        "reviewed_at": "2026-05-23T07:19:30.253Z",
+        "reviewer_note": "Approve safe graphic/pattern tags; retain railing/gate/ornamental as review-only terms."
+      }
+    ],
+    "eagle_ai_proposal_tags": [
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "illustration",
+        "facet": "medium",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "graphic",
+        "facet": "subject",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "blue",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "cyan",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "outdoor",
+        "facet": "setting",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "urban",
+        "facet": "setting",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "natural light",
+        "facet": "lighting",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "wide shot",
+        "facet": "composition",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "playful",
+        "facet": "style",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "pattern",
+        "facet": null,
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "color reference",
+        "facet": "utility",
+        "tag_role": "safe_auto",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "mural",
+        "facet": null,
+        "tag_role": "review",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "duck",
+        "facet": "notable_object",
+        "tag_role": "review",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "liquid",
+        "facet": null,
+        "tag_role": "review",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_0__",
+        "proposal_index": 0,
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "tag": "construction wall",
+        "facet": "notable_object",
+        "tag_role": "review",
+        "confidence": 0.87,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "photo",
+        "facet": "medium",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "collage",
+        "facet": "medium",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "architecture",
+        "facet": "subject",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "metal",
+        "facet": "material",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "pattern",
+        "facet": null,
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "white",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "black",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "urban",
+        "facet": "setting",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "close up",
+        "facet": "composition",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "material reference",
+        "facet": "utility",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "texture reference",
+        "facet": "utility",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "railing",
+        "facet": "notable_object",
+        "tag_role": "review",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "gate",
+        "facet": "notable_object",
+        "tag_role": "review",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_1__",
+        "proposal_index": 1,
+        "eagle_id": "MMAJI5HSB6X10",
+        "tag": "ornamental",
+        "facet": "style",
+        "tag_role": "review",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "graphic",
+        "facet": "subject",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "graphic design",
+        "facet": "medium",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "pattern",
+        "facet": "medium",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "metal",
+        "facet": "material",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "black",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "white",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "monochrome",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "high contrast",
+        "facet": "color",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "line",
+        "facet": "notable_object",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "close up",
+        "facet": "composition",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "texture reference",
+        "facet": "utility",
+        "tag_role": "safe_auto",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "railing",
+        "facet": "notable_object",
+        "tag_role": "review",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "gate",
+        "facet": "notable_object",
+        "tag_role": "review",
+        "confidence": 0.9,
+        "status": "approved"
+      },
+      {
+        "proposal_id": "__PROPOSAL_ID_2__",
+        "proposal_index": 2,
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "tag": "ornamental",
+        "facet": "style",
+        "tag_role": "review",
+        "confidence": 0.9,
+        "status": "approved"
+      }
+    ]
+  }
+}

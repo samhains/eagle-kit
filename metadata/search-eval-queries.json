@@ -1,0 +1,70 @@
+{
+  "version": "0.1.0",
+  "description": "Representative no-write search checks for Eagle metadata usefulness. Minimums are advisory and produce review warnings, not command failures.",
+  "queries": [
+    {
+      "id": "warm-lighting-reference",
+      "label": "Warm Lighting",
+      "query": "warm lighting",
+      "facets": ["lighting:warm lighting"],
+      "minimum_results": 5,
+      "intent": "Find lighting references by a specific controlled lighting facet."
+    },
+    {
+      "id": "interior-reference",
+      "label": "Interior",
+      "query": "interior",
+      "facets": ["subject:interior"],
+      "minimum_results": 20,
+      "intent": "Find interior/environment references from baseline tags and enriched proposals."
+    },
+    {
+      "id": "material-glass",
+      "label": "Glass Material",
+      "query": "glass",
+      "facets": ["material:glass"],
+      "minimum_results": 5,
+      "intent": "Find material references through material facets."
+    },
+    {
+      "id": "composition-wide-shot",
+      "label": "Wide Shot",
+      "query": "wide shot",
+      "facets": ["composition:wide shot"],
+      "minimum_results": 5,
+      "intent": "Find composition references."
+    },
+    {
+      "id": "utility-material-reference",
+      "label": "Material Reference",
+      "query": "material reference",
+      "facets": ["utility:material reference"],
+      "minimum_results": 1,
+      "intent": "Check utility tags from reviewed AI/Codex proposal metadata."
+    },
+    {
+      "id": "review-only-runway",
+      "label": "Runway Review Tag",
+      "query": "runway",
+      "review_tags": ["runway"],
+      "minimum_results": 1,
+      "intent": "Confirm retained review-only tags remain searchable without becoming Eagle write candidates."
+    },
+    {
+      "id": "domain-video-game",
+      "label": "Video Game",
+      "query": "video game",
+      "facets": ["domain:video game"],
+      "minimum_results": 5,
+      "intent": "Find domain/use-case references."
+    },
+    {
+      "id": "cyber-reality",
+      "label": "Cyber Reality",
+      "query": "cyber reality",
+      "facets": ["style:cyber reality"],
+      "minimum_results": 1,
+      "intent": "Probe the custom umbrella aesthetic; zero or low recall means it needs curated enrichment."
+    }
+  ]
+}

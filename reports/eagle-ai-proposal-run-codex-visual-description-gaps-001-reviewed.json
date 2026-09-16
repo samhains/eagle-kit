@@ -1,0 +1,1183 @@
+{
+  "created_at": "2026-05-25T05:28:51.613Z",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "prompt_version": "eagle-metadata-v1:manual",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "status": "completed",
+  "source": "codex-visual-review",
+  "proposals": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "status": "approved",
+      "proposal": {
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+        "current_tags": [],
+        "proposed_tags": [
+          "graphic",
+          "photo",
+          "pattern",
+          "outdoor",
+          "urban",
+          "animal",
+          "wall",
+          "blue",
+          "cyan",
+          "green",
+          "white",
+          "natural light",
+          "even lighting",
+          "wide shot",
+          "centered",
+          "front view",
+          "color reference",
+          "composition reference",
+          "mood reference",
+          "playful"
+        ],
+        "safe_auto_tags": [
+          "graphic",
+          "photo",
+          "pattern",
+          "outdoor",
+          "urban",
+          "animal",
+          "wall",
+          "blue",
+          "cyan",
+          "green",
+          "white",
+          "natural light",
+          "even lighting",
+          "wide shot",
+          "centered",
+          "front view",
+          "color reference",
+          "composition reference",
+          "mood reference",
+          "playful"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "graphic",
+            "animal",
+            "wall"
+          ],
+          "content_type": "object",
+          "medium": "photo",
+          "domain": [
+            "reference",
+            "moodboard"
+          ],
+          "setting": [
+            "outdoor",
+            "urban"
+          ],
+          "style": [
+            "graphic",
+            "pattern"
+          ],
+          "surface_quality": "smooth",
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "blue",
+            "cyan",
+            "green",
+            "white"
+          ],
+          "composition": [
+            "wide shot",
+            "centered",
+            "front view"
+          ],
+          "mood": "playful",
+          "utility": [
+            "color reference",
+            "composition reference",
+            "mood reference"
+          ],
+          "notable_object": "wall"
+        },
+        "description": "An outdoor photo of a large blue wall mural with repeated ducks, water splashes, plants, and butterfly motifs arranged as a flat graphic scene.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [],
+        "confidence": 0.92,
+        "review_needed": false,
+        "status": "approved",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "MPGJ1R1KTQXC0",
+            "response": {
+              "description": "An outdoor photo of a large blue wall mural with repeated ducks, water splashes, plants, and butterfly motifs arranged as a flat graphic scene.",
+              "primary_subject": "graphic",
+              "secondary_subjects": [
+                "animal",
+                "wall"
+              ],
+              "content_type": "object",
+              "medium": "photo",
+              "domain": [
+                "reference",
+                "moodboard"
+              ],
+              "setting": [
+                "outdoor",
+                "urban"
+              ],
+              "style": [
+                "graphic",
+                "pattern"
+              ],
+              "materials": [],
+              "surface_quality": [
+                "smooth"
+              ],
+              "lighting": [
+                "natural light",
+                "even lighting"
+              ],
+              "color": [
+                "blue",
+                "cyan",
+                "green",
+                "white"
+              ],
+              "composition": [
+                "wide shot",
+                "centered",
+                "front view"
+              ],
+              "mood": [
+                "playful"
+              ],
+              "utility": [
+                "color reference",
+                "composition reference",
+                "mood reference"
+              ],
+              "notable_objects": [
+                "wall"
+              ],
+              "search_tags": [
+                "graphic",
+                "photo",
+                "pattern",
+                "outdoor",
+                "urban",
+                "animal",
+                "wall",
+                "blue",
+                "cyan",
+                "green",
+                "white",
+                "natural light",
+                "even lighting",
+                "wide shot",
+                "centered",
+                "front view",
+                "color reference",
+                "composition reference",
+                "mood reference",
+                "playful"
+              ],
+              "cleanup_suggestions": [],
+              "confidence": 0.92,
+              "review_needed": false,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "An outdoor photo of a large blue wall mural with repeated ducks, water splashes, plants, and butterfly motifs arranged as a flat graphic scene.",
+          "primary_subject": "graphic",
+          "secondary_subjects": [
+            "animal",
+            "wall"
+          ],
+          "content_type": "object",
+          "medium": "photo",
+          "domain": [
+            "reference",
+            "moodboard"
+          ],
+          "setting": [
+            "outdoor",
+            "urban"
+          ],
+          "style": [
+            "graphic",
+            "pattern"
+          ],
+          "materials": [],
+          "surface_quality": [
+            "smooth"
+          ],
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "blue",
+            "cyan",
+            "green",
+            "white"
+          ],
+          "composition": [
+            "wide shot",
+            "centered",
+            "front view"
+          ],
+          "mood": [
+            "playful"
+          ],
+          "utility": [
+            "color reference",
+            "composition reference",
+            "mood reference"
+          ],
+          "notable_objects": [
+            "wall"
+          ],
+          "search_tags": [
+            "graphic",
+            "photo",
+            "pattern",
+            "outdoor",
+            "urban",
+            "animal",
+            "wall",
+            "blue",
+            "cyan",
+            "green",
+            "white",
+            "natural light",
+            "even lighting",
+            "wide shot",
+            "centered",
+            "front view",
+            "color reference",
+            "composition reference",
+            "mood reference",
+            "playful"
+          ],
+          "cleanup_suggestions": [],
+          "confidence": 0.92,
+          "review_needed": false,
+          "metadata_source": "codex-visual:eagle-kit"
+        },
+        "reviewed_at": "2026-05-25T05:29:00.638Z",
+        "reviewer_note": "Approved by safe auto-review gate."
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "status": "approved",
+      "proposal": {
+        "eagle_id": "MMAJI5HSB6X10",
+        "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+        "current_tags": [],
+        "proposed_tags": [
+          "architecture",
+          "photo",
+          "pattern",
+          "urban",
+          "residential",
+          "outdoor",
+          "metal",
+          "worn",
+          "hard",
+          "white",
+          "black",
+          "grey",
+          "muted",
+          "natural light",
+          "even lighting",
+          "close up",
+          "front view",
+          "material reference",
+          "texture reference",
+          "composition reference"
+        ],
+        "safe_auto_tags": [
+          "architecture",
+          "photo",
+          "pattern",
+          "urban",
+          "residential",
+          "outdoor",
+          "metal",
+          "worn",
+          "hard",
+          "white",
+          "black",
+          "grey",
+          "muted",
+          "natural light",
+          "even lighting",
+          "close up",
+          "front view",
+          "material reference",
+          "texture reference",
+          "composition reference"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "architecture",
+            "pattern"
+          ],
+          "content_type": "object",
+          "medium": "photo",
+          "domain": [
+            "architecture",
+            "reference",
+            "moodboard"
+          ],
+          "setting": [
+            "urban",
+            "residential",
+            "outdoor"
+          ],
+          "style": [
+            "organic",
+            "sculptural"
+          ],
+          "material": "metal",
+          "surface_quality": [
+            "worn",
+            "hard"
+          ],
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "white",
+            "black",
+            "grey",
+            "muted"
+          ],
+          "composition": [
+            "close up",
+            "front view"
+          ],
+          "mood": "calm",
+          "utility": [
+            "material reference",
+            "texture reference",
+            "composition reference"
+          ],
+          "notable_object": "line"
+        },
+        "description": "A photo collage of decorative metal balcony and window railings, showing white and dark ornamental scrollwork patterns against residential exterior surfaces.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [],
+        "confidence": 0.93,
+        "review_needed": false,
+        "status": "approved",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "MMAJI5HSB6X10",
+            "response": {
+              "description": "A photo collage of decorative metal balcony and window railings, showing white and dark ornamental scrollwork patterns against residential exterior surfaces.",
+              "primary_subject": "architecture",
+              "secondary_subjects": [
+                "pattern"
+              ],
+              "content_type": "object",
+              "medium": "photo",
+              "domain": [
+                "architecture",
+                "reference",
+                "moodboard"
+              ],
+              "setting": [
+                "urban",
+                "residential",
+                "outdoor"
+              ],
+              "style": [
+                "organic",
+                "sculptural"
+              ],
+              "materials": [
+                "metal"
+              ],
+              "surface_quality": [
+                "worn",
+                "hard"
+              ],
+              "lighting": [
+                "natural light",
+                "even lighting"
+              ],
+              "color": [
+                "white",
+                "black",
+                "grey",
+                "muted"
+              ],
+              "composition": [
+                "close up",
+                "front view"
+              ],
+              "mood": [
+                "calm"
+              ],
+              "utility": [
+                "material reference",
+                "texture reference",
+                "composition reference"
+              ],
+              "notable_objects": [
+                "line"
+              ],
+              "search_tags": [
+                "architecture",
+                "photo",
+                "pattern",
+                "urban",
+                "residential",
+                "outdoor",
+                "metal",
+                "worn",
+                "hard",
+                "white",
+                "black",
+                "grey",
+                "muted",
+                "natural light",
+                "even lighting",
+                "close up",
+                "front view",
+                "material reference",
+                "texture reference",
+                "composition reference"
+              ],
+              "cleanup_suggestions": [],
+              "confidence": 0.93,
+              "review_needed": false,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A photo collage of decorative metal balcony and window railings, showing white and dark ornamental scrollwork patterns against residential exterior surfaces.",
+          "primary_subject": "architecture",
+          "secondary_subjects": [
+            "pattern"
+          ],
+          "content_type": "object",
+          "medium": "photo",
+          "domain": [
+            "architecture",
+            "reference",
+            "moodboard"
+          ],
+          "setting": [
+            "urban",
+            "residential",
+            "outdoor"
+          ],
+          "style": [
+            "organic",
+            "sculptural"
+          ],
+          "materials": [
+            "metal"
+          ],
+          "surface_quality": [
+            "worn",
+            "hard"
+          ],
+          "lighting": [
+            "natural light",
+            "even lighting"
+          ],
+          "color": [
+            "white",
+            "black",
+            "grey",
+            "muted"
+          ],
+          "composition": [
+            "close up",
+            "front view"
+          ],
+          "mood": [
+            "calm"
+          ],
+          "utility": [
+            "material reference",
+            "texture reference",
+            "composition reference"
+          ],
+          "notable_objects": [
+            "line"
+          ],
+          "search_tags": [
+            "architecture",
+            "photo",
+            "pattern",
+            "urban",
+            "residential",
+            "outdoor",
+            "metal",
+            "worn",
+            "hard",
+            "white",
+            "black",
+            "grey",
+            "muted",
+            "natural light",
+            "even lighting",
+            "close up",
+            "front view",
+            "material reference",
+            "texture reference",
+            "composition reference"
+          ],
+          "cleanup_suggestions": [],
+          "confidence": 0.93,
+          "review_needed": false,
+          "metadata_source": "codex-visual:eagle-kit"
+        },
+        "reviewed_at": "2026-05-25T05:29:00.639Z",
+        "reviewer_note": "Approved by safe auto-review gate."
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "status": "approved",
+      "proposal": {
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+        "current_tags": [],
+        "proposed_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "architecture",
+          "metal",
+          "hard",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "even lighting",
+          "close up",
+          "front view",
+          "texture reference",
+          "composition reference",
+          "layout reference"
+        ],
+        "safe_auto_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "architecture",
+          "metal",
+          "hard",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "even lighting",
+          "close up",
+          "front view",
+          "texture reference",
+          "composition reference",
+          "layout reference"
+        ],
+        "review_tags": [],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "graphic",
+            "architecture",
+            "pattern"
+          ],
+          "content_type": "texture",
+          "medium": "graphic design",
+          "domain": [
+            "architecture",
+            "reference",
+            "moodboard"
+          ],
+          "style": [
+            "graphic",
+            "sculptural"
+          ],
+          "material": "metal",
+          "surface_quality": "hard",
+          "lighting": "even lighting",
+          "color": [
+            "black",
+            "white",
+            "monochrome",
+            "high contrast"
+          ],
+          "composition": [
+            "close up",
+            "front view"
+          ],
+          "mood": "calm",
+          "utility": [
+            "texture reference",
+            "composition reference",
+            "layout reference"
+          ],
+          "notable_object": "line"
+        },
+        "description": "A high-contrast black and white graphic treatment of decorative railing patterns, arranged as a collage of repeated scrollwork and geometric metalwork silhouettes.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [],
+        "confidence": 0.94,
+        "review_needed": false,
+        "status": "approved",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "MMAJI5HQ3ELJG",
+            "response": {
+              "description": "A high-contrast black and white graphic treatment of decorative railing patterns, arranged as a collage of repeated scrollwork and geometric metalwork silhouettes.",
+              "primary_subject": "graphic",
+              "secondary_subjects": [
+                "architecture",
+                "pattern"
+              ],
+              "content_type": "texture",
+              "medium": "graphic design",
+              "domain": [
+                "architecture",
+                "reference",
+                "moodboard"
+              ],
+              "style": [
+                "graphic",
+                "sculptural"
+              ],
+              "materials": [
+                "metal"
+              ],
+              "surface_quality": [
+                "hard"
+              ],
+              "lighting": [
+                "even lighting"
+              ],
+              "color": [
+                "black",
+                "white",
+                "monochrome",
+                "high contrast"
+              ],
+              "composition": [
+                "close up",
+                "front view"
+              ],
+              "mood": [
+                "calm"
+              ],
+              "utility": [
+                "texture reference",
+                "composition reference",
+                "layout reference"
+              ],
+              "notable_objects": [
+                "line"
+              ],
+              "search_tags": [
+                "graphic",
+                "graphic design",
+                "pattern",
+                "architecture",
+                "metal",
+                "hard",
+                "black",
+                "white",
+                "monochrome",
+                "high contrast",
+                "even lighting",
+                "close up",
+                "front view",
+                "texture reference",
+                "composition reference",
+                "layout reference"
+              ],
+              "cleanup_suggestions": [],
+              "confidence": 0.94,
+              "review_needed": false,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A high-contrast black and white graphic treatment of decorative railing patterns, arranged as a collage of repeated scrollwork and geometric metalwork silhouettes.",
+          "primary_subject": "graphic",
+          "secondary_subjects": [
+            "architecture",
+            "pattern"
+          ],
+          "content_type": "texture",
+          "medium": "graphic design",
+          "domain": [
+            "architecture",
+            "reference",
+            "moodboard"
+          ],
+          "style": [
+            "graphic",
+            "sculptural"
+          ],
+          "materials": [
+            "metal"
+          ],
+          "surface_quality": [
+            "hard"
+          ],
+          "lighting": [
+            "even lighting"
+          ],
+          "color": [
+            "black",
+            "white",
+            "monochrome",
+            "high contrast"
+          ],
+          "composition": [
+            "close up",
+            "front view"
+          ],
+          "mood": [
+            "calm"
+          ],
+          "utility": [
+            "texture reference",
+            "composition reference",
+            "layout reference"
+          ],
+          "notable_objects": [
+            "line"
+          ],
+          "search_tags": [
+            "graphic",
+            "graphic design",
+            "pattern",
+            "architecture",
+            "metal",
+            "hard",
+            "black",
+            "white",
+            "monochrome",
+            "high contrast",
+            "even lighting",
+            "close up",
+            "front view",
+            "texture reference",
+            "composition reference",
+            "layout reference"
+          ],
+          "cleanup_suggestions": [],
+          "confidence": 0.94,
+          "review_needed": false,
+          "metadata_source": "codex-visual:eagle-kit"
+        },
+        "reviewed_at": "2026-05-25T05:29:00.639Z",
+        "reviewer_note": "Approved by safe auto-review gate."
+      }
+    },
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "name": "@_GVNTHER_ Excalibur (1981)",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "status": "pending_review",
+      "proposal": {
+        "eagle_id": "MI30PG4J83F8P",
+        "name": "@_GVNTHER_ Excalibur (1981)",
+        "current_tags": [],
+        "proposed_tags": [
+          "environment",
+          "character",
+          "landscape",
+          "screenshot",
+          "film",
+          "worldbuilding",
+          "forest",
+          "nature",
+          "outdoor",
+          "fantasy",
+          "organic",
+          "foliage",
+          "stone",
+          "metal",
+          "natural light",
+          "low key",
+          "dramatic lighting",
+          "green",
+          "dark palette",
+          "muted",
+          "wide shot",
+          "centered",
+          "mysterious",
+          "dreamlike",
+          "environment reference",
+          "mood reference",
+          "composition reference",
+          "sword"
+        ],
+        "safe_auto_tags": [
+          "environment",
+          "character",
+          "landscape",
+          "screenshot",
+          "film",
+          "worldbuilding",
+          "forest",
+          "nature",
+          "outdoor",
+          "fantasy",
+          "organic",
+          "foliage",
+          "stone",
+          "metal",
+          "natural light",
+          "low key",
+          "dramatic lighting",
+          "green",
+          "dark palette",
+          "muted",
+          "wide shot",
+          "centered",
+          "mysterious",
+          "dreamlike",
+          "environment reference",
+          "mood reference",
+          "composition reference"
+        ],
+        "review_tags": [
+          "sword"
+        ],
+        "blocked_tags": [],
+        "facets": {
+          "subject": [
+            "environment",
+            "character",
+            "landscape"
+          ],
+          "content_type": "environment",
+          "medium": "screenshot",
+          "domain": [
+            "film",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "forest",
+            "nature",
+            "outdoor"
+          ],
+          "style": [
+            "fantasy",
+            "organic"
+          ],
+          "material": [
+            "foliage",
+            "stone",
+            "metal"
+          ],
+          "surface_quality": [
+            "soft",
+            "rough"
+          ],
+          "lighting": [
+            "natural light",
+            "low key",
+            "dramatic lighting"
+          ],
+          "color": [
+            "green",
+            "dark palette",
+            "muted"
+          ],
+          "composition": [
+            "wide shot",
+            "centered"
+          ],
+          "mood": [
+            "mysterious",
+            "dreamlike",
+            "calm"
+          ],
+          "era": "timeless",
+          "utility": [
+            "environment reference",
+            "mood reference",
+            "composition reference",
+            "character reference"
+          ],
+          "notable_object": "sword",
+          "character_type": "human"
+        },
+        "description": "A fantasy film still in a dense green forest, with a human figure resting on moss beside an upright sword under low natural light.",
+        "annotation_suggestion": "",
+        "cleanup_suggestions": [],
+        "confidence": 0.9,
+        "review_needed": true,
+        "status": "pending",
+        "raw_response": {
+          "source": "codex-visual-review",
+          "observation": {
+            "eagle_id": "MI30PG4J83F8P",
+            "response": {
+              "description": "A fantasy film still in a dense green forest, with a human figure resting on moss beside an upright sword under low natural light.",
+              "primary_subject": "environment",
+              "secondary_subjects": [
+                "character",
+                "landscape"
+              ],
+              "content_type": "environment",
+              "medium": "screenshot",
+              "domain": [
+                "film",
+                "worldbuilding",
+                "reference"
+              ],
+              "setting": [
+                "forest",
+                "nature",
+                "outdoor"
+              ],
+              "style": [
+                "fantasy",
+                "organic"
+              ],
+              "materials": [
+                "foliage",
+                "stone",
+                "metal"
+              ],
+              "surface_quality": [
+                "soft",
+                "rough"
+              ],
+              "lighting": [
+                "natural light",
+                "low key",
+                "dramatic lighting"
+              ],
+              "color": [
+                "green",
+                "dark palette",
+                "muted"
+              ],
+              "composition": [
+                "wide shot",
+                "centered"
+              ],
+              "mood": [
+                "mysterious",
+                "dreamlike",
+                "calm"
+              ],
+              "era": [
+                "timeless"
+              ],
+              "character_type": [
+                "human"
+              ],
+              "utility": [
+                "environment reference",
+                "mood reference",
+                "composition reference",
+                "character reference"
+              ],
+              "notable_objects": [
+                "sword"
+              ],
+              "search_tags": [
+                "environment",
+                "character",
+                "landscape",
+                "screenshot",
+                "film",
+                "worldbuilding",
+                "forest",
+                "nature",
+                "outdoor",
+                "fantasy",
+                "organic",
+                "foliage",
+                "stone",
+                "metal",
+                "natural light",
+                "low key",
+                "dramatic lighting",
+                "green",
+                "dark palette",
+                "muted",
+                "wide shot",
+                "centered",
+                "mysterious",
+                "dreamlike",
+                "environment reference",
+                "mood reference",
+                "composition reference",
+                "sword"
+              ],
+              "cleanup_suggestions": [],
+              "confidence": 0.9,
+              "review_needed": true,
+              "metadata_source": "codex-visual:eagle-kit"
+            }
+          }
+        },
+        "normalized_response": {
+          "description": "A fantasy film still in a dense green forest, with a human figure resting on moss beside an upright sword under low natural light.",
+          "primary_subject": "environment",
+          "secondary_subjects": [
+            "character",
+            "landscape"
+          ],
+          "content_type": "environment",
+          "medium": "screenshot",
+          "domain": [
+            "film",
+            "worldbuilding",
+            "reference"
+          ],
+          "setting": [
+            "forest",
+            "nature",
+            "outdoor"
+          ],
+          "style": [
+            "fantasy",
+            "organic"
+          ],
+          "materials": [
+            "foliage",
+            "stone",
+            "metal"
+          ],
+          "surface_quality": [
+            "soft",
+            "rough"
+          ],
+          "lighting": [
+            "natural light",
+            "low key",
+            "dramatic lighting"
+          ],
+          "color": [
+            "green",
+            "dark palette",
+            "muted"
+          ],
+          "composition": [
+            "wide shot",
+            "centered"
+          ],
+          "mood": [
+            "mysterious",
+            "dreamlike",
+            "calm"
+          ],
+          "era": [
+            "timeless"
+          ],
+          "character_type": [
+            "human"
+          ],
+          "utility": [
+            "environment reference",
+            "mood reference",
+            "composition reference",
+            "character reference"
+          ],
+          "notable_objects": [
+            "sword"
+          ],
+          "search_tags": [
+            "environment",
+            "character",
+            "landscape",
+            "screenshot",
+            "film",
+            "worldbuilding",
+            "forest",
+            "nature",
+            "outdoor",
+            "fantasy",
+            "organic",
+            "foliage",
+            "stone",
+            "metal",
+            "natural light",
+            "low key",
+            "dramatic lighting",
+            "green",
+            "dark palette",
+            "muted",
+            "wide shot",
+            "centered",
+            "mysterious",
+            "dreamlike",
+            "environment reference",
+            "mood reference",
+            "composition reference",
+            "sword"
+          ],
+          "cleanup_suggestions": [],
+          "confidence": 0.9,
+          "review_needed": true,
+          "metadata_source": "codex-visual:eagle-kit"
+        }
+      }
+    }
+  ],
+  "reviewed_at": "2026-05-25T05:29:00.639Z",
+  "review_summary": {
+    "approved": 3,
+    "rejected": 0,
+    "pending": 1,
+    "skipped": 0,
+    "edited": 0
+  }
+}

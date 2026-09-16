@@ -1,0 +1,3048 @@
+{
+  "kind": "eagle_search_evaluation",
+  "schema_version": 1,
+  "generated_at": "2026-05-26T01:27:59.170Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "suite": {
+    "version": "0.1.0",
+    "description": "Representative no-write search checks for Eagle metadata usefulness. Minimums are advisory and produce review warnings, not command failures.",
+    "query_count": 8
+  },
+  "source_artifacts": {
+    "snapshot": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json",
+    "proposals": [
+      "reports/eagle-ai-proposal-run-manual-codex-visual-sample-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-batch-001-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-batch-002-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-search-eval-targets-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-search-gaps-001-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-description-gaps-001-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-description-gaps-001-final-reviewed.json"
+    ],
+    "proposal_paths": [
+      "reports/eagle-ai-proposal-run-manual-codex-visual-sample-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-batch-001-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-batch-002-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-search-eval-targets-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-search-gaps-001-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-description-gaps-001-reviewed.json",
+      "reports/eagle-ai-proposal-run-codex-visual-description-gaps-001-final-reviewed.json"
+    ],
+    "taxonomy": "metadata/taxonomy.json",
+    "include_pending": false,
+    "search_index": "reports/eagle-search-index-current.json",
+    "suite": "metadata/search-eval-queries.json"
+  },
+  "summary": {
+    "document_count": 7973,
+    "query_count": 8,
+    "pass_count": 8,
+    "observed_count": 0,
+    "low_recall_count": 0,
+    "zero_result_count": 0,
+    "empty_observation_count": 0,
+    "warning_count": 0,
+    "status_counts": {
+      "pass": 8
+    }
+  },
+  "results": [
+    {
+      "id": "warm-lighting-reference",
+      "label": "Warm Lighting",
+      "query": "warm lighting",
+      "intent": "Find lighting references by a specific controlled lighting facet.",
+      "minimum_results": 5,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [],
+      "facets": [
+        "lighting:warm lighting"
+      ],
+      "result_count": 6,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "LO254IS1MBPHX",
+          "name": "99-screen_shot_2019_11_28_at_9_16_53_am_jpg",
+          "score": 103,
+          "matched_terms": [
+            "warm",
+            "lighting"
+          ],
+          "eagle_tags": [
+            "Interiors",
+            "photo",
+            "indoor",
+            "soft",
+            "warm",
+            "abstract",
+            "white",
+            "dark",
+            "clear",
+            "mantelpiece"
+          ],
+          "safe_tags": [
+            "interior",
+            "photo",
+            "indoor",
+            "domestic interior",
+            "warm lighting",
+            "soft lighting",
+            "glowing",
+            "warm palette",
+            "orange",
+            "brown"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "setting": [
+              "indoor",
+              "domestic interior"
+            ],
+            "surface_quality": [
+              "soft",
+              "reflective",
+              "smooth"
+            ],
+            "color": [
+              "warm palette",
+              "white",
+              "dark palette",
+              "orange",
+              "brown"
+            ],
+            "style": [
+              "abstract",
+              "organic"
+            ],
+            "notable_object": [
+              "table",
+              "wall"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "material": [
+              "wood",
+              "glass"
+            ],
+            "lighting": [
+              "warm lighting",
+              "soft lighting",
+              "glowing"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "cozy",
+              "dreamlike",
+              "calm"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "lighting reference",
+              "mood reference",
+              "interior reference",
+              "color reference"
+            ]
+          },
+          "description": "A warm interior photo with amber light reflections cast across the walls and ceiling above a mantelpiece, fireplace, plants, and reflective tabletop objects."
+        },
+        {
+          "eagle_id": "MFMI4V74W9QTO",
+          "name": "@liminal_s (3)",
+          "score": 98,
+          "matched_terms": [
+            "warm",
+            "lighting"
+          ],
+          "eagle_tags": [
+            "render",
+            "indoor",
+            "corridor",
+            "dim",
+            "warm",
+            "liminal",
+            "architectural",
+            "green",
+            "light",
+            "stone blocks"
+          ],
+          "safe_tags": [
+            "interior",
+            "render",
+            "indoor",
+            "hallway",
+            "stone",
+            "glass",
+            "rough",
+            "hard",
+            "warm lighting",
+            "low key"
+          ],
+          "review_tags": [],
+          "facets": {
+            "medium": [
+              "render"
+            ],
+            "setting": [
+              "indoor"
+            ],
+            "room_type": [
+              "hallway"
+            ],
+            "lighting": [
+              "low key",
+              "warm lighting",
+              "glowing"
+            ],
+            "color": [
+              "warm palette",
+              "green",
+              "muted"
+            ],
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "architecture",
+              "worldbuilding",
+              "reference"
+            ],
+            "style": [
+              "fantasy",
+              "organic"
+            ],
+            "material": [
+              "stone",
+              "glass"
+            ],
+            "surface_quality": [
+              "rough",
+              "hard",
+              "reflective"
+            ],
+            "composition": [
+              "wide shot",
+              "centered",
+              "symmetrical",
+              "eye level"
+            ],
+            "mood": [
+              "mysterious",
+              "calm"
+            ],
+            "era": [
+              "timeless"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference",
+              "composition reference"
+            ],
+            "notable_object": [
+              "floor",
+              "wall"
+            ]
+          },
+          "description": "A long stone corridor render lined with small glowing candle lights, rough block walls, green stone flooring, and a centered vanishing-point composition."
+        },
+        {
+          "eagle_id": "MLH8DBQM2UVHC",
+          "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+          "score": 84,
+          "matched_terms": [
+            "warm",
+            "lighting"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "environment",
+            "landscape",
+            "outdoor",
+            "mountain",
+            "night lighting",
+            "warm lighting",
+            "low key",
+            "glowing",
+            "cool palette",
+            "white"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "environment",
+              "landscape",
+              "architecture"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "reference",
+              "moodboard",
+              "worldbuilding"
+            ],
+            "setting": [
+              "outdoor",
+              "mountain"
+            ],
+            "style": [
+              "fantasy"
+            ],
+            "material": [
+              "stone"
+            ],
+            "surface_quality": [
+              "hard",
+              "smooth"
+            ],
+            "lighting": [
+              "night lighting",
+              "warm lighting",
+              "low key",
+              "glowing"
+            ],
+            "color": [
+              "cool palette",
+              "white",
+              "black",
+              "warm palette"
+            ],
+            "composition": [
+              "wide shot",
+              "centered"
+            ],
+            "mood": [
+              "melancholic",
+              "mysterious",
+              "dreamlike"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "mood reference"
+            ],
+            "notable_object": [
+              "light fixture"
+            ]
+          },
+          "description": "A snowy cemetery landscape at dusk or night with illuminated grave markers, a church-like building, and a mountain or cliff rising in the background."
+        },
+        {
+          "eagle_id": "LYZBSNBV9GRP3",
+          "name": "image1-1.jpg 1920×1080",
+          "score": 84,
+          "matched_terms": [
+            "warm",
+            "lighting"
+          ],
+          "eagle_tags": [
+            "Lighting and Color",
+            "Cinema"
+          ],
+          "safe_tags": [
+            "interior",
+            "environment",
+            "render",
+            "warm lighting",
+            "wide shot",
+            "industrial interior",
+            "hallway",
+            "architecture",
+            "glass",
+            "metal"
+          ],
+          "review_tags": [],
+          "facets": {
+            "domain": [
+              "film",
+              "worldbuilding",
+              "reference"
+            ],
+            "subject": [
+              "interior",
+              "architecture"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "render"
+            ],
+            "setting": [
+              "hallway",
+              "industrial interior"
+            ],
+            "style": [
+              "industrial",
+              "cinematic"
+            ],
+            "material": [
+              "glass",
+              "metal",
+              "stone"
+            ],
+            "surface_quality": [
+              "rough",
+              "reflective"
+            ],
+            "lighting": [
+              "warm lighting",
+              "low key"
+            ],
+            "color": [
+              "orange",
+              "brown",
+              "black",
+              "warm palette"
+            ],
+            "composition": [
+              "wide shot",
+              "symmetrical",
+              "centered",
+              "eye level"
+            ],
+            "mood": [
+              "mysterious",
+              "immersive"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference",
+              "composition reference"
+            ],
+            "notable_object": [
+              "corridor",
+              "glass panels",
+              "metal frame"
+            ]
+          },
+          "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces."
+        },
+        {
+          "eagle_id": "MI30PLM35LI7P",
+          "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+          "score": 51,
+          "matched_terms": [
+            "warm",
+            "lighting"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "illustration",
+            "digital art",
+            "character",
+            "fantasy",
+            "maximal",
+            "surreal",
+            "stylized",
+            "pattern",
+            "texture",
+            "warm palette"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "character",
+              "graphic"
+            ],
+            "content_type": [
+              "character"
+            ],
+            "medium": [
+              "digital art"
+            ],
+            "domain": [
+              "worldbuilding",
+              "moodboard",
+              "reference"
+            ],
+            "setting": [
+              "fantasy environment"
+            ],
+            "style": [
+              "fantasy",
+              "maximal",
+              "surreal",
+              "stylized"
+            ],
+            "material": [
+              "fabric"
+            ],
+            "surface_quality": [
+              "rough",
+              "soft"
+            ],
+            "lighting": [
+              "warm lighting",
+              "dramatic lighting"
+            ],
+            "color": [
+              "warm palette",
+              "red",
+              "orange",
+              "saturated"
+            ],
+            "composition": [
+              "side view",
+              "portrait",
+              "cluttered"
+            ],
+            "mood": [
+              "dreamlike",
+              "energetic"
+            ],
+            "era": [
+              "timeless"
+            ],
+            "utility": [
+              "texture reference",
+              "mood reference",
+              "color reference"
+            ],
+            "notable_object": [
+              "eye"
+            ]
+          },
+          "description": "A dense maximal digital fantasy illustration with a large profile character face, warm red-orange color, ornamental textures, and layered brushwork."
+        }
+      ]
+    },
+    {
+      "id": "interior-reference",
+      "label": "Interior",
+      "query": "interior",
+      "intent": "Find interior/environment references from baseline tags and enriched proposals.",
+      "minimum_results": 20,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [],
+      "facets": [
+        "subject:interior"
+      ],
+      "result_count": 245,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "score": 103,
+          "matched_terms": [
+            "interior"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "architecture",
+            "indoor",
+            "commercial interior",
+            "glass",
+            "stone",
+            "foliage",
+            "cool lighting",
+            "low key",
+            "spotlight"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "industrial",
+              "minimal"
+            ],
+            "material": [
+              "glass",
+              "stone",
+              "foliage"
+            ],
+            "surface_quality": [
+              "transparent",
+              "hard",
+              "smooth"
+            ],
+            "lighting": [
+              "cool lighting",
+              "low key",
+              "spotlight"
+            ],
+            "color": [
+              "green",
+              "dark palette",
+              "cool palette"
+            ],
+            "composition": [
+              "wide shot",
+              "centered"
+            ],
+            "mood": [
+              "mysterious",
+              "sterile"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference"
+            ],
+            "notable_object": [
+              "window",
+              "light fixture"
+            ]
+          },
+          "description": "A dark interior greenhouse or atrium-like space with glass doors, overhead spotlights, rocks, foliage, and cool green low-key illumination."
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "score": 103,
+          "matched_terms": [
+            "interior"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "installation",
+            "photo",
+            "indoor",
+            "commercial interior",
+            "glass",
+            "liquid",
+            "reflective",
+            "transparent",
+            "cool lighting"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "installation",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "production design",
+              "reference"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "immersive",
+              "high tech"
+            ],
+            "material": [
+              "glass",
+              "liquid",
+              "metal"
+            ],
+            "surface_quality": [
+              "reflective",
+              "transparent",
+              "glossy"
+            ],
+            "lighting": [
+              "cool lighting",
+              "low key"
+            ],
+            "color": [
+              "blue",
+              "cyan",
+              "green",
+              "cool palette"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "immersive",
+              "mysterious"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference"
+            ],
+            "notable_object": [
+              "screen"
+            ]
+          },
+          "description": "A dark aquarium exhibition interior with glass tanks, water, signage, reflections, and cool blue-green low-key lighting."
+        },
+        {
+          "eagle_id": "MM7OQH878DOLO",
+          "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+          "score": 103,
+          "matched_terms": [
+            "interior"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "architecture",
+            "commercial interior",
+            "glass",
+            "metal",
+            "smooth",
+            "hard",
+            "natural light",
+            "high key",
+            "bright lighting"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "minimal",
+              "high tech"
+            ],
+            "material": [
+              "glass",
+              "metal"
+            ],
+            "surface_quality": [
+              "smooth",
+              "hard",
+              "transparent"
+            ],
+            "lighting": [
+              "natural light",
+              "high key",
+              "bright lighting"
+            ],
+            "color": [
+              "blue",
+              "white",
+              "light palette"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "sterile",
+              "calm"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "composition reference",
+              "layout reference"
+            ],
+            "notable_object": [
+              "window",
+              "wall"
+            ]
+          },
+          "description": "A bright modern station-like interior with white walls, blue structural details, glass blocks, metal rails, and strong high-key daylight."
+        },
+        {
+          "eagle_id": "LO2401K91TM2F",
+          "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+          "score": 103,
+          "matched_terms": [
+            "interior"
+          ],
+          "eagle_tags": [
+            "Interiors",
+            "Sculptural",
+            "Textural",
+            "photo",
+            "indoor",
+            "low",
+            "green",
+            "blue",
+            "orange",
+            "crowd"
+          ],
+          "safe_tags": [
+            "interior",
+            "photo",
+            "fashion",
+            "commercial interior",
+            "wide shot",
+            "symmetrical",
+            "neon lighting",
+            "reflective",
+            "glossy",
+            "futuristic"
+          ],
+          "review_tags": [
+            "runway"
+          ],
+          "facets": {
+            "subject": [
+              "interior",
+              "installation",
+              "architecture"
+            ],
+            "style": [
+              "sculptural",
+              "futuristic",
+              "high tech",
+              "immersive",
+              "luxury"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "color": [
+              "green",
+              "blue",
+              "orange",
+              "cyan",
+              "high contrast",
+              "saturated"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "fashion",
+              "production design",
+              "architecture",
+              "moodboard"
+            ],
+            "material": [
+              "glass",
+              "metal"
+            ],
+            "surface_quality": [
+              "glossy",
+              "reflective",
+              "smooth"
+            ],
+            "lighting": [
+              "neon lighting",
+              "dramatic lighting",
+              "cool lighting",
+              "bright lighting"
+            ],
+            "composition": [
+              "wide shot",
+              "symmetrical",
+              "centered",
+              "eye level"
+            ],
+            "mood": [
+              "immersive",
+              "energetic",
+              "luxurious"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "composition reference",
+              "mood reference"
+            ],
+            "notable_object": [
+              "floor",
+              "screen",
+              "light fixture"
+            ]
+          },
+          "description": "A photo of a fashion runway inside a reflective tunnel-like interior, with an audience seated along both sides and saturated city-light graphics wrapping the walls and floor."
+        },
+        {
+          "eagle_id": "LO254IS1MBPHX",
+          "name": "99-screen_shot_2019_11_28_at_9_16_53_am_jpg",
+          "score": 103,
+          "matched_terms": [
+            "interior"
+          ],
+          "eagle_tags": [
+            "Interiors",
+            "photo",
+            "indoor",
+            "soft",
+            "warm",
+            "abstract",
+            "white",
+            "dark",
+            "clear",
+            "mantelpiece"
+          ],
+          "safe_tags": [
+            "interior",
+            "photo",
+            "indoor",
+            "domestic interior",
+            "warm lighting",
+            "soft lighting",
+            "glowing",
+            "warm palette",
+            "orange",
+            "brown"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "setting": [
+              "indoor",
+              "domestic interior"
+            ],
+            "surface_quality": [
+              "soft",
+              "reflective",
+              "smooth"
+            ],
+            "color": [
+              "warm palette",
+              "white",
+              "dark palette",
+              "orange",
+              "brown"
+            ],
+            "style": [
+              "abstract",
+              "organic"
+            ],
+            "notable_object": [
+              "table",
+              "wall"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "material": [
+              "wood",
+              "glass"
+            ],
+            "lighting": [
+              "warm lighting",
+              "soft lighting",
+              "glowing"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "cozy",
+              "dreamlike",
+              "calm"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "lighting reference",
+              "mood reference",
+              "interior reference",
+              "color reference"
+            ]
+          },
+          "description": "A warm interior photo with amber light reflections cast across the walls and ceiling above a mantelpiece, fireplace, plants, and reflective tabletop objects."
+        }
+      ]
+    },
+    {
+      "id": "material-glass",
+      "label": "Glass Material",
+      "query": "glass",
+      "intent": "Find material references through material facets.",
+      "minimum_results": 5,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [],
+      "facets": [
+        "material:glass"
+      ],
+      "result_count": 20,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "score": 103,
+          "matched_terms": [
+            "glass"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "architecture",
+            "indoor",
+            "commercial interior",
+            "glass",
+            "stone",
+            "foliage",
+            "cool lighting",
+            "low key",
+            "spotlight"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "industrial",
+              "minimal"
+            ],
+            "material": [
+              "glass",
+              "stone",
+              "foliage"
+            ],
+            "surface_quality": [
+              "transparent",
+              "hard",
+              "smooth"
+            ],
+            "lighting": [
+              "cool lighting",
+              "low key",
+              "spotlight"
+            ],
+            "color": [
+              "green",
+              "dark palette",
+              "cool palette"
+            ],
+            "composition": [
+              "wide shot",
+              "centered"
+            ],
+            "mood": [
+              "mysterious",
+              "sterile"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference"
+            ],
+            "notable_object": [
+              "window",
+              "light fixture"
+            ]
+          },
+          "description": "A dark interior greenhouse or atrium-like space with glass doors, overhead spotlights, rocks, foliage, and cool green low-key illumination."
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "score": 103,
+          "matched_terms": [
+            "glass"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "installation",
+            "photo",
+            "indoor",
+            "commercial interior",
+            "glass",
+            "liquid",
+            "reflective",
+            "transparent",
+            "cool lighting"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "installation",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "production design",
+              "reference"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "immersive",
+              "high tech"
+            ],
+            "material": [
+              "glass",
+              "liquid",
+              "metal"
+            ],
+            "surface_quality": [
+              "reflective",
+              "transparent",
+              "glossy"
+            ],
+            "lighting": [
+              "cool lighting",
+              "low key"
+            ],
+            "color": [
+              "blue",
+              "cyan",
+              "green",
+              "cool palette"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "immersive",
+              "mysterious"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference"
+            ],
+            "notable_object": [
+              "screen"
+            ]
+          },
+          "description": "A dark aquarium exhibition interior with glass tanks, water, signage, reflections, and cool blue-green low-key lighting."
+        },
+        {
+          "eagle_id": "MM7OQH878DOLO",
+          "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+          "score": 103,
+          "matched_terms": [
+            "glass"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "architecture",
+            "commercial interior",
+            "glass",
+            "metal",
+            "smooth",
+            "hard",
+            "natural light",
+            "high key",
+            "bright lighting"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "minimal",
+              "high tech"
+            ],
+            "material": [
+              "glass",
+              "metal"
+            ],
+            "surface_quality": [
+              "smooth",
+              "hard",
+              "transparent"
+            ],
+            "lighting": [
+              "natural light",
+              "high key",
+              "bright lighting"
+            ],
+            "color": [
+              "blue",
+              "white",
+              "light palette"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "sterile",
+              "calm"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "composition reference",
+              "layout reference"
+            ],
+            "notable_object": [
+              "window",
+              "wall"
+            ]
+          },
+          "description": "A bright modern station-like interior with white walls, blue structural details, glass blocks, metal rails, and strong high-key daylight."
+        },
+        {
+          "eagle_id": "LYZBSNBV9GRP3",
+          "name": "image1-1.jpg 1920×1080",
+          "score": 103,
+          "matched_terms": [
+            "glass"
+          ],
+          "eagle_tags": [
+            "Lighting and Color",
+            "Cinema"
+          ],
+          "safe_tags": [
+            "interior",
+            "environment",
+            "render",
+            "warm lighting",
+            "wide shot",
+            "industrial interior",
+            "hallway",
+            "architecture",
+            "glass",
+            "metal"
+          ],
+          "review_tags": [],
+          "facets": {
+            "domain": [
+              "film",
+              "worldbuilding",
+              "reference"
+            ],
+            "subject": [
+              "interior",
+              "architecture"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "render"
+            ],
+            "setting": [
+              "hallway",
+              "industrial interior"
+            ],
+            "style": [
+              "industrial",
+              "cinematic"
+            ],
+            "material": [
+              "glass",
+              "metal",
+              "stone"
+            ],
+            "surface_quality": [
+              "rough",
+              "reflective"
+            ],
+            "lighting": [
+              "warm lighting",
+              "low key"
+            ],
+            "color": [
+              "orange",
+              "brown",
+              "black",
+              "warm palette"
+            ],
+            "composition": [
+              "wide shot",
+              "symmetrical",
+              "centered",
+              "eye level"
+            ],
+            "mood": [
+              "mysterious",
+              "immersive"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference",
+              "composition reference"
+            ],
+            "notable_object": [
+              "corridor",
+              "glass panels",
+              "metal frame"
+            ]
+          },
+          "description": "A symmetrical amber-lit industrial corridor with glass side panels, dark metal framing, and rough stone wall surfaces."
+        },
+        {
+          "eagle_id": "MFMI4V74W9QTO",
+          "name": "@liminal_s (3)",
+          "score": 101,
+          "matched_terms": [
+            "glass"
+          ],
+          "eagle_tags": [
+            "render",
+            "indoor",
+            "corridor",
+            "dim",
+            "warm",
+            "liminal",
+            "architectural",
+            "green",
+            "light",
+            "stone blocks"
+          ],
+          "safe_tags": [
+            "interior",
+            "render",
+            "indoor",
+            "hallway",
+            "stone",
+            "glass",
+            "rough",
+            "hard",
+            "warm lighting",
+            "low key"
+          ],
+          "review_tags": [],
+          "facets": {
+            "medium": [
+              "render"
+            ],
+            "setting": [
+              "indoor"
+            ],
+            "room_type": [
+              "hallway"
+            ],
+            "lighting": [
+              "low key",
+              "warm lighting",
+              "glowing"
+            ],
+            "color": [
+              "warm palette",
+              "green",
+              "muted"
+            ],
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "architecture",
+              "worldbuilding",
+              "reference"
+            ],
+            "style": [
+              "fantasy",
+              "organic"
+            ],
+            "material": [
+              "stone",
+              "glass"
+            ],
+            "surface_quality": [
+              "rough",
+              "hard",
+              "reflective"
+            ],
+            "composition": [
+              "wide shot",
+              "centered",
+              "symmetrical",
+              "eye level"
+            ],
+            "mood": [
+              "mysterious",
+              "calm"
+            ],
+            "era": [
+              "timeless"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference",
+              "composition reference"
+            ],
+            "notable_object": [
+              "floor",
+              "wall"
+            ]
+          },
+          "description": "A long stone corridor render lined with small glowing candle lights, rough block walls, green stone flooring, and a centered vanishing-point composition."
+        }
+      ]
+    },
+    {
+      "id": "composition-wide-shot",
+      "label": "Wide Shot",
+      "query": "wide shot",
+      "intent": "Find composition references.",
+      "minimum_results": 5,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [],
+      "facets": [
+        "composition:wide shot"
+      ],
+      "result_count": 14,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "LO254IS1MBPHX",
+          "name": "99-screen_shot_2019_11_28_at_9_16_53_am_jpg",
+          "score": 81,
+          "matched_terms": [
+            "wide",
+            "shot"
+          ],
+          "eagle_tags": [
+            "Interiors",
+            "photo",
+            "indoor",
+            "soft",
+            "warm",
+            "abstract",
+            "white",
+            "dark",
+            "clear",
+            "mantelpiece"
+          ],
+          "safe_tags": [
+            "interior",
+            "photo",
+            "indoor",
+            "domestic interior",
+            "warm lighting",
+            "soft lighting",
+            "glowing",
+            "warm palette",
+            "orange",
+            "brown"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "setting": [
+              "indoor",
+              "domestic interior"
+            ],
+            "surface_quality": [
+              "soft",
+              "reflective",
+              "smooth"
+            ],
+            "color": [
+              "warm palette",
+              "white",
+              "dark palette",
+              "orange",
+              "brown"
+            ],
+            "style": [
+              "abstract",
+              "organic"
+            ],
+            "notable_object": [
+              "table",
+              "wall"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "material": [
+              "wood",
+              "glass"
+            ],
+            "lighting": [
+              "warm lighting",
+              "soft lighting",
+              "glowing"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "cozy",
+              "dreamlike",
+              "calm"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "lighting reference",
+              "mood reference",
+              "interior reference",
+              "color reference"
+            ]
+          },
+          "description": "A warm interior photo with amber light reflections cast across the walls and ceiling above a mantelpiece, fireplace, plants, and reflective tabletop objects."
+        },
+        {
+          "eagle_id": "LVGK3FGBYYWCC",
+          "name": "Posts liked by sam @cyberjock11  X",
+          "score": 81,
+          "matched_terms": [
+            "wide",
+            "shot"
+          ],
+          "eagle_tags": [
+            "Cyber hyper reality",
+            "Video Game Art",
+            "Media Art",
+            "screenshot",
+            "virtual space",
+            "uniform",
+            "pixelated",
+            "light-colored",
+            "dark green",
+            "light blue"
+          ],
+          "safe_tags": [
+            "screenshot",
+            "video game",
+            "virtual environment",
+            "simulation",
+            "game-like",
+            "pixelated",
+            "synthetic",
+            "green",
+            "pink",
+            "blue"
+          ],
+          "review_tags": [
+            "cyber reality"
+          ],
+          "facets": {
+            "domain": [
+              "video game",
+              "worldbuilding",
+              "reference"
+            ],
+            "medium": [
+              "screenshot"
+            ],
+            "character_type": [
+              "uniform"
+            ],
+            "style": [
+              "pixelated",
+              "cyber reality",
+              "simulation",
+              "game like",
+              "synthetic"
+            ],
+            "color": [
+              "light palette",
+              "green",
+              "blue",
+              "pink",
+              "pastel"
+            ],
+            "notable_object": [
+              "slot machine",
+              "screen"
+            ],
+            "subject": [
+              "interface",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "setting": [
+              "virtual environment"
+            ],
+            "lighting": [
+              "even lighting",
+              "soft lighting"
+            ],
+            "composition": [
+              "wide shot",
+              "centered",
+              "front view"
+            ],
+            "mood": [
+              "immersive",
+              "dreamlike"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "composition reference",
+              "ui reference"
+            ]
+          },
+          "description": "A first-person pixelated video game screenshot showing recursive rectangular map-like frames receding into a synthetic virtual space with pastel block structures and an inventory bar."
+        },
+        {
+          "eagle_id": "MPGJ1R1KTQXC0",
+          "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+          "score": 77,
+          "matched_terms": [
+            "wide",
+            "shot"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "graphic",
+            "photo",
+            "pattern",
+            "outdoor",
+            "urban",
+            "animal",
+            "wall",
+            "blue",
+            "cyan",
+            "green"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "graphic",
+              "animal",
+              "wall"
+            ],
+            "content_type": [
+              "object"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "outdoor",
+              "urban"
+            ],
+            "style": [
+              "graphic",
+              "pattern"
+            ],
+            "surface_quality": [
+              "smooth"
+            ],
+            "lighting": [
+              "natural light",
+              "even lighting"
+            ],
+            "color": [
+              "blue",
+              "cyan",
+              "green",
+              "white"
+            ],
+            "composition": [
+              "wide shot",
+              "centered",
+              "front view"
+            ],
+            "mood": [
+              "playful"
+            ],
+            "utility": [
+              "color reference",
+              "composition reference",
+              "mood reference"
+            ],
+            "notable_object": [
+              "wall"
+            ]
+          },
+          "description": "An outdoor photo of a large blue wall mural with repeated ducks, water splashes, plants, and butterfly motifs arranged as a flat graphic scene."
+        },
+        {
+          "eagle_id": "MI30PG4J83F8P",
+          "name": "@_GVNTHER_ Excalibur (1981)",
+          "score": 77,
+          "matched_terms": [
+            "wide",
+            "shot"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "environment",
+            "character",
+            "screenshot",
+            "film",
+            "worldbuilding",
+            "forest",
+            "nature",
+            "outdoor",
+            "fantasy",
+            "organic"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "environment",
+              "character",
+              "landscape"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "screenshot"
+            ],
+            "domain": [
+              "film",
+              "worldbuilding",
+              "reference"
+            ],
+            "setting": [
+              "forest",
+              "nature",
+              "outdoor"
+            ],
+            "style": [
+              "fantasy",
+              "organic"
+            ],
+            "material": [
+              "foliage",
+              "stone",
+              "metal"
+            ],
+            "surface_quality": [
+              "soft",
+              "rough"
+            ],
+            "lighting": [
+              "natural light",
+              "low key",
+              "dramatic lighting"
+            ],
+            "color": [
+              "green",
+              "dark palette",
+              "muted"
+            ],
+            "composition": [
+              "wide shot",
+              "centered"
+            ],
+            "mood": [
+              "mysterious",
+              "dreamlike",
+              "calm"
+            ],
+            "era": [
+              "timeless"
+            ],
+            "utility": [
+              "environment reference",
+              "mood reference",
+              "composition reference",
+              "character reference"
+            ],
+            "notable_object": [
+              "sword"
+            ],
+            "character_type": [
+              "human"
+            ]
+          },
+          "description": "A fantasy film still in a dense green forest, with a human figure resting on moss beside an upright sword under low natural light."
+        },
+        {
+          "eagle_id": "MI30PHQ9RW6NB",
+          "name": "@_narwhal____",
+          "score": 77,
+          "matched_terms": [
+            "wide",
+            "shot"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "architecture",
+            "indoor",
+            "commercial interior",
+            "glass",
+            "stone",
+            "foliage",
+            "cool lighting",
+            "low key",
+            "spotlight"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "industrial",
+              "minimal"
+            ],
+            "material": [
+              "glass",
+              "stone",
+              "foliage"
+            ],
+            "surface_quality": [
+              "transparent",
+              "hard",
+              "smooth"
+            ],
+            "lighting": [
+              "cool lighting",
+              "low key",
+              "spotlight"
+            ],
+            "color": [
+              "green",
+              "dark palette",
+              "cool palette"
+            ],
+            "composition": [
+              "wide shot",
+              "centered"
+            ],
+            "mood": [
+              "mysterious",
+              "sterile"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference"
+            ],
+            "notable_object": [
+              "window",
+              "light fixture"
+            ]
+          },
+          "description": "A dark interior greenhouse or atrium-like space with glass doors, overhead spotlights, rocks, foliage, and cool green low-key illumination."
+        }
+      ]
+    },
+    {
+      "id": "utility-material-reference",
+      "label": "Material Reference",
+      "query": "material reference",
+      "intent": "Check utility tags from reviewed AI/Codex proposal metadata.",
+      "minimum_results": 1,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [],
+      "facets": [
+        "utility:material reference"
+      ],
+      "result_count": 9,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "MMAJI5HSB6X10",
+          "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+          "score": 91,
+          "matched_terms": [
+            "material",
+            "reference"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "architecture",
+            "photo",
+            "pattern",
+            "urban",
+            "residential",
+            "outdoor",
+            "metal",
+            "worn",
+            "hard",
+            "white"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "architecture",
+              "pattern"
+            ],
+            "content_type": [
+              "object"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "urban",
+              "residential",
+              "outdoor"
+            ],
+            "style": [
+              "organic",
+              "sculptural"
+            ],
+            "material": [
+              "metal"
+            ],
+            "surface_quality": [
+              "worn",
+              "hard"
+            ],
+            "lighting": [
+              "natural light",
+              "even lighting"
+            ],
+            "color": [
+              "white",
+              "black",
+              "grey",
+              "muted"
+            ],
+            "composition": [
+              "close up",
+              "front view"
+            ],
+            "mood": [
+              "calm"
+            ],
+            "utility": [
+              "material reference",
+              "texture reference",
+              "composition reference"
+            ],
+            "notable_object": [
+              "line"
+            ]
+          },
+          "description": "A photo collage of decorative metal balcony and window railings, showing white and dark ornamental scrollwork patterns against residential exterior surfaces."
+        },
+        {
+          "eagle_id": "MLH8DCEHEAID4",
+          "name": "@_narwhal____",
+          "score": 91,
+          "matched_terms": [
+            "material",
+            "reference"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "interior",
+            "installation",
+            "photo",
+            "indoor",
+            "commercial interior",
+            "glass",
+            "liquid",
+            "reflective",
+            "transparent",
+            "cool lighting"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "interior",
+              "installation",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "production design",
+              "reference"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "style": [
+              "immersive",
+              "high tech"
+            ],
+            "material": [
+              "glass",
+              "liquid",
+              "metal"
+            ],
+            "surface_quality": [
+              "reflective",
+              "transparent",
+              "glossy"
+            ],
+            "lighting": [
+              "cool lighting",
+              "low key"
+            ],
+            "color": [
+              "blue",
+              "cyan",
+              "green",
+              "cool palette"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "immersive",
+              "mysterious"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference"
+            ],
+            "notable_object": [
+              "screen"
+            ]
+          },
+          "description": "A dark aquarium exhibition interior with glass tanks, water, signage, reflections, and cool blue-green low-key lighting."
+        },
+        {
+          "eagle_id": "MI30PI2566OKC",
+          "name": "@_narwhal____ (2)",
+          "score": 91,
+          "matched_terms": [
+            "material",
+            "reference"
+          ],
+          "eagle_tags": [],
+          "safe_tags": [
+            "architecture",
+            "landscape",
+            "outdoor",
+            "nature",
+            "stone",
+            "foliage",
+            "liquid",
+            "reflective",
+            "natural light",
+            "soft lighting"
+          ],
+          "review_tags": [],
+          "facets": {
+            "subject": [
+              "landscape",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "domain": [
+              "architecture",
+              "reference",
+              "moodboard"
+            ],
+            "setting": [
+              "outdoor",
+              "nature"
+            ],
+            "style": [
+              "organic"
+            ],
+            "material": [
+              "stone",
+              "foliage",
+              "liquid"
+            ],
+            "surface_quality": [
+              "reflective",
+              "smooth",
+              "rough"
+            ],
+            "lighting": [
+              "natural light",
+              "soft lighting"
+            ],
+            "color": [
+              "green",
+              "cool palette",
+              "muted"
+            ],
+            "composition": [
+              "wide shot",
+              "eye level"
+            ],
+            "mood": [
+              "calm",
+              "dreamlike"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "material reference",
+              "lighting reference"
+            ],
+            "notable_object": [
+              "tree",
+              "window"
+            ]
+          },
+          "description": "A garden courtyard or pond environment with rocks, lily pads, reflective water, foliage, trees, and arched building windows in soft natural light."
+        },
+        {
+          "eagle_id": "MFMI4V74W9QTO",
+          "name": "@liminal_s (3)",
+          "score": 91,
+          "matched_terms": [
+            "material",
+            "reference"
+          ],
+          "eagle_tags": [
+            "render",
+            "indoor",
+            "corridor",
+            "dim",
+            "warm",
+            "liminal",
+            "architectural",
+            "green",
+            "light",
+            "stone blocks"
+          ],
+          "safe_tags": [
+            "interior",
+            "render",
+            "indoor",
+            "hallway",
+            "stone",
+            "glass",
+            "rough",
+            "hard",
+            "warm lighting",
+            "low key"
+          ],
+          "review_tags": [],
+          "facets": {
+            "medium": [
+              "render"
+            ],
+            "setting": [
+              "indoor"
+            ],
+            "room_type": [
+              "hallway"
+            ],
+            "lighting": [
+              "low key",
+              "warm lighting",
+              "glowing"
+            ],
+            "color": [
+              "warm palette",
+              "green",
+              "muted"
+            ],
+            "subject": [
+              "interior",
+              "architecture",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "architecture",
+              "worldbuilding",
+              "reference"
+            ],
+            "style": [
+              "fantasy",
+              "organic"
+            ],
+            "material": [
+              "stone",
+              "glass"
+            ],
+            "surface_quality": [
+              "rough",
+              "hard",
+              "reflective"
+            ],
+            "composition": [
+              "wide shot",
+              "centered",
+              "symmetrical",
+              "eye level"
+            ],
+            "mood": [
+              "mysterious",
+              "calm"
+            ],
+            "era": [
+              "timeless"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "material reference",
+              "composition reference"
+            ],
+            "notable_object": [
+              "floor",
+              "wall"
+            ]
+          },
+          "description": "A long stone corridor render lined with small glowing candle lights, rough block walls, green stone flooring, and a centered vanishing-point composition."
+        },
+        {
+          "eagle_id": "LO2401K9BHO4N",
+          "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+          "score": 91,
+          "matched_terms": [
+            "material",
+            "reference"
+          ],
+          "eagle_tags": [
+            "Textural",
+            "Sculptural",
+            "render",
+            "studio",
+            "bright",
+            "clear",
+            "transparent",
+            "robot figurine",
+            "plastic",
+            "components"
+          ],
+          "safe_tags": [
+            "object",
+            "robot",
+            "photo",
+            "transparent",
+            "plastic",
+            "glossy",
+            "front view",
+            "centered",
+            "full body",
+            "armor"
+          ],
+          "review_tags": [],
+          "facets": {
+            "style": [
+              "sculptural",
+              "sci fi",
+              "high tech"
+            ],
+            "medium": [
+              "render",
+              "texture",
+              "photo"
+            ],
+            "room_type": [
+              "studio"
+            ],
+            "lighting": [
+              "bright lighting",
+              "even lighting",
+              "soft lighting"
+            ],
+            "surface_quality": [
+              "transparent",
+              "glossy",
+              "hard",
+              "smooth"
+            ],
+            "material": [
+              "plastic",
+              "metal"
+            ],
+            "subject": [
+              "object",
+              "character",
+              "robot"
+            ],
+            "content_type": [
+              "object"
+            ],
+            "domain": [
+              "product design",
+              "reference",
+              "worldbuilding"
+            ],
+            "setting": [
+              "indoor"
+            ],
+            "color": [
+              "grey",
+              "yellow",
+              "red",
+              "blue"
+            ],
+            "composition": [
+              "front view",
+              "centered",
+              "eye level"
+            ],
+            "utility": [
+              "character reference",
+              "material reference"
+            ],
+            "notable_object": [
+              "shell"
+            ],
+            "character_type": [
+              "robot",
+              "armor",
+              "full body"
+            ]
+          },
+          "description": "A studio product photo of a transparent plastic robot action figure with visible internal parts, colored armor panels, and a centered full-body front view."
+        }
+      ]
+    },
+    {
+      "id": "review-only-runway",
+      "label": "Runway Review Tag",
+      "query": "runway",
+      "intent": "Confirm retained review-only tags remain searchable without becoming Eagle write candidates.",
+      "minimum_results": 1,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [
+        "runway"
+      ],
+      "facets": [],
+      "result_count": 1,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "LO2401K91TM2F",
+          "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+          "score": 92,
+          "matched_terms": [
+            "runway"
+          ],
+          "eagle_tags": [
+            "Interiors",
+            "Sculptural",
+            "Textural",
+            "photo",
+            "indoor",
+            "low",
+            "green",
+            "blue",
+            "orange",
+            "crowd"
+          ],
+          "safe_tags": [
+            "interior",
+            "photo",
+            "fashion",
+            "commercial interior",
+            "wide shot",
+            "symmetrical",
+            "neon lighting",
+            "reflective",
+            "glossy",
+            "futuristic"
+          ],
+          "review_tags": [
+            "runway"
+          ],
+          "facets": {
+            "subject": [
+              "interior",
+              "installation",
+              "architecture"
+            ],
+            "style": [
+              "sculptural",
+              "futuristic",
+              "high tech",
+              "immersive",
+              "luxury"
+            ],
+            "medium": [
+              "photo"
+            ],
+            "setting": [
+              "indoor",
+              "commercial interior"
+            ],
+            "color": [
+              "green",
+              "blue",
+              "orange",
+              "cyan",
+              "high contrast",
+              "saturated"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "domain": [
+              "fashion",
+              "production design",
+              "architecture",
+              "moodboard"
+            ],
+            "material": [
+              "glass",
+              "metal"
+            ],
+            "surface_quality": [
+              "glossy",
+              "reflective",
+              "smooth"
+            ],
+            "lighting": [
+              "neon lighting",
+              "dramatic lighting",
+              "cool lighting",
+              "bright lighting"
+            ],
+            "composition": [
+              "wide shot",
+              "symmetrical",
+              "centered",
+              "eye level"
+            ],
+            "mood": [
+              "immersive",
+              "energetic",
+              "luxurious"
+            ],
+            "utility": [
+              "environment reference",
+              "lighting reference",
+              "composition reference",
+              "mood reference"
+            ],
+            "notable_object": [
+              "floor",
+              "screen",
+              "light fixture"
+            ]
+          },
+          "description": "A photo of a fashion runway inside a reflective tunnel-like interior, with an audience seated along both sides and saturated city-light graphics wrapping the walls and floor."
+        }
+      ]
+    },
+    {
+      "id": "domain-video-game",
+      "label": "Video Game",
+      "query": "video game",
+      "intent": "Find domain/use-case references.",
+      "minimum_results": 5,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [],
+      "facets": [
+        "domain:video game"
+      ],
+      "result_count": 401,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "LVGK3FGBYYWCC",
+          "name": "Posts liked by sam @cyberjock11  X",
+          "score": 91,
+          "matched_terms": [
+            "video",
+            "game"
+          ],
+          "eagle_tags": [
+            "Cyber hyper reality",
+            "Video Game Art",
+            "Media Art",
+            "screenshot",
+            "virtual space",
+            "uniform",
+            "pixelated",
+            "light-colored",
+            "dark green",
+            "light blue"
+          ],
+          "safe_tags": [
+            "screenshot",
+            "video game",
+            "virtual environment",
+            "simulation",
+            "game-like",
+            "pixelated",
+            "synthetic",
+            "green",
+            "pink",
+            "blue"
+          ],
+          "review_tags": [
+            "cyber reality"
+          ],
+          "facets": {
+            "domain": [
+              "video game",
+              "worldbuilding",
+              "reference"
+            ],
+            "medium": [
+              "screenshot"
+            ],
+            "character_type": [
+              "uniform"
+            ],
+            "style": [
+              "pixelated",
+              "cyber reality",
+              "simulation",
+              "game like",
+              "synthetic"
+            ],
+            "color": [
+              "light palette",
+              "green",
+              "blue",
+              "pink",
+              "pastel"
+            ],
+            "notable_object": [
+              "slot machine",
+              "screen"
+            ],
+            "subject": [
+              "interface",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "setting": [
+              "virtual environment"
+            ],
+            "lighting": [
+              "even lighting",
+              "soft lighting"
+            ],
+            "composition": [
+              "wide shot",
+              "centered",
+              "front view"
+            ],
+            "mood": [
+              "immersive",
+              "dreamlike"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "composition reference",
+              "ui reference"
+            ]
+          },
+          "description": "A first-person pixelated video game screenshot showing recursive rectangular map-like frames receding into a synthetic virtual space with pastel block structures and an inventory bar."
+        },
+        {
+          "eagle_id": "LVGM3K2DO1JY3",
+          "name": "@kikillo imaginary video game of the day",
+          "score": 67,
+          "matched_terms": [
+            "video",
+            "game"
+          ],
+          "eagle_tags": [
+            "Video Game Art",
+            "Video game graphic design",
+            "Creature/Clothing",
+            "Anime",
+            "screenshot",
+            "outdoor",
+            "daytime",
+            "video game",
+            "female character",
+            "sword"
+          ],
+          "safe_tags": [],
+          "review_tags": [],
+          "facets": {
+            "domain": [
+              "video game"
+            ],
+            "style": [
+              "anime"
+            ],
+            "medium": [
+              "screenshot"
+            ],
+            "setting": [
+              "outdoor"
+            ],
+            "notable_object": [
+              "sword"
+            ],
+            "content_type": [
+              "interface"
+            ],
+            "color": [
+              "pink",
+              "brown",
+              "blue",
+              "orange",
+              "green",
+              "purple",
+              "red"
+            ]
+          },
+          "description": "A video game screenshot shows a blonde female character in a pink top and brown armor holding a sword. She is facing a blue, bipedal creature with large eyes and orange spikes on its head. The setting is an outdoor area with green ground an"
+        },
+        {
+          "eagle_id": "LVGM3K2DDZ2WC",
+          "name": "@kikillo imaginary video game of the day (2)",
+          "score": 67,
+          "matched_terms": [
+            "video",
+            "game"
+          ],
+          "eagle_tags": [
+            "Video Game Art",
+            "Video game graphic design",
+            "render",
+            "outdoor",
+            "video game",
+            "red",
+            "blue",
+            "orange",
+            "purple-pink",
+            "white"
+          ],
+          "safe_tags": [],
+          "review_tags": [],
+          "facets": {
+            "domain": [
+              "video game"
+            ],
+            "medium": [
+              "render"
+            ],
+            "setting": [
+              "outdoor"
+            ],
+            "color": [
+              "red",
+              "blue",
+              "orange",
+              "white",
+              "green"
+            ],
+            "subject": [
+              "creature"
+            ],
+            "notable_object": [
+              "sky"
+            ]
+          },
+          "description": "The image displays a 3D rendered scene from what appears to be a video game, featuring two main characters. On the left, a female character with blonde hair is dressed in a red strapless top and skirt, holding an object with two strings and"
+        },
+        {
+          "eagle_id": "LVGLLFN9V3ARX",
+          "name": "@GamesCityscapes Star Wars Galactic Battlegrounds 2001Developed",
+          "score": 62,
+          "matched_terms": [
+            "video",
+            "game"
+          ],
+          "eagle_tags": [
+            "Video Game Art",
+            "screenshot",
+            "battle",
+            "base construction",
+            "overhead",
+            "daylight",
+            "soft",
+            "real-time strategy",
+            "video game",
+            "futuristic"
+          ],
+          "safe_tags": [],
+          "review_tags": [],
+          "facets": {
+            "domain": [
+              "video game",
+              "architecture"
+            ],
+            "medium": [
+              "screenshot"
+            ],
+            "composition": [
+              "top down",
+              "isometric"
+            ],
+            "lighting": [
+              "natural light"
+            ],
+            "surface_quality": [
+              "soft"
+            ],
+            "era": [
+              "futuristic"
+            ],
+            "color": [
+              "blue",
+              "brown",
+              "green"
+            ],
+            "subject": [
+              "interface"
+            ]
+          },
+          "description": "This is a full-screen screenshot from a real-time strategy video game, depicting a battle or base construction scene. The upper two-thirds of the image show a detailed isometric view of futuristic buildings, some emitting light blue electri"
+        },
+        {
+          "eagle_id": "LXL43Q5TCLFGQ",
+          "name": "@urmeinong old game mockup development (3)",
+          "score": 62,
+          "matched_terms": [
+            "video",
+            "game"
+          ],
+          "eagle_tags": [
+            "3d Art",
+            "Video Game Art",
+            "screenshot",
+            "street",
+            "late evening",
+            "video game",
+            "brown",
+            "green",
+            "dark",
+            "gray"
+          ],
+          "safe_tags": [],
+          "review_tags": [],
+          "facets": {
+            "domain": [
+              "video game",
+              "architecture"
+            ],
+            "medium": [
+              "screenshot"
+            ],
+            "setting": [
+              "urban"
+            ],
+            "color": [
+              "brown",
+              "green",
+              "dark palette",
+              "grey"
+            ]
+          },
+          "description": "This is a low-resolution screenshot of a video game, possibly a mockup. The scene depicts a village street viewed from a first-person perspective. The foreground includes a cobblestone path flanked by rough, stone-textured walls. In the dis"
+        }
+      ]
+    },
+    {
+      "id": "cyber-reality",
+      "label": "Cyber Reality",
+      "query": "cyber reality",
+      "intent": "Probe the custom umbrella aesthetic; zero or low recall means it needs curated enrichment.",
+      "minimum_results": 1,
+      "all": false,
+      "tags": [],
+      "safe_tags": [],
+      "review_tags": [],
+      "facets": [
+        "style:cyber reality"
+      ],
+      "result_count": 1,
+      "status": "pass",
+      "top_results": [
+        {
+          "eagle_id": "LVGK3FGBYYWCC",
+          "name": "Posts liked by sam @cyberjock11  X",
+          "score": 72,
+          "matched_terms": [
+            "cyber",
+            "reality"
+          ],
+          "eagle_tags": [
+            "Cyber hyper reality",
+            "Video Game Art",
+            "Media Art",
+            "screenshot",
+            "virtual space",
+            "uniform",
+            "pixelated",
+            "light-colored",
+            "dark green",
+            "light blue"
+          ],
+          "safe_tags": [
+            "screenshot",
+            "video game",
+            "virtual environment",
+            "simulation",
+            "game-like",
+            "pixelated",
+            "synthetic",
+            "green",
+            "pink",
+            "blue"
+          ],
+          "review_tags": [
+            "cyber reality"
+          ],
+          "facets": {
+            "domain": [
+              "video game",
+              "worldbuilding",
+              "reference"
+            ],
+            "medium": [
+              "screenshot"
+            ],
+            "character_type": [
+              "uniform"
+            ],
+            "style": [
+              "pixelated",
+              "cyber reality",
+              "simulation",
+              "game like",
+              "synthetic"
+            ],
+            "color": [
+              "light palette",
+              "green",
+              "blue",
+              "pink",
+              "pastel"
+            ],
+            "notable_object": [
+              "slot machine",
+              "screen"
+            ],
+            "subject": [
+              "interface",
+              "environment"
+            ],
+            "content_type": [
+              "environment"
+            ],
+            "setting": [
+              "virtual environment"
+            ],
+            "lighting": [
+              "even lighting",
+              "soft lighting"
+            ],
+            "composition": [
+              "wide shot",
+              "centered",
+              "front view"
+            ],
+            "mood": [
+              "immersive",
+              "dreamlike"
+            ],
+            "era": [
+              "contemporary"
+            ],
+            "utility": [
+              "environment reference",
+              "composition reference",
+              "ui reference"
+            ]
+          },
+          "description": "A first-person pixelated video game screenshot showing recursive rectangular map-like frames receding into a synthetic virtual space with pastel block structures and an inventory bar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "kind": "eagle_review_packet",
+  "generated_at": "2026-05-23T07:36:28.233Z",
+  "source_run": {
+    "provider": "codex-manual",
+    "model": "codex-visual-review",
+    "status": "completed",
+    "taxonomy_slug": "default",
+    "taxonomy_version": "0.3.3",
+    "item_count": 3
+  },
+  "quality_summary": {
+    "item_count": 3,
+    "status_counts": {
+      "approved": 3
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 3
+    },
+    "issue_counts": {
+      "review_tags_present": 3,
+      "needs_confidence_review": 1
+    },
+    "severity_counts": {
+      "warning": 4
+    },
+    "ready_for_apply_count": 3,
+    "human_review_count": 0,
+    "error_item_count": 0
+  },
+  "summary": {
+    "item_count": 3,
+    "edit_count": 3,
+    "status_counts": {
+      "approved": 3
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 3
+    },
+    "issue_count": 4
+  },
+  "instructions": [
+    "Edit entries in the edits array, then pass this JSON to review --edits.",
+    "Only tags in safe_auto_tags can be planned by apply.",
+    "Leave uncertain or named claims in review_tags until a human explicitly promotes them.",
+    "This artifact is read-only until passed to review; it does not write to Eagle or Supabase."
+  ],
+  "items": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "status": "approved",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MPGJ1R1KTQXC0.info/@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？.jpg",
+      "has_image": true,
+      "recommended_status": "approved",
+      "recommended_action": "ready_for_apply_dry_run",
+      "confidence": 0.87,
+      "review_needed": true,
+      "description": "A photographed construction wall mural with repeated ducks, blue water bands, splash motifs, reeds, and flowers in an outdoor park setting.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "illustration",
+        "graphic",
+        "blue",
+        "cyan",
+        "outdoor",
+        "urban",
+        "natural light",
+        "wide shot",
+        "playful",
+        "pattern",
+        "color reference"
+      ],
+      "review_tags": [
+        "mural",
+        "duck",
+        "liquid",
+        "construction wall"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "illustration",
+        "graphic",
+        "blue",
+        "cyan",
+        "outdoor",
+        "urban",
+        "natural light",
+        "wide shot",
+        "playful",
+        "pattern",
+        "color reference",
+        "mural",
+        "duck",
+        "liquid",
+        "construction wall"
+      ],
+      "issue_count": 2,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags are retained for later decision and will not be applied: mural, duck, liquid, construction wall.",
+          "eagle_id": "MPGJ1R1KTQXC0"
+        },
+        {
+          "code": "needs_confidence_review",
+          "severity": "warning",
+          "message": "Confidence 0.87 is below auto-apply threshold 0.9.",
+          "eagle_id": "MPGJ1R1KTQXC0"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MPGJ1R1KTQXC0",
+        "status": "approved",
+        "recommended_status": "approved",
+        "safe_auto_tags": [
+          "illustration",
+          "graphic",
+          "blue",
+          "cyan",
+          "outdoor",
+          "urban",
+          "natural light",
+          "wide shot",
+          "playful",
+          "pattern",
+          "color reference"
+        ],
+        "review_tags": [
+          "mural",
+          "duck",
+          "liquid",
+          "construction wall"
+        ],
+        "blocked_tags": [],
+        "description": "A photographed construction wall mural with repeated ducks, blue water bands, splash motifs, reeds, and flowers in an outdoor park setting.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "status": "approved",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MMAJI5HSB6X10.info/@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들.jpg",
+      "has_image": true,
+      "recommended_status": "approved",
+      "recommended_action": "ready_for_apply_dry_run",
+      "confidence": 0.9,
+      "review_needed": true,
+      "description": "A photographic collage of ornate white and black metal balcony railings and gates, focused on scrollwork, geometric patterns, and residential facade details.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "photo",
+        "collage",
+        "architecture",
+        "metal",
+        "pattern",
+        "white",
+        "black",
+        "urban",
+        "close up",
+        "material reference",
+        "texture reference"
+      ],
+      "review_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "photo",
+        "collage",
+        "architecture",
+        "metal",
+        "pattern",
+        "white",
+        "black",
+        "urban",
+        "close up",
+        "material reference",
+        "texture reference",
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags are retained for later decision and will not be applied: railing, gate, ornamental.",
+          "eagle_id": "MMAJI5HSB6X10"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MMAJI5HSB6X10",
+        "status": "approved",
+        "recommended_status": "approved",
+        "safe_auto_tags": [
+          "photo",
+          "collage",
+          "architecture",
+          "metal",
+          "pattern",
+          "white",
+          "black",
+          "urban",
+          "close up",
+          "material reference",
+          "texture reference"
+        ],
+        "review_tags": [
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "blocked_tags": [],
+        "description": "A photographic collage of ornate white and black metal balcony railings and gates, focused on scrollwork, geometric patterns, and residential facade details.",
+        "note": ""
+      }
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "status": "approved",
+      "image_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MMAJI5HQ3ELJG.info/@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2).jpg",
+      "has_image": true,
+      "recommended_status": "approved",
+      "recommended_action": "ready_for_apply_dry_run",
+      "confidence": 0.9,
+      "review_needed": true,
+      "description": "A high-contrast black-and-white graphic collage extracting ornamental metal railing patterns into bold linework and repeating scroll motifs.",
+      "current_tags": [],
+      "safe_auto_tags": [
+        "graphic",
+        "graphic design",
+        "pattern",
+        "metal",
+        "black",
+        "white",
+        "monochrome",
+        "high contrast",
+        "line",
+        "close up",
+        "texture reference"
+      ],
+      "review_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "blocked_tags": [],
+      "proposed_tags": [
+        "graphic",
+        "graphic design",
+        "pattern",
+        "metal",
+        "black",
+        "white",
+        "monochrome",
+        "high contrast",
+        "line",
+        "close up",
+        "texture reference",
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags are retained for later decision and will not be applied: railing, gate, ornamental.",
+          "eagle_id": "MMAJI5HQ3ELJG"
+        }
+      ],
+      "edit_template": {
+        "eagle_id": "MMAJI5HQ3ELJG",
+        "status": "approved",
+        "recommended_status": "approved",
+        "safe_auto_tags": [
+          "graphic",
+          "graphic design",
+          "pattern",
+          "metal",
+          "black",
+          "white",
+          "monochrome",
+          "high contrast",
+          "line",
+          "close up",
+          "texture reference"
+        ],
+        "review_tags": [
+          "railing",
+          "gate",
+          "ornamental"
+        ],
+        "blocked_tags": [],
+        "description": "A high-contrast black-and-white graphic collage extracting ornamental metal railing patterns into bold linework and repeating scroll motifs.",
+        "note": ""
+      }
+    }
+  ],
+  "edits": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "status": "approved",
+      "recommended_status": "approved",
+      "safe_auto_tags": [
+        "illustration",
+        "graphic",
+        "blue",
+        "cyan",
+        "outdoor",
+        "urban",
+        "natural light",
+        "wide shot",
+        "playful",
+        "pattern",
+        "color reference"
+      ],
+      "review_tags": [
+        "mural",
+        "duck",
+        "liquid",
+        "construction wall"
+      ],
+      "blocked_tags": [],
+      "description": "A photographed construction wall mural with repeated ducks, blue water bands, splash motifs, reeds, and flowers in an outdoor park setting.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "status": "approved",
+      "recommended_status": "approved",
+      "safe_auto_tags": [
+        "photo",
+        "collage",
+        "architecture",
+        "metal",
+        "pattern",
+        "white",
+        "black",
+        "urban",
+        "close up",
+        "material reference",
+        "texture reference"
+      ],
+      "review_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "blocked_tags": [],
+      "description": "A photographic collage of ornate white and black metal balcony railings and gates, focused on scrollwork, geometric patterns, and residential facade details.",
+      "note": ""
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "status": "approved",
+      "recommended_status": "approved",
+      "safe_auto_tags": [
+        "graphic",
+        "graphic design",
+        "pattern",
+        "metal",
+        "black",
+        "white",
+        "monochrome",
+        "high contrast",
+        "line",
+        "close up",
+        "texture reference"
+      ],
+      "review_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "blocked_tags": [],
+      "description": "A high-contrast black-and-white graphic collage extracting ornamental metal railing patterns into bold linework and repeating scroll motifs.",
+      "note": ""
+    }
+  ]
+}

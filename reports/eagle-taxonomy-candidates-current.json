@@ -1,0 +1,2128 @@
+{
+  "generated_at": "2026-05-25T10:47:25.555Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.4",
+  "source_audit_generated_at": "2026-05-25T10:47:16.029Z",
+  "thresholds": {
+    "min_count": 100,
+    "limit": 50
+  },
+  "summary": {
+    "normalization": 50,
+    "blocked_or_vague": 2,
+    "split_or_prefixed": 1,
+    "promote_or_map": 0,
+    "review_or_ignore": 4
+  },
+  "candidates": {
+    "normalization": [
+      {
+        "tag": "dark",
+        "normalized": "dark",
+        "canonical": "dark palette",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 1892,
+        "examples": [
+          {
+            "eagle_id": "LO2401K93QSVF",
+            "name": "4-screen_shot_2020_10_13_at_1_36_16_pm_png",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2401K98MPJ4",
+            "name": "2-tumblr_n1d75mbhip1qbfptfo1_500_jpg",
+            "score": 64
+          },
+          {
+            "eagle_id": "LO2401K9LSYS6",
+            "name": "13-h77_mirror1b_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2401K9Y7E5V",
+            "name": "19-tumblr_2e7a7315fa305c8d9ceff6366715dcc7_73427edf_1280_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2401KAK1GH8",
+            "name": "7-screen_shot_2020_10_13_at_3_17_08_pm_png",
+            "score": 63
+          }
+        ]
+      },
+      {
+        "tag": "even",
+        "normalized": "even",
+        "canonical": "even lighting",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 987,
+        "examples": [
+          {
+            "eagle_id": "LO2401K9C8T7P",
+            "name": "16-feqy6awxobih_pc_format_jpg_name_large",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO2401K9J7RBN",
+            "name": "21-img_0041_jpg_ex_653fa93a_is_652d343a_hm_47be46c0f8e0dcacf7daf8d873fb1fa6ec066c594ac7450c0d5700548eb0bbb6",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2401K9Z1TT9",
+            "name": "24-img_4750_jpg_ex_653fa93a_is_652d343a_hm_b4f0673e9053864e5cdf687c33b20e69e7017c0ca2b0a7e54f254d6fe437f1fc",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO244OAF1ALZ0",
+            "name": "252-virtual_steampunk_13_2x_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF2RCFQ",
+            "name": "231-e4cyv0gweaeafzc_format_jpg_name_small",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "bright",
+        "normalized": "bright",
+        "canonical": "bright lighting",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 948,
+        "examples": [
+          {
+            "eagle_id": "LO2401K90EJ0U",
+            "name": "18-tumblr_p1dx8mm16e1v0jfsto8_1280_jpg",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO2401K9BHO4N",
+            "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2401K9J7RBN",
+            "name": "21-img_0041_jpg_ex_653fa93a_is_652d343a_hm_47be46c0f8e0dcacf7daf8d873fb1fa6ec066c594ac7450c0d5700548eb0bbb6",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2401K9Y7E5V",
+            "name": "19-tumblr_2e7a7315fa305c8d9ceff6366715dcc7_73427edf_1280_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2401KAAQ4V3",
+            "name": "9-simonet21_jpg",
+            "score": 72
+          }
+        ]
+      },
+      {
+        "tag": "gray",
+        "normalized": "gray",
+        "canonical": "grey",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 769,
+        "examples": [
+          {
+            "eagle_id": "LO2401K9D35FK",
+            "name": "1-original_64e0de6706fe4596970134b60c5fc361_1__jpg",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2401K9TV0GS",
+            "name": "20-f8brokkxcaagpjh_format_jpg_name_large",
+            "score": 61
+          },
+          {
+            "eagle_id": "LO2401KALCSXU",
+            "name": "8-bac02_format_2500w",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO244OAF1QLY3",
+            "name": "25-screen_shot_2020_10_13_at_3_11_55_pm_png",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAF1VJAJ",
+            "name": "3-zhelong_xu_yechawu05_1680_jpg_1539012892",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "Winamp",
+        "normalized": "winamp",
+        "canonical": "UI design",
+        "facet": "domain",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 487,
+        "examples": [
+          {
+            "eagle_id": "LO27RKCB3S4TD",
+            "name": "5a38e48fc3d95f1bc045f8f9ceb91bdf",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO27RKCB6FG6C",
+            "name": "da198a5f2f5078559f17246f3d97650e",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO27RKCB77CCC",
+            "name": "d23cb06d742122bf82870d8a42097df3",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO27RKCBE8Q1S",
+            "name": "bc88ac0eb3db6dec611df288080c0c35",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO27RKCBGKB2I",
+            "name": "59643b0ac825927491bbfcfea4a21b74",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "dim",
+        "normalized": "dim",
+        "canonical": "low key",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 449,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF0XOC2",
+            "name": "29-eucharist3_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF150W0",
+            "name": "22-screen_shot_2020_10_13_at_1_36_26_pm_png",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAF7AX38",
+            "name": "257-asdasd_png",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFEK752",
+            "name": "289-web1_dsc00108_p1_2560x__1280x854_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAFG98QL",
+            "name": "155-zdzislaw_beksinski_painting_wooart_28_jpg",
+            "score": 79
+          }
+        ]
+      },
+      {
+        "tag": "Environments",
+        "normalized": "environments",
+        "canonical": "environment",
+        "facet": "content_type",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 415,
+        "examples": [
+          {
+            "eagle_id": "LO244OAFBDH9I",
+            "name": "337-tumblr_ogs1jmzg781v0jfsto1_1280_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAFC4IP0",
+            "name": "238-123432322_jpg",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO244OAFQRWRI",
+            "name": "306-honeyview_2022_03_09_22_42_47_20_pink_gear_2_1999_full_walkthrough_youtube_png",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAFV79SB",
+            "name": "183-the_nymph_echo_jpg",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO2470EY9F0EW",
+            "name": "163-802821820ecf57d49822e3302fe67e77_jpg",
+            "score": 85
+          }
+        ]
+      },
+      {
+        "tag": "figure",
+        "normalized": "figure",
+        "canonical": "character",
+        "facet": "subject",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 399,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1QLY3",
+            "name": "25-screen_shot_2020_10_13_at_3_11_55_pm_png",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAF4US88",
+            "name": "101-tumblr_n2jh8mliuo1rionq1o1_500_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF6K7J8",
+            "name": "184-2014_cks_01506_0124_000_dorothea_tanning_a_mrs_radcliffe_called_today102536__jpg_mode_max",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAF8BW1I",
+            "name": "260-e6b5fd7c_55af_45e4_8830_a32eb64cf85c_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAFB344L",
+            "name": "300-fk9nexgxeaa7f5t_format_jpg_name_large",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "Set Design",
+        "normalized": "set design",
+        "canonical": "production design",
+        "facet": "domain",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 384,
+        "examples": [
+          {
+            "eagle_id": "LO2470EY1EHW1",
+            "name": "124-ma_54243_web_jpg_jr4vmvxg2ewhelzu2b48_teky0vtgpan",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO2470EY3Y9L0",
+            "name": "128-m_jpg_w_1024_ssl_1",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2470EYADJVZ",
+            "name": "127-1378996115_5231cf933c541_007_the_cabinet_of_dr_caligari_orig_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2470EYNPL8L",
+            "name": "130-3c762a88f00c61a7d810ab2a1afe9316_jpg",
+            "score": 69
+          },
+          {
+            "eagle_id": "LO2470EYSNVM4",
+            "name": "123-ma_54242_web_jpg_aixmgnzm6x5x3nllrcxszhnrqzpa8dt9",
+            "score": 72
+          }
+        ]
+      },
+      {
+        "tag": "buildings",
+        "normalized": "buildings",
+        "canonical": "architecture",
+        "facet": "domain",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 382,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF6Z38O",
+            "name": "237-mike_kelley_hauserwirth_08_jpg_itok_yxe_e2mw",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAFBBSCF",
+            "name": "121-ezgif_com_webp_to_jpg_75_jpg",
+            "score": 84
+          },
+          {
+            "eagle_id": "LO244OAFBCX25",
+            "name": "107-49017307808_a27ece4e94_c_jpg_fit_max_w_2400",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFDS71I",
+            "name": "259-odon_lechner_cemetery_budapest_jpg",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFE89VQ",
+            "name": "124-xff6nxfv_jpg",
+            "score": 83
+          }
+        ]
+      },
+      {
+        "tag": "dramatic",
+        "normalized": "dramatic",
+        "canonical": "dramatic lighting",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 358,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF0XOC2",
+            "name": "29-eucharist3_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF6Z38O",
+            "name": "237-mike_kelley_hauserwirth_08_jpg_itok_yxe_e2mw",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAF7WQAR",
+            "name": "10-https___twitter_com_akaoheadlong",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAFBCX25",
+            "name": "107-49017307808_a27ece4e94_c_jpg_fit_max_w_2400",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFJTIMN",
+            "name": "227-e304kbqxwaaqwlg_format_jpg_name_360x360",
+            "score": 77
+          }
+        ]
+      },
+      {
+        "tag": "figures",
+        "normalized": "figures",
+        "canonical": "character",
+        "facet": "content_type",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 356,
+        "examples": [
+          {
+            "eagle_id": "LO2401K93QSVF",
+            "name": "4-screen_shot_2020_10_13_at_1_36_16_pm_png",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2401K946A0L",
+            "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+            "score": 61
+          },
+          {
+            "eagle_id": "LO244OAF1VJAJ",
+            "name": "3-zhelong_xu_yechawu05_1680_jpg_1539012892",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAF2RCFQ",
+            "name": "231-e4cyv0gweaeafzc_format_jpg_name_small",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAF4S5F3",
+            "name": "193-image_png",
+            "score": 75
+          }
+        ]
+      },
+      {
+        "tag": "light blue",
+        "normalized": "light blue",
+        "canonical": "blue",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 328,
+        "examples": [
+          {
+            "eagle_id": "LO2401K99SMRC",
+            "name": "23-img_4752_jpg_ex_653fa93a_is_652d343a_hm_cef912ed46c84e3832bc43a3cfba5aa12dbd9c5cb1bb7607248e331c9422297f___width_1223_height___",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO2401K9D35FK",
+            "name": "1-original_64e0de6706fe4596970134b60c5fc361_1__jpg",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO244OAF2U7KY",
+            "name": "200-1600719400_1237_345922_12_jpg",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAF8LI9T",
+            "name": "156-faris_alshafar_",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAFB344L",
+            "name": "300-fk9nexgxeaa7f5t_format_jpg_name_large",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "person",
+        "normalized": "person",
+        "canonical": "human",
+        "facet": "character_type",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 322,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF75DSY",
+            "name": "34-screen_shot_2020_10_13_at_3_25_33_pm_png",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAFSVXDV",
+            "name": "236-1baede4c835134e43b84750a00e82463_jpg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAFZGDMI",
+            "name": "312-kay_1_jpg_w_1020_q_80_fit_max",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO2470EYSNVM4",
+            "name": "123-ma_54242_web_jpg_aixmgnzm6x5x3nllrcxszhnrqzpa8dt9",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2470EYYR5LY",
+            "name": "174-58453681_121129232417068_8266903367122977168_n_jpg__nc_ht_scontent_iad3_1_cdninstagram_com__nc_cat_104__nc_ohc_mtf0spl7uu0ax___",
+            "score": 81
+          }
+        ]
+      },
+      {
+        "tag": "trees",
+        "normalized": "trees",
+        "canonical": "tree",
+        "facet": "notable_object",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 319,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1RWZ8",
+            "name": "108-49017307733_ab59226bc7_c_jpg_fit_max_w_2400",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF2QFL9",
+            "name": "115-bodys_isek_kingelez_moma_city_dreams_designboom_9_818x982_1_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF624EZ",
+            "name": "318-blue_temple_2_jpg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAF9B1DS",
+            "name": "258-88a5743_1375x1980_jpg",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAFATEBL",
+            "name": "109-c297b1c0_jpg",
+            "score": 79
+          }
+        ]
+      },
+      {
+        "tag": "Fantasy Art",
+        "normalized": "fantasy art",
+        "canonical": "fantasy",
+        "facet": "style",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 311,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF5Z8XH",
+            "name": "229-e35tkc3xwau2du__format_jpg_name_360x360",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO244OAFJTIMN",
+            "name": "227-e304kbqxwaaqwlg_format_jpg_name_360x360",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAFK0HVU",
+            "name": "269-e7gzioxwqakkizm_format_jpg_name_small",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO2470EY2MYI2",
+            "name": "12-druillet7_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO2470EYAUIH9",
+            "name": "14-peter_elson",
+            "score": 79
+          }
+        ]
+      },
+      {
+        "tag": "gold",
+        "normalized": "gold",
+        "canonical": "yellow",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 309,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1ALZ0",
+            "name": "252-virtual_steampunk_13_2x_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF2Q4E8",
+            "name": "207-ex0vtrquuaqyptx_format_jpg_name_medium",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF2X0C4",
+            "name": "321-latest_cb_20170731110810",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF3X3SZ",
+            "name": "250-3dcg_mimic_pc_05_2x_jpg",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO244OAF4EZFK",
+            "name": "125-1995_u_n_detail_e1536685155614_jpg",
+            "score": 85
+          }
+        ]
+      },
+      {
+        "tag": "building",
+        "normalized": "building",
+        "canonical": "architecture",
+        "facet": "subject",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 305,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF4EZFK",
+            "name": "125-1995_u_n_detail_e1536685155614_jpg",
+            "score": 85
+          },
+          {
+            "eagle_id": "LO244OAF53YQ4",
+            "name": "110-tumblr_oaw8xclvl01rfj6vho1_1280_jpg",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFCJSPM",
+            "name": "120-1e693b46fff3c65e5a584144a98c7f98_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAFGLU0D",
+            "name": "122-ezgif_com_webp_to_jpg_77_jpg",
+            "score": 85
+          },
+          {
+            "eagle_id": "LO244OAFVZN5V",
+            "name": "144-tumblr_mc4gwljqek1qevm0qo1_1280_jpg",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "diffused",
+        "normalized": "diffused",
+        "canonical": "soft lighting",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 286,
+        "examples": [
+          {
+            "eagle_id": "LO2401K946A0L",
+            "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+            "score": 61
+          },
+          {
+            "eagle_id": "LO2401K98MPJ4",
+            "name": "2-tumblr_n1d75mbhip1qbfptfo1_500_jpg",
+            "score": 64
+          },
+          {
+            "eagle_id": "LO2401KAA3QO1",
+            "name": "6-screen_shot_2020_10_13_at_3_13_04_pm_png",
+            "score": 65
+          },
+          {
+            "eagle_id": "LO244OAF6YCX6",
+            "name": "113-f1_bodys_isek_kingelez_city_dreams_new_york_s_museum_of_modern_art_paris_nouvel_1989_yatzer_1_930x955_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFA6B86",
+            "name": "35-tumblr_okjxcg9tyg1ub6dgho1_640_jpg",
+            "score": 84
+          }
+        ]
+      },
+      {
+        "tag": "dark blue",
+        "normalized": "dark blue",
+        "canonical": "blue",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 283,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1RWZ8",
+            "name": "108-49017307733_ab59226bc7_c_jpg_fit_max_w_2400",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF3X3SZ",
+            "name": "250-3dcg_mimic_pc_05_2x_jpg",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO244OAFCJSPM",
+            "name": "120-1e693b46fff3c65e5a584144a98c7f98_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAFD65WE",
+            "name": "311-fpwtv3axeaaqfp2_format_jpg_name_large",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAFKLRNY",
+            "name": "255-e6nmdz_xsaenes9_format_jpg_name_large",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "flowers",
+        "normalized": "flowers",
+        "canonical": "flower",
+        "facet": "notable_object",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 278,
+        "examples": [
+          {
+            "eagle_id": "LO244OAFA6Q2Q",
+            "name": "279-image0_jpg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAFRQGAY",
+            "name": "209-ring_01_280c12f85b_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAFUT2KI",
+            "name": "220-korakrit_arunanondchai_at_c_l_e_a_r_i_n_g_11_jpg",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO2470EY3MRLY",
+            "name": "1-two_illegally_built_penthouse_floors_disguised_as_a_greenhouse_in_guangzhou",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO2470EY81OKD",
+            "name": "113-screenshot_2020_12_10_153341_png",
+            "score": 81
+          }
+        ]
+      },
+      {
+        "tag": "surface",
+        "normalized": "surface",
+        "canonical": "texture",
+        "facet": "medium",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 278,
+        "examples": [
+          {
+            "eagle_id": "LO2401K98MPJ4",
+            "name": "2-tumblr_n1d75mbhip1qbfptfo1_500_jpg",
+            "score": 64
+          },
+          {
+            "eagle_id": "LO2401K9BHO4N",
+            "name": "17-fsg8abixmaaqztv_format_jpg_name_medium",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2401K9TV0GS",
+            "name": "20-f8brokkxcaagpjh_format_jpg_name_large",
+            "score": 61
+          },
+          {
+            "eagle_id": "LO2401K9YQLGH",
+            "name": "10-28_tumblr_opo4zuiuah1t54769o1_1280_jpg_jpg",
+            "score": 68
+          },
+          {
+            "eagle_id": "LO244OAF4QYGD",
+            "name": "137-6_sophie_vyzee_jpg",
+            "score": 83
+          }
+        ]
+      },
+      {
+        "tag": "film_still",
+        "normalized": "film still",
+        "canonical": "screenshot",
+        "facet": "medium",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 268,
+        "examples": [
+          {
+            "eagle_id": "LO244OAGNXD1A",
+            "name": "38-screen_shot_2020_01_19_at_1_57_03_pm_png",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO2470EZ2MLH5",
+            "name": "322-vlcsnap_2022_03_26_20h33m39s439_png",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO2470EZ2N3JS",
+            "name": "272-vlcsnap_2021_05_04_10h57m17s108_png",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO2470EZ7OFT9",
+            "name": "319-vlcsnap_2022_03_26_20h35m19s516_png",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO2470EZG58I7",
+            "name": "304-mv5byzy2nge1zdqtm2mzni00zwvilthmzdetmwixzjczytfjyzk4xkeyxkfqcgdeqxvynzu1nze3ntg___v1__jpg",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "windows",
+        "normalized": "windows",
+        "canonical": "window",
+        "facet": "notable_object",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 266,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF53YQ4",
+            "name": "110-tumblr_oaw8xclvl01rfj6vho1_1280_jpg",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFB344L",
+            "name": "300-fk9nexgxeaa7f5t_format_jpg_name_large",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAFNJ6G8",
+            "name": "123-bodys_isek_kingelez_making_africa_930x872_jpg",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAFOYADI",
+            "name": "216-korakrit_arunanondchai_at_c_l_e_a_r_i_n_g_1_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFRQGAY",
+            "name": "209-ring_01_280c12f85b_jpg",
+            "score": 77
+          }
+        ]
+      },
+      {
+        "tag": "brightly lit",
+        "normalized": "brightly lit",
+        "canonical": "bright lighting",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 264,
+        "examples": [
+          {
+            "eagle_id": "LO2401K99SMRC",
+            "name": "23-img_4752_jpg_ex_653fa93a_is_652d343a_hm_cef912ed46c84e3832bc43a3cfba5aa12dbd9c5cb1bb7607248e331c9422297f___width_1223_height___",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAF2QFL9",
+            "name": "115-bodys_isek_kingelez_moma_city_dreams_designboom_9_818x982_1_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF96P5D",
+            "name": "160-centros_floreros_0001_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFA7EUW",
+            "name": "335-61boa_ghsol_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAFA8XGS",
+            "name": "118-labellehollandaiseoverall_kingelez_pinupmagazine_1000x729_q60_930x678_jpg",
+            "score": 83
+          }
+        ]
+      },
+      {
+        "tag": "water",
+        "normalized": "water",
+        "canonical": "liquid",
+        "facet": "material",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 246,
+        "examples": [
+          {
+            "eagle_id": "LO2401K9CQQSJ",
+            "name": "11-tumblr_ofp11jmqmx1qj5o1go1_1280_jpg",
+            "score": 75
+          },
+          {
+            "eagle_id": "LO2401K9YQLGH",
+            "name": "10-28_tumblr_opo4zuiuah1t54769o1_1280_jpg_jpg",
+            "score": 68
+          },
+          {
+            "eagle_id": "LO244OAFW0LIL",
+            "name": "228-e33be_bxoawlgpw_format_jpg_name_360x360",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAGZKWFN",
+            "name": "48-tumblr_pqcdctkldy1sndzdgo2_1280_jpg",
+            "score": 84
+          },
+          {
+            "eagle_id": "LO2470EY2MYI2",
+            "name": "12-druillet7_jpg",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "night",
+        "normalized": "night",
+        "canonical": "night lighting",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 244,
+        "examples": [
+          {
+            "eagle_id": "LO244OAFFZXP0",
+            "name": "188-2a8eef2b9a7bf31821819584ba5b3ce0_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAFYA4NS",
+            "name": "223-ab0f107a50556fd75d263ff877f80083_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2470EY1EHW1",
+            "name": "124-ma_54243_web_jpg_jr4vmvxg2ewhelzu2b48_teky0vtgpan",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO2470EYJJTYW",
+            "name": "115-rip_richard_corben_october_1_1940_december_2",
+            "score": 85
+          },
+          {
+            "eagle_id": "LO2470EYOP872",
+            "name": "11-tumblr_ofnfvm13dg1qz5qlzo1_500_jpg",
+            "score": 81
+          }
+        ]
+      },
+      {
+        "tag": "leaves",
+        "normalized": "leaves",
+        "canonical": "foliage",
+        "facet": "material",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 243,
+        "examples": [
+          {
+            "eagle_id": "LO244OAFG9GC5",
+            "name": "203-d62a4cfb31c65d0487473b0f090d1b0a_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAFOKP52",
+            "name": "217-korakrit_arunanondchai_at_c_l_e_a_r_i_n_g_3_jpg",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO244OAFOYADI",
+            "name": "216-korakrit_arunanondchai_at_c_l_e_a_r_i_n_g_1_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFV79SB",
+            "name": "183-the_nymph_echo_jpg",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAG2Y3F6",
+            "name": "69-divine_rose_kh_png",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "CGI Environments",
+        "normalized": "cgi environments",
+        "canonical": "rendered environment",
+        "facet": "medium",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 239,
+        "examples": [
+          {
+            "eagle_id": "LO26SEIM8MMRG",
+            "name": "GamesCityscapes-1683474184016412673-20230724_094817-img1",
+            "score": 75
+          },
+          {
+            "eagle_id": "LO26SEIMHUL18",
+            "name": "GamesCityscapes-1685294066614067200-20230729_101951-img1",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO26SEIMHZYZE",
+            "name": "GamesCityscapes-1686738559766548480-20230802_095945-img1",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO26SEIMNMSAO",
+            "name": "GamesCityscapes-1686049707968409601-20230731_122230-img1",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO26SEIMW0MYV",
+            "name": "GamesCityscapes-1686413076701290497-20230801_122624-img1",
+            "score": 68
+          }
+        ]
+      },
+      {
+        "tag": "structures",
+        "normalized": "structures",
+        "canonical": "architecture",
+        "facet": "domain",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 235,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF35D50",
+            "name": "219-korakrit_arunanondchai_at_c_l_e_a_r_i_n_g_9_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAF5EVZ7",
+            "name": "292-joe_hamilton_base_erosion_1_jpg",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAF67QI6",
+            "name": "268-2021_07_29_10_59_49_blossom_tabor_robak_png",
+            "score": 84
+          },
+          {
+            "eagle_id": "LO244OAFAC94D",
+            "name": "168-photo_apr_19_10_51_13_am_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAFBDH9I",
+            "name": "337-tumblr_ogs1jmzg781v0jfsto1_1280_jpg",
+            "score": 86
+          }
+        ]
+      },
+      {
+        "tag": "structure",
+        "normalized": "structure",
+        "canonical": "architecture",
+        "facet": "subject",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 232,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1RWZ8",
+            "name": "108-49017307733_ab59226bc7_c_jpg_fit_max_w_2400",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF4EZFK",
+            "name": "125-1995_u_n_detail_e1536685155614_jpg",
+            "score": 85
+          },
+          {
+            "eagle_id": "LO244OAF4US88",
+            "name": "101-tumblr_n2jh8mliuo1rionq1o1_500_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF5Z8XH",
+            "name": "229-e35tkc3xwau2du__format_jpg_name_360x360",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO244OAF867CF",
+            "name": "190-sk_gs_kap_297_01_jpg",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "dimly lit",
+        "normalized": "dimly lit",
+        "canonical": "low key",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 223,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF75DSY",
+            "name": "34-screen_shot_2020_10_13_at_3_25_33_pm_png",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAFHMSW8",
+            "name": "315-cheap_kids_fishing_machine_kids_indoor_electric_video_arcade_game_redemption_lottery_game_machine_for_game_center_webp",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFJTIMN",
+            "name": "227-e304kbqxwaaqwlg_format_jpg_name_360x360",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAFSVXDV",
+            "name": "236-1baede4c835134e43b84750a00e82463_jpg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAFWWUC6",
+            "name": "103-roller_coaster_bed_jpg",
+            "score": 83
+          }
+        ]
+      },
+      {
+        "tag": "shapes",
+        "normalized": "shapes",
+        "canonical": "shape",
+        "facet": "notable_object",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 223,
+        "examples": [
+          {
+            "eagle_id": "LO2401K946A0L",
+            "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+            "score": 61
+          },
+          {
+            "eagle_id": "LO2401K99SMRC",
+            "name": "23-img_4752_jpg_ex_653fa93a_is_652d343a_hm_cef912ed46c84e3832bc43a3cfba5aa12dbd9c5cb1bb7607248e331c9422297f___width_1223_height___",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO2401K9C8T7P",
+            "name": "16-feqy6awxobih_pc_format_jpg_name_large",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO2401K9Y7E5V",
+            "name": "19-tumblr_2e7a7315fa305c8d9ceff6366715dcc7_73427edf_1280_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO244OAF185FC",
+            "name": "265-2021_07_29_11_00_06_blossom_tabor_robak_png",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "Interiors",
+        "normalized": "interiors",
+        "canonical": "interior",
+        "facet": "subject",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 215,
+        "examples": [
+          {
+            "eagle_id": "LO2401K91TM2F",
+            "name": "12-7_defiles_dont_les_decors_ont_marque_fashion_week_paris_exact1900x908_l_png",
+            "score": 74
+          },
+          {
+            "eagle_id": "LO244OAFWLX2N",
+            "name": "32-tumblr_c59b443c2cc2a73d6122d1fa66ba2fb3_013b67cc_640_png",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAG47YRP",
+            "name": "84-page_1_jpg",
+            "score": 70
+          },
+          {
+            "eagle_id": "LO2470EYPYM4C",
+            "name": "129-grosses_schauspielhaus_hans_poelzig_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO2470F0HFZX0",
+            "name": "93-dark_souls_design_works__",
+            "score": 79
+          }
+        ]
+      },
+      {
+        "tag": "Cinema",
+        "normalized": "cinema",
+        "canonical": "film",
+        "facet": "domain",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 213,
+        "examples": [
+          {
+            "eagle_id": "LO2470EZ2MLH5",
+            "name": "322-vlcsnap_2022_03_26_20h33m39s439_png",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO2470EZ2N3JS",
+            "name": "272-vlcsnap_2021_05_04_10h57m17s108_png",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO2470EZ7OFT9",
+            "name": "319-vlcsnap_2022_03_26_20h35m19s516_png",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO2470EZBVAT1",
+            "name": "273-vlcsnap_2021_05_04_11h00m38s160_png",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2470EZGO6M8",
+            "name": "271-vlcsnap_2021_05_04_10h56m12s046_png",
+            "score": 75
+          }
+        ]
+      },
+      {
+        "tag": "digital",
+        "normalized": "digital",
+        "canonical": "digital art",
+        "facet": "medium",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 202,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1ALZ0",
+            "name": "252-virtual_steampunk_13_2x_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF72U1W",
+            "name": "256-devil_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAFFUOIY",
+            "name": "185-img_20210421_0014_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO248RMQZN7AB",
+            "name": "127-etykkvqxmaexhoj_format_jpg_name_large",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO24RLS78YH2J",
+            "name": "148-tumblr_ow8cwn4gdu1rppjlso1_400_png",
+            "score": 75
+          }
+        ]
+      },
+      {
+        "tag": "light-colored",
+        "normalized": "light colored",
+        "canonical": "light palette",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 201,
+        "examples": [
+          {
+            "eagle_id": "LO2401K9YQLGH",
+            "name": "10-28_tumblr_opo4zuiuah1t54769o1_1280_jpg_jpg",
+            "score": 68
+          },
+          {
+            "eagle_id": "LO244OAF2QFL9",
+            "name": "115-bodys_isek_kingelez_moma_city_dreams_designboom_9_818x982_1_jpg",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF4F6VG",
+            "name": "23-screen_shot_2020_10_13_at_2_24_34_pm_png",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAF5EVZ7",
+            "name": "292-joe_hamilton_base_erosion_1_jpg",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAF6F9F3",
+            "name": "287-f2_mg_2562_p1_1280x853_jpg",
+            "score": 73
+          }
+        ]
+      },
+      {
+        "tag": "textures",
+        "normalized": "textures",
+        "canonical": "texture",
+        "facet": "medium",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 201,
+        "examples": [
+          {
+            "eagle_id": "LO2401KAA3QO1",
+            "name": "6-screen_shot_2020_10_13_at_3_13_04_pm_png",
+            "score": 65
+          },
+          {
+            "eagle_id": "LO244OAFMOVOL",
+            "name": "106-umemoto_sculpture_architecture_brutalisme_beton_04_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAGB45LZ",
+            "name": "55-1024px_20th_century_catalogue_of_supplies_for_watchmakers__jewelers_and_kindred_trades__1899___14782192584__jpg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO248RMQWOULB",
+            "name": "33-vacation11_17flyer_copy_jpg",
+            "score": 85
+          },
+          {
+            "eagle_id": "LO24XZ2WQ44WF",
+            "name": "208-2022_03_12_18_46_37_22_oneohtrix_point_never_still_life_excerpt_youtube_png",
+            "score": 82
+          }
+        ]
+      },
+      {
+        "tag": "Winamp skin",
+        "normalized": "winamp skin",
+        "canonical": "UI design",
+        "facet": "domain",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 200,
+        "examples": [
+          {
+            "eagle_id": "LO27RKCBGKB2I",
+            "name": "59643b0ac825927491bbfcfea4a21b74",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO27RKCBUZN3D",
+            "name": "a140a3dde9bf768602ac75ffd225a4aa",
+            "score": 85
+          },
+          {
+            "eagle_id": "LO3I393KAHCI4",
+            "name": "Winamp Skin Museum (165)",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO3I393KGU79E",
+            "name": "Winamp Skin Museum (162)",
+            "score": 75
+          },
+          {
+            "eagle_id": "LO3I393KXHFC8",
+            "name": "Winamp Skin Museum (164)",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "street",
+        "normalized": "street",
+        "canonical": "urban",
+        "facet": "setting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 190,
+        "examples": [
+          {
+            "eagle_id": "LO244OAG6FJ5K",
+            "name": "94-kingzone2_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAGDLSCA",
+            "name": "92-w_176_hp_sicily_jpg",
+            "score": 75
+          },
+          {
+            "eagle_id": "LO2470EY1EHW1",
+            "name": "124-ma_54243_web_jpg_jr4vmvxg2ewhelzu2b48_teky0vtgpan",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO2470EY2LJQ7",
+            "name": "132-open_uri20190124_10352_1jvgky5_jpg_1548339215",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2470EY5RX4V",
+            "name": "121-rovina_12_jpg",
+            "score": 81
+          }
+        ]
+      },
+      {
+        "tag": "Video game graphic design",
+        "normalized": "video game graphic design",
+        "canonical": "video game",
+        "facet": "domain",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 178,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1GMU0",
+            "name": "283-sadakovskayako_jpg_t_20181113155154",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAF6XMAN",
+            "name": "282-pgi_au_jpg",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAF7AX38",
+            "name": "257-asdasd_png",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFBGH1R",
+            "name": "281-021461_main_image_jpg",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO244OAFKCLKO",
+            "name": "280-7aa467_23e14cd7c42147bea01e3a1093a50b20_mv2_webp",
+            "score": 86
+          }
+        ]
+      },
+      {
+        "tag": "lines",
+        "normalized": "lines",
+        "canonical": "line",
+        "facet": "notable_object",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 175,
+        "examples": [
+          {
+            "eagle_id": "LO2401K946A0L",
+            "name": "3-tumblr_pm1k1znbge1sfsm57o4_640_1_jpg",
+            "score": 61
+          },
+          {
+            "eagle_id": "LO2401K9TV0GS",
+            "name": "20-f8brokkxcaagpjh_format_jpg_name_large",
+            "score": 61
+          },
+          {
+            "eagle_id": "LO2401K9VPBPJ",
+            "name": "15-ezxsfqsveaeighb_format_jpg_name_large",
+            "score": 65
+          },
+          {
+            "eagle_id": "LO2401K9Y7E5V",
+            "name": "19-tumblr_2e7a7315fa305c8d9ceff6366715dcc7_73427edf_1280_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO244OAFMGZFG",
+            "name": "278-amd038_p_a_o_a__cabinet_celadon_jpg",
+            "score": 72
+          }
+        ]
+      },
+      {
+        "tag": "shadows",
+        "normalized": "shadows",
+        "canonical": "shadowed lighting",
+        "facet": "lighting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 172,
+        "examples": [
+          {
+            "eagle_id": "LO2401K93QSVF",
+            "name": "4-screen_shot_2020_10_13_at_1_36_16_pm_png",
+            "score": 72
+          },
+          {
+            "eagle_id": "LO2401K9CQQSJ",
+            "name": "11-tumblr_ofp11jmqmx1qj5o1go1_1280_jpg",
+            "score": 75
+          },
+          {
+            "eagle_id": "LO244OAF2TUD1",
+            "name": "301-fk9nexgwyaa7fhg_format_jpg_name_large",
+            "score": 74
+          },
+          {
+            "eagle_id": "LO244OAF8BLMP",
+            "name": "240-image_radjw1w1_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAFYCHPX",
+            "name": "239-2021_07_02_15_47_16_handbook_of_ornament_png",
+            "score": 85
+          }
+        ]
+      },
+      {
+        "tag": "dark green",
+        "normalized": "dark green",
+        "canonical": "green",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 171,
+        "examples": [
+          {
+            "eagle_id": "LO2401K9C8T7P",
+            "name": "16-feqy6awxobih_pc_format_jpg_name_large",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO244OAF2Y2L5",
+            "name": "202-ff2f9a1af5841404d01d76613655d56c_jpg",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFD65WE",
+            "name": "311-fpwtv3axeaaqfp2_format_jpg_name_large",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAFG0Y4P",
+            "name": "143-drizair_1_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFHQ8YK",
+            "name": "151-img_4525_jpg",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "buttons",
+        "normalized": "buttons",
+        "canonical": "button",
+        "facet": "notable_object",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 166,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF1GMU0",
+            "name": "283-sadakovskayako_jpg_t_20181113155154",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAF2Q4E8",
+            "name": "207-ex0vtrquuaqyptx_format_jpg_name_medium",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO244OAF52VZN",
+            "name": "307-sage_console_jpeg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAFAPLDZ",
+            "name": "295-tagtype_article01_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFHMSW8",
+            "name": "315-cheap_kids_fishing_machine_kids_indoor_electric_video_arcade_game_redemption_lottery_game_machine_for_game_center_webp",
+            "score": 81
+          }
+        ]
+      },
+      {
+        "tag": "beige",
+        "normalized": "beige",
+        "canonical": "brown",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 165,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF4US88",
+            "name": "101-tumblr_n2jh8mliuo1rionq1o1_500_jpg",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO244OAF52VZN",
+            "name": "307-sage_console_jpeg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAF6YCX6",
+            "name": "113-f1_bodys_isek_kingelez_city_dreams_new_york_s_museum_of_modern_art_paris_nouvel_1989_yatzer_1_930x955_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAF7WQAR",
+            "name": "10-https___twitter_com_akaoheadlong",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO244OAFAPLDZ",
+            "name": "295-tagtype_article01_jpg",
+            "score": 80
+          }
+        ]
+      },
+      {
+        "tag": "clouds",
+        "normalized": "clouds",
+        "canonical": "sky",
+        "facet": "notable_object",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 157,
+        "examples": [
+          {
+            "eagle_id": "LO244OAFBDH9I",
+            "name": "337-tumblr_ogs1jmzg781v0jfsto1_1280_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAGTTN26",
+            "name": "93-sandmanwalls_07_jpg",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO2470EY1P5FY",
+            "name": "151-transylvanian_castle_by_daroz_d7fyfuv_jpg",
+            "score": 71
+          },
+          {
+            "eagle_id": "LO2470EY9HW7C",
+            "name": "148-gilbert_arizona_jpg",
+            "score": 83
+          },
+          {
+            "eagle_id": "LO2470EYCW4FD",
+            "name": "165-babel4_o_jpg",
+            "score": 83
+          }
+        ]
+      },
+      {
+        "tag": "dark gray",
+        "normalized": "dark gray",
+        "canonical": "dark grey",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 157,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF35D50",
+            "name": "219-korakrit_arunanondchai_at_c_l_e_a_r_i_n_g_9_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFJA3JU",
+            "name": "272-2021_08_05_10_30_01__png",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFNSAUH",
+            "name": "175-img_20210421_0004_jpg",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO244OAFP0M29",
+            "name": "254-t00713_9_jpg",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO244OAG47YRP",
+            "name": "84-page_1_jpg",
+            "score": 70
+          }
+        ]
+      },
+      {
+        "tag": "mountains",
+        "normalized": "mountains",
+        "canonical": "mountain",
+        "facet": "setting",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 144,
+        "examples": [
+          {
+            "eagle_id": "LO244OAFBCX25",
+            "name": "107-49017307808_a27ece4e94_c_jpg_fit_max_w_2400",
+            "score": 81
+          },
+          {
+            "eagle_id": "LO244OAFBDH9I",
+            "name": "337-tumblr_ogs1jmzg781v0jfsto1_1280_jpg",
+            "score": 86
+          },
+          {
+            "eagle_id": "LO244OAGPZKEQ",
+            "name": "47-30834323293_a096810dd6_b_jpg_fit_max_w_2400",
+            "score": 78
+          },
+          {
+            "eagle_id": "LO2470EY56WRD",
+            "name": "147-screen_shot_2019_01_10_at_10_30_52_am_png",
+            "score": 84
+          },
+          {
+            "eagle_id": "LO2470EY90YC6",
+            "name": "150-43c259d5a2ec848a01cdbb40c2b5da58_jpg",
+            "score": 73
+          }
+        ]
+      },
+      {
+        "tag": "golden",
+        "normalized": "golden",
+        "canonical": "yellow",
+        "facet": "color",
+        "action": "already_controlled_normalization",
+        "reason": "Existing taxonomy synonym or alias already maps this tag to a controlled facet value.",
+        "resolved": true,
+        "count": 136,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF4S5F3",
+            "name": "193-image_png",
+            "score": 75
+          },
+          {
+            "eagle_id": "LO244OAFBCS27",
+            "name": "211-unknown_png",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAFGLU0D",
+            "name": "122-ezgif_com_webp_to_jpg_77_jpg",
+            "score": 85
+          },
+          {
+            "eagle_id": "LO244OAFHX5T9",
+            "name": "248-3dcg_virtual_steampunk_02_2x_jpg",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO244OAFJRVHV",
+            "name": "331-latest_cb_20200701035304",
+            "score": 80
+          }
+        ]
+      }
+    ],
+    "blocked_or_vague": [
+      {
+        "tag": "light",
+        "action": "remove_or_replace",
+        "canonical": "",
+        "reason": "Too vague to keep as an Eagle-visible tag without a specific replacement.",
+        "count": 369,
+        "examples": [
+          {
+            "eagle_id": "LO2401K98MPJ4",
+            "name": "2-tumblr_n1d75mbhip1qbfptfo1_500_jpg",
+            "score": 64
+          },
+          {
+            "eagle_id": "LO2401KAK1GH8",
+            "name": "7-screen_shot_2020_10_13_at_3_17_08_pm_png",
+            "score": 63
+          },
+          {
+            "eagle_id": "LO244OAF2TUD1",
+            "name": "301-fk9nexgwyaa7fhg_format_jpg_name_large",
+            "score": 74
+          },
+          {
+            "eagle_id": "LO244OAF5Z8XH",
+            "name": "229-e35tkc3xwau2du__format_jpg_name_360x360",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO244OAFG8KSZ",
+            "name": "251-img1_jpg",
+            "score": 68
+          }
+        ]
+      },
+      {
+        "tag": "lighting and color",
+        "action": "split",
+        "canonical": "",
+        "reason": "Compound tag should become separate plain searchable tags.",
+        "count": 161,
+        "examples": [
+          {
+            "eagle_id": "LO2401K9EALUS",
+            "name": "14-ezxsbvoveaeol5d_format_jpg_name_large",
+            "score": 62
+          },
+          {
+            "eagle_id": "LO2401K9VPBPJ",
+            "name": "15-ezxsfqsveaeighb_format_jpg_name_large",
+            "score": 65
+          },
+          {
+            "eagle_id": "LO2401KAA3QO1",
+            "name": "6-screen_shot_2020_10_13_at_3_13_04_pm_png",
+            "score": 65
+          },
+          {
+            "eagle_id": "LO244OAG47YRP",
+            "name": "84-page_1_jpg",
+            "score": 70
+          },
+          {
+            "eagle_id": "LO2470EZFFW5Q",
+            "name": "259-7ad48431e68ce09aae43703efac518cd_jpg",
+            "score": 70
+          }
+        ]
+      }
+    ],
+    "split_or_prefixed": [
+      {
+        "tag": "Creature/Clothing",
+        "normalized": "creature/clothing",
+        "action": "split_or_unprefix",
+        "reason": "compound or prefixed tag should become plain searchable tags",
+        "count": 340,
+        "examples": [
+          {
+            "eagle_id": "LO244OAF417HC",
+            "name": "20-ee0lmchuwaayjbp_png",
+            "score": 73
+          },
+          {
+            "eagle_id": "LO244OAFDXGC9",
+            "name": "171-photo_apr_19_1_38_17_pm_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFFUOIY",
+            "name": "185-img_20210421_0014_jpg",
+            "score": 80
+          },
+          {
+            "eagle_id": "LO244OAFVLMAB",
+            "name": "170-photo_apr_19_1_38_20_pm_jpg",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO244OAG125NQ",
+            "name": "57-tumblr_pj3l25kcff1w1wlxgo1_540_jpg",
+            "score": 78
+          }
+        ]
+      }
+    ],
+    "promote_or_map": [],
+    "review_or_ignore": [
+      {
+        "tag": "touhou",
+        "suggested_facet": null,
+        "confidence": "review",
+        "action": "keep_review_only",
+        "reason": "Known review-sensitive legacy term; keep searchable, but do not promote to automatic taxonomy.",
+        "count": 227,
+        "examples": [
+          {
+            "eagle_id": "LO26ZEOB07VVM",
+            "name": "2023-10-03 14_58_32-C__Users_ADMIN_Desktop_touhou bgs_26593",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO26ZEOB0PU78",
+            "name": "2023-10-03 14_58_42-C__Users_ADMIN_Desktop_touhou bgs_26593",
+            "score": 79
+          },
+          {
+            "eagle_id": "LO26ZEOB1T8EB",
+            "name": "2023-10-03 14_59_48-C__Users_ADMIN_Desktop_touhou bgs_26593",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO26ZEOB3K31L",
+            "name": "2023-10-03 14_57_14-C__Users_ADMIN_Downloads_bgs.zip_bgs_123413",
+            "score": 82
+          },
+          {
+            "eagle_id": "LO26ZEOB41X1W",
+            "name": "2023-10-03 15_00_53-C__Users_ADMIN_Desktop_touhou bgs_33549",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "digital beauties",
+        "suggested_facet": null,
+        "confidence": "review",
+        "action": "keep_review_only",
+        "reason": "Known review-sensitive legacy term; keep searchable, but do not promote to automatic taxonomy.",
+        "count": 169,
+        "examples": [
+          {
+            "eagle_id": "LO25ILXFE2UT0",
+            "name": "31-",
+            "score": 77
+          },
+          {
+            "eagle_id": "LO25ILXFEZ3TP",
+            "name": "35-kawakami_yoshitaka",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO273IB3004J1",
+            "name": "Screenshot 2023-08-27 at 5.09.19 PM",
+            "score": 75
+          },
+          {
+            "eagle_id": "LO273IB3080QA",
+            "name": "Screenshot 2023-08-27 at 5.13.00 PM",
+            "score": 76
+          },
+          {
+            "eagle_id": "LO273IB30BO67",
+            "name": "original_b4e038ce87893539dd86f2f20561b7c8",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "gerhard richter",
+        "suggested_facet": null,
+        "confidence": "review",
+        "action": "keep_review_only",
+        "reason": "Known review-sensitive legacy term; keep searchable, but do not promote to automatic taxonomy.",
+        "count": 114,
+        "examples": [
+          {
+            "eagle_id": "LX194OB2ZQ4A2",
+            "name": "RICHTERgerhard_September2009_DallasMuseumOfArt_001",
+            "score": 68
+          },
+          {
+            "eagle_id": "LX194SW6F08JC",
+            "name": "RICHTERgerhard_CR50_PhantomInterceptors1964_001-550x406",
+            "score": 74
+          },
+          {
+            "eagle_id": "LX194WHZ1ZWRM",
+            "name": "RICHTERgerhard_CR903-1_Ella_001",
+            "score": 74
+          },
+          {
+            "eagle_id": "LX19617IGT0CW",
+            "name": "web hires jpg 72dpi-RICHT122120_Unframed_Dupe",
+            "score": 82
+          },
+          {
+            "eagle_id": "LX196KB1Q2KH8",
+            "name": "richter-overpainted-photographs-2.jpeg",
+            "score": 78
+          }
+        ]
+      },
+      {
+        "tag": "pelham puppet",
+        "suggested_facet": null,
+        "confidence": "review",
+        "action": "keep_review_only",
+        "reason": "Known review-sensitive legacy term; keep searchable, but do not promote to automatic taxonomy.",
+        "count": 100,
+        "examples": [
+          {
+            "eagle_id": "MO98RXIT8MHM7",
+            "name": "Screenshot 2026-04-22 at 8.51.03 am",
+            "score": 53
+          },
+          {
+            "eagle_id": "MO98RXITDQJNP",
+            "name": "Screenshot 2026-04-22 at 8.50.58 am",
+            "score": 53
+          },
+          {
+            "eagle_id": "MO98RXITKD7XD",
+            "name": "Screenshot 2026-04-22 at 8.51.01 am",
+            "score": 53
+          },
+          {
+            "eagle_id": "MO98RXITW93CG",
+            "name": "Screenshot 2026-04-22 at 8.50.35 am",
+            "score": 53
+          },
+          {
+            "eagle_id": "MO98RXIU2483K",
+            "name": "Screenshot 2026-04-22 at 8.51.29 am",
+            "score": 53
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "This is a review aid, not an automatic taxonomy edit.",
+    "Promotion candidates should be checked against real images before being added to taxonomy values.",
+    "Blocked or compound tags should not be removed from Eagle automatically; use them as cleanup evidence."
+  ]
+}

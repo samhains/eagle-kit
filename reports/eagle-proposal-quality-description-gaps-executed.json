@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-05-26T03:45:20.583Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash",
+  "run_status": "completed",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.4",
+  "summary": {
+    "item_count": 12,
+    "status_counts": {
+      "pending": 12
+    },
+    "recommended_action_counts": {
+      "human_review": 12
+    },
+    "issue_counts": {
+      "review_tags_present": 12
+    },
+    "severity_counts": {
+      "warning": 12
+    },
+    "ready_for_apply_count": 0,
+    "human_review_count": 12,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "status": "pending",
+      "confidence": 0.9,
+      "proposed_tag_count": 11,
+      "safe_tag_count": 2,
+      "review_tag_count": 9,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: construction wall, yoyogi park, mallard duck, public art, surrealism, repetition, clip art, japanese street, temporary barrier.",
+          "eagle_id": "MPGJ1R1KTQXC0"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 10,
+      "safe_tag_count": 0,
+      "review_tag_count": 10,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: decorative railing, wrought iron, metal fence, architectural detail, pattern reference, korean architecture, yeonhui dong, gate design, grid collage, ornate metalwork.",
+          "eagle_id": "MMAJI5HSB6X10"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 11,
+      "safe_tag_count": 1,
+      "review_tag_count": 10,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: wrought iron, railing pattern, fence design, architectural ornament, graphic pattern, metalwork, decorative iron, gate design, stencil, silhouette.",
+          "eagle_id": "MMAJI5HQ3ELJG"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "name": "@_GVNTHER_ Excalibur (1981)",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 12,
+      "safe_tag_count": 1,
+      "review_tag_count": 11,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: glowing sword, mossy ground, sleeping figures, fantasy film still, dappled light, lush greenery, excalibur, medieval fantasy, dreamlike mood, cinematic lighting, green palette.",
+          "eagle_id": "MI30PG4J83F8P"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MI30PHQ9RW6NB",
+      "name": "@_narwhal____",
+      "status": "pending",
+      "confidence": 0.9,
+      "proposed_tag_count": 13,
+      "safe_tag_count": 4,
+      "review_tag_count": 9,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: greenhouse, indoor garden, night photography, liminal space, sci fi aesthetic, mysterious mood, botanical garden, glass house, industrial structure.",
+          "eagle_id": "MI30PHQ9RW6NB"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MLH8DCEHEAID4",
+      "name": "@_narwhal____",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 11,
+      "safe_tag_count": 3,
+      "review_tag_count": 8,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: aquarium, fish tank, aquatic plants, exhibition, japanese labels, underwater glow, glass tank, reflective glass.",
+          "eagle_id": "MLH8DCEHEAID4"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MI30PI2566OKC",
+      "name": "@_narwhal____ (2)",
+      "status": "pending",
+      "confidence": 0.9,
+      "proposed_tag_count": 12,
+      "safe_tag_count": 3,
+      "review_tag_count": 9,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: garden, pond, stepping stones, mossy rocks, conservatory, arched windows, reflection, lily pads, greenery.",
+          "eagle_id": "MI30PI2566OKC"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MM7OQH878DOLO",
+      "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 11,
+      "safe_tag_count": 3,
+      "review_tag_count": 8,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: public space, blue tiles, glass railing, modern architecture, transit station, reflective floor, clean aesthetic, aquarium aesthetic.",
+          "eagle_id": "MM7OQH878DOLO"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MLH8DBQM2UVHC",
+      "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 13,
+      "safe_tag_count": 4,
+      "review_tag_count": 9,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: cemetery, snow, glowing crosses, illuminated gravestones, iceland, church, winter, dusk, christmas lights.",
+          "eagle_id": "MLH8DBQM2UVHC"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MI30PMM2PAJOX",
+      "name": "@_Strange_House",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 12,
+      "safe_tag_count": 1,
+      "review_tag_count": 11,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: candle knight, dark fantasy, knight armor, fantasy illustration, retro rpg, character design, textured painting, green and purple, card layout, mysterious mood, helmet.",
+          "eagle_id": "MI30PMM2PAJOX"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MI30PGG5BM7PV",
+      "name": "@03459k",
+      "status": "pending",
+      "confidence": 0.95,
+      "proposed_tag_count": 12,
+      "safe_tag_count": 4,
+      "review_tag_count": 8,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: alleyway, white tiles, japanese street, gritty, utility box, cinematic, mundane, exterior.",
+          "eagle_id": "MI30PGG5BM7PV"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    },
+    {
+      "eagle_id": "MI30PLM35LI7P",
+      "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+      "status": "pending",
+      "confidence": 0.9,
+      "proposed_tag_count": 12,
+      "safe_tag_count": 4,
+      "review_tag_count": 8,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: dark fantasy, textured brush, profile portrait, skeletal armor, gothic, gold filigree, character design, illustrative.",
+          "eagle_id": "MI30PLM35LI7P"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    }
+  ]
+}

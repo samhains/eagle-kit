@@ -1,0 +1,645 @@
+{
+  "kind": "eagle_proposal_manifest",
+  "generated_at": "2026-05-26T01:21:20.406Z",
+  "source_proposal_path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+  "source_proposal_basename": "eagle-ai-proposal-run-description-gaps-prepared.json",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "model_calls_made": false,
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash",
+  "prompt_version": "eagle-metadata-v1",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.4",
+  "run_status": "prepared",
+  "selection": {
+    "limit": 12,
+    "issue": null,
+    "missing_facets": [],
+    "ids": [
+      "MPGJ1R1KTQXC0",
+      "MMAJI5HSB6X10",
+      "MMAJI5HQ3ELJG",
+      "MI30PG4J83F8P",
+      "MI30PHQ9RW6NB",
+      "MLH8DCEHEAID4",
+      "MI30PI2566OKC",
+      "MM7OQH878DOLO",
+      "MLH8DBQM2UVHC",
+      "MI30PMM2PAJOX",
+      "MI30PGG5BM7PV",
+      "MI30PLM35LI7P"
+    ]
+  },
+  "options": {
+    "include_image_previews": true,
+    "prompt_preview_chars": 280
+  },
+  "summary": {
+    "item_count": 12,
+    "status_counts": {
+      "prepared": 12
+    },
+    "prompt_count": 12,
+    "prompt_chars": {
+      "min": 10745,
+      "max": 10813,
+      "average": 10768,
+      "total": 129213
+    },
+    "image_requested_count": 12,
+    "image_available_count": 12,
+    "image_missing_count": 0,
+    "normalized_proposal_count": 0,
+    "model_call_recorded_count": 0,
+    "audit_issue_counts": {
+      "missing_core_facets": 12,
+      "missing_description": 12,
+      "untagged": 12
+    },
+    "missing_facet_counts": {
+      "color": 12,
+      "composition": 12,
+      "domain": 12,
+      "lighting": 12,
+      "medium": 12,
+      "style": 12,
+      "subject": 12
+    }
+  },
+  "audit_issue_counts": {
+    "missing_core_facets": 12,
+    "missing_description": 12,
+    "untagged": 12
+  },
+  "missing_facet_counts": {
+    "color": 12,
+    "composition": 12,
+    "domain": 12,
+    "lighting": 12,
+    "medium": 12,
+    "style": 12,
+    "subject": 12
+  },
+  "items": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10776,
+      "prompt_sha256": "13bc9e9a643cfc2e3d0c6b29d0aeb5b1df562e1e48ec496ea722fe14d3da2c7a",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MPGJ1R1KTQXC0.info/@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？.jpg",
+        "basename": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？.jpg",
+        "ext": "jpg",
+        "bytes": 813839,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10768,
+      "prompt_sha256": "032994844d485b57d72fd5986b7c6d0566108b2c6d91f8666f806737276ae10d",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MMAJI5HSB6X10.info/@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들.jpg",
+        "basename": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들.jpg",
+        "ext": "jpg",
+        "bytes": 446293,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10772,
+      "prompt_sha256": "d24e73d3d454aa5c0be3c5e163e495a86638293e14d187fa6f5458891b03a93d",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MMAJI5HQ3ELJG.info/@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2).jpg",
+        "basename": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2).jpg",
+        "ext": "jpg",
+        "bytes": 385911,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "name": "@_GVNTHER_ Excalibur (1981)",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10765,
+      "prompt_sha256": "7b3da50184db4f18cfecbb4515e9230ae8975b700b7c7c16b8113aaefc9db127",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PG4J83F8P.info/@_GVNTHER_ Excalibur (1981).jpg",
+        "basename": "@_GVNTHER_ Excalibur (1981).jpg",
+        "ext": "jpg",
+        "bytes": 219135,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MI30PHQ9RW6NB",
+      "name": "@_narwhal____",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10751,
+      "prompt_sha256": "a743681eb718fc945a166fd58dc3c8ec7313897f2d453279804d90a6e4e6d868",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PHQ9RW6NB.info/@_narwhal____.jpg",
+        "basename": "@_narwhal____.jpg",
+        "ext": "jpg",
+        "bytes": 218898,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MLH8DCEHEAID4",
+      "name": "@_narwhal____",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10751,
+      "prompt_sha256": "bf05768331311e45aa508b12f8e6ca8747d19fbb687ef424a01903eeced8d4fc",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MLH8DCEHEAID4.info/@_narwhal____.jpg",
+        "basename": "@_narwhal____.jpg",
+        "ext": "jpg",
+        "bytes": 836987,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MI30PI2566OKC",
+      "name": "@_narwhal____ (2)",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10755,
+      "prompt_sha256": "66e493397f03c60ac9d8200c87e2e4e39168508623298375e5d76487510e276f",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PI2566OKC.info/@_narwhal____ (2).jpg",
+        "basename": "@_narwhal____ (2).jpg",
+        "ext": "jpg",
+        "bytes": 422765,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MM7OQH878DOLO",
+      "name": "@_narwhal____ 清潔な水槽みたいな空間、好き",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10766,
+      "prompt_sha256": "f37148746bfe26dcfdf8457a30704bdb9e21cac3281cd6fb6f3bb8d76fcad441",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MM7OQH878DOLO.info/@_narwhal____ 清潔な水槽みたいな空間、好き.jpg",
+        "basename": "@_narwhal____ 清潔な水槽みたいな空間、好き.jpg",
+        "ext": "jpg",
+        "bytes": 1042295,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MLH8DBQM2UVHC",
+      "name": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10813,
+      "prompt_sha256": "efc691212afaa1648861d2f009abaffbfbb4fb0bf927aa325fdcdf7d9b94bc25",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MLH8DBQM2UVHC.info/@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland.jpg",
+        "basename": "@_pix3lpixi3 Illuminated gravestones at a cemetery in Hafnarfjörour, Iceland.jpg",
+        "ext": "jpg",
+        "bytes": 148683,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MI30PMM2PAJOX",
+      "name": "@_Strange_House",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10753,
+      "prompt_sha256": "b60ccf3921063d830f8baddd3d172df7061466ff75de9338d69be40dee21f4fc",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PMM2PAJOX.info/@_Strange_House.jpg",
+        "basename": "@_Strange_House.jpg",
+        "ext": "jpg",
+        "bytes": 644964,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MI30PGG5BM7PV",
+      "name": "@03459k",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10745,
+      "prompt_sha256": "26bcfd10eb64a381000605a9d2b4a5769320a6336fcb1521a22175a1db277de5",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PGG5BM7PV.info/@03459k.jpg",
+        "basename": "@03459k.jpg",
+        "ext": "jpg",
+        "bytes": 1839916,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    },
+    {
+      "eagle_id": "MI30PLM35LI7P",
+      "name": "@0Bolzak0 Experimenting with textures and new custom brushes",
+      "status": "prepared",
+      "audit_score": 33,
+      "audit_issues": [
+        "untagged",
+        "missing_description",
+        "missing_core_facets"
+      ],
+      "missing_facets": [
+        "subject",
+        "medium",
+        "domain",
+        "style",
+        "lighting",
+        "color",
+        "composition"
+      ],
+      "current_tags": [],
+      "folders": [],
+      "annotation_present": false,
+      "prompt_available": true,
+      "prompt_chars": 10798,
+      "prompt_sha256": "ea01ac52b8ff1d4a1145f5b99fd18adc92349f12aaaf0a576ec3ca6eda09cca8",
+      "prompt_preview": "{ \"task\": \"Create proposal-only metadata for an Eagle library item. Do not overwrite existing human metadata.\", \"rules\": [ \"Return strict JSON only.\", \"Use plain natural-language tags for search_tags. Do not use facet prefixes.\", \"Prefer additive tags. Only suggest cleanup in cle...",
+      "request": {
+        "provider": "openrouter",
+        "model": "google/gemini-3.5-flash",
+        "prompt_version": "eagle-metadata-v1",
+        "image_mode": "local-image-path",
+        "max_image_bytes": 4000000
+      },
+      "image": {
+        "requested": true,
+        "available": true,
+        "status": "available",
+        "path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library/images/MI30PLM35LI7P.info/@0Bolzak0 Experimenting with textures and new custom brushes.jpg",
+        "basename": "@0Bolzak0 Experimenting with textures and new custom brushes.jpg",
+        "ext": "jpg",
+        "bytes": 923823,
+        "max_bytes": 4000000
+      },
+      "has_normalized_proposal": false,
+      "model_call_recorded": false
+    }
+  ],
+  "notes": [
+    "This manifest is read-only and does not call any AI provider.",
+    "Prompt hashes and previews are included so the prepared request can be audited without duplicating every full prompt in Markdown.",
+    "Image rows list local paths and byte sizes only; no base64 image data is stored in this manifest.",
+    "This source proposal run is prepared only: no model calls are recorded in the source run."
+  ]
+}

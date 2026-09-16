@@ -1,0 +1,67 @@
+{
+  "kind": "apply-log",
+  "rows": {
+    "eagle_apply_logs": [
+      {
+        "proposal_id": null,
+        "eagle_id": "LYZBSNBV9GRP3",
+        "action": "dry_run",
+        "before_tags": [
+          "Lighting and Color",
+          "Cinema"
+        ],
+        "after_tags": [
+          "Lighting and Color",
+          "Cinema",
+          "interior",
+          "environment",
+          "render",
+          "warm lighting",
+          "wide shot",
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "low key",
+          "orange",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "applied_tags": [
+          "interior",
+          "environment",
+          "render",
+          "warm lighting",
+          "wide shot",
+          "industrial interior",
+          "hallway",
+          "architecture",
+          "glass",
+          "metal",
+          "stone",
+          "rough",
+          "low key",
+          "orange",
+          "symmetrical",
+          "mysterious",
+          "environment reference"
+        ],
+        "skipped_tags": [],
+        "eagle_response": {
+          "dry_run": true,
+          "artifact_path": "reports/eagle-apply-plan-manual-codex-visual-sample-reviewed.json",
+          "sha256": "18581d4d7084dec5d3be5f611e8857d3c4b3e4da1e5287dbed7a3586d27b4d70",
+          "bytes": 1299,
+          "planned_status": "approved"
+        },
+        "verification": {},
+        "applied_at": "2026-05-23T07:09:49.820Z",
+        "verified_at": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "kind": "eagle_proposal_execution_plan",
+  "generated_at": "2026-05-26T04:47:20.073Z",
+  "dry_run": true,
+  "model_calls_made": false,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "prepared_run_path": "reports/eagle-ai-proposal-run-description-gaps-prepared.json",
+  "manifest_path": "reports/eagle-proposal-manifest-current.json",
+  "output_path": "reports/eagle-ai-proposal-run-description-gaps-executed.json",
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash",
+  "key_env": "OPENROUTER_API_KEY",
+  "ready": false,
+  "blockers": [
+    {
+      "id": "missing_ai_key",
+      "message": "Missing OPENROUTER_API_KEY"
+    }
+  ],
+  "command": "node bin/eagle-kit.js propose --execute --from-prepared reports/eagle-ai-proposal-run-description-gaps-prepared.json --manifest reports/eagle-proposal-manifest-current.json --out reports/eagle-ai-proposal-run-description-gaps-executed.json",
+  "summary": {
+    "item_count": 12,
+    "prepared_run_valid": true,
+    "manifest_valid": true,
+    "pending_drift_decision_count": 0,
+    "missing_key": true
+  },
+  "prepared_run_validation": {
+    "ok": true,
+    "checks": [
+      {
+        "id": "prepared_run_present",
+        "label": "Prepared run is present",
+        "ok": true,
+        "detail": "reports/eagle-ai-proposal-run-description-gaps-prepared.json"
+      },
+      {
+        "id": "prepared_run_status",
+        "label": "Prepared run status is prepared",
+        "ok": true,
+        "detail": "status=prepared"
+      },
+      {
+        "id": "prepared_run_items",
+        "label": "Prepared run has items",
+        "ok": true,
+        "detail": "12 items"
+      },
+      {
+        "id": "prepared_run_no_payloads",
+        "label": "Prepared run has no proposal payloads",
+        "ok": true,
+        "detail": "proposal payloads=0"
+      },
+      {
+        "id": "prepared_run_prompts",
+        "label": "Prepared run has prompts",
+        "ok": true,
+        "detail": "12 prompts"
+      }
+    ],
+    "errors": []
+  },
+  "manifest_validation": {
+    "ok": true,
+    "checks": [
+      {
+        "id": "manifest_present",
+        "label": "Manifest is present",
+        "ok": true,
+        "detail": "reports/eagle-proposal-manifest-current.json"
+      },
+      {
+        "id": "manifest_source_matches",
+        "label": "Manifest source matches prepared run",
+        "ok": true,
+        "detail": "reports/eagle-ai-proposal-run-description-gaps-prepared.json"
+      },
+      {
+        "id": "manifest_no_write",
+        "label": "Manifest is no-write",
+        "ok": true,
+        "detail": "writes_to_eagle=false, writes_to_supabase=false"
+      },
+      {
+        "id": "manifest_prepared_only",
+        "label": "Manifest is prepared-only",
+        "ok": true,
+        "detail": "run_status=prepared"
+      },
+      {
+        "id": "item_prompt_counts_match",
+        "label": "Item and prompt counts match",
+        "ok": true,
+        "detail": "12 items"
+      },
+      {
+        "id": "images_available",
+        "label": "Requested images are available",
+        "ok": true,
+        "detail": "12/12 images"
+      },
+      {
+        "id": "item_order_matches",
+        "label": "Item order matches",
+        "ok": true,
+        "detail": "12 item ids"
+      },
+      {
+        "id": "prompt_hashes_match",
+        "label": "Prompt hashes match",
+        "ok": true,
+        "detail": "manifest prompt SHA-256 values match"
+      }
+    ],
+    "errors": []
+  },
+  "notes": [
+    "This plan is read-only and makes no model calls.",
+    "Execution should use --from-prepared so audited prompts, item IDs, and image paths are preserved.",
+    "Manifest validation is required by default; --allow-unmanifested is an explicit bypass."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-05-26T00:30:02.186Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "run_status": "completed",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.4",
+  "summary": {
+    "item_count": 4,
+    "status_counts": {
+      "approved": 4
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 4
+    },
+    "issue_counts": {},
+    "severity_counts": {},
+    "ready_for_apply_count": 4,
+    "human_review_count": 0,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "status": "approved",
+      "confidence": 0.92,
+      "proposed_tag_count": 20,
+      "safe_tag_count": 20,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "status": "approved",
+      "confidence": 0.93,
+      "proposed_tag_count": 20,
+      "safe_tag_count": 20,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "status": "approved",
+      "confidence": 0.94,
+      "proposed_tag_count": 16,
+      "safe_tag_count": 16,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "name": "@_GVNTHER_ Excalibur (1981)",
+      "status": "approved",
+      "confidence": 0.9,
+      "proposed_tag_count": 25,
+      "safe_tag_count": 25,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    }
+  ]
+}

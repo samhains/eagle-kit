@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-05-23T07:19:52.283Z",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "run_status": "completed",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "summary": {
+    "item_count": 3,
+    "status_counts": {
+      "approved": 3
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 3
+    },
+    "issue_counts": {
+      "review_tags_present": 3,
+      "needs_confidence_review": 1
+    },
+    "severity_counts": {
+      "warning": 4
+    },
+    "ready_for_apply_count": 3,
+    "human_review_count": 0,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "status": "approved",
+      "confidence": 0.87,
+      "proposed_tag_count": 15,
+      "safe_tag_count": 11,
+      "review_tag_count": 4,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags are retained for later decision and will not be applied: mural, duck, liquid, construction wall.",
+          "eagle_id": "MPGJ1R1KTQXC0"
+        },
+        {
+          "code": "needs_confidence_review",
+          "severity": "warning",
+          "message": "Confidence 0.87 is below auto-apply threshold 0.9.",
+          "eagle_id": "MPGJ1R1KTQXC0"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "status": "approved",
+      "confidence": 0.9,
+      "proposed_tag_count": 14,
+      "safe_tag_count": 11,
+      "review_tag_count": 3,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags are retained for later decision and will not be applied: railing, gate, ornamental.",
+          "eagle_id": "MMAJI5HSB6X10"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "status": "approved",
+      "confidence": 0.9,
+      "proposed_tag_count": 14,
+      "safe_tag_count": 11,
+      "review_tag_count": 3,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags are retained for later decision and will not be applied: railing, gate, ornamental.",
+          "eagle_id": "MMAJI5HQ3ELJG"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "ready_for_apply_dry_run"
+    }
+  ]
+}

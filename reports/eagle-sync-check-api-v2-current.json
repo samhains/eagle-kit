@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-05-23T07:42:25.533Z",
+  "dry_run": true,
+  "source": "eagle-api",
+  "source_ready": false,
+  "source_detail": {
+    "reason": "Eagle item API returned no item rows.",
+    "library_path": null,
+    "total_metadata_files": null,
+    "skipped": [],
+    "api_attempts": [
+      {
+        "endpoint": "/api/v2/item/get?limit=5&offset=0&orderBy=CREATEDATE",
+        "ok": false,
+        "status": 200,
+        "item_count": 0,
+        "page": {
+          "total": null,
+          "offset": null,
+          "limit": null
+        },
+        "error": "Unexpected Eagle item API response shape"
+      },
+      {
+        "endpoint": "/api/v2/item/list?limit=5&offset=0&orderBy=CREATEDATE",
+        "ok": false,
+        "status": 200,
+        "item_count": 0,
+        "page": {
+          "total": null,
+          "offset": null,
+          "limit": null
+        },
+        "error": "Unexpected Eagle item API response shape"
+      },
+      {
+        "endpoint": "/api/item/list?limit=5&offset=0&orderBy=CREATEDATE",
+        "ok": false,
+        "status": 200,
+        "item_count": 0,
+        "page": {
+          "total": null,
+          "offset": null,
+          "limit": null
+        },
+        "error": "Unexpected Eagle item API response shape"
+      },
+      {
+        "endpoint": "/api/item/listAll?limit=5&offset=0&orderBy=CREATEDATE",
+        "ok": false,
+        "status": 200,
+        "item_count": 0,
+        "page": {
+          "total": null,
+          "offset": null,
+          "limit": null
+        },
+        "error": "Unexpected Eagle item API response shape"
+      }
+    ],
+    "api_reason": null
+  },
+  "options": {
+    "source": "api",
+    "limit": 5,
+    "offset": 0
+  },
+  "summary": {
+    "loaded_count": 0,
+    "normalized_count": 0,
+    "skipped_count": 0,
+    "upserted_count": 0
+  },
+  "rows": [],
+  "write_requested": false
+}

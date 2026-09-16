@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-05-25T05:29:12.703Z",
+  "provider": "codex-manual",
+  "model": "codex-visual-review",
+  "run_status": "completed",
+  "taxonomy_slug": "default",
+  "taxonomy_version": "0.3.3",
+  "summary": {
+    "item_count": 4,
+    "status_counts": {
+      "approved": 3,
+      "pending": 1
+    },
+    "recommended_action_counts": {
+      "ready_for_apply_dry_run": 3,
+      "human_review": 1
+    },
+    "issue_counts": {
+      "too_many_tags": 1,
+      "review_tags_present": 1
+    },
+    "severity_counts": {
+      "warning": 2
+    },
+    "ready_for_apply_count": 3,
+    "human_review_count": 1,
+    "error_item_count": 0
+  },
+  "items": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "name": "@_____t28 代々木公園の工事中の壁めちゃくちゃかっこよかったけど何？",
+      "status": "approved",
+      "confidence": 0.92,
+      "proposed_tag_count": 20,
+      "safe_tag_count": 20,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들",
+      "status": "approved",
+      "confidence": 0.93,
+      "proposed_tag_count": 20,
+      "safe_tag_count": 20,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "name": "@_deeef3 연희동 돌아다니면서 수집한 장식 패턴들 (2)",
+      "status": "approved",
+      "confidence": 0.94,
+      "proposed_tag_count": 16,
+      "safe_tag_count": 16,
+      "review_tag_count": 0,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [],
+      "worst_severity": "none",
+      "recommended_action": "ready_for_apply_dry_run"
+    },
+    {
+      "eagle_id": "MI30PG4J83F8P",
+      "name": "@_GVNTHER_ Excalibur (1981)",
+      "status": "pending",
+      "confidence": 0.9,
+      "proposed_tag_count": 28,
+      "safe_tag_count": 27,
+      "review_tag_count": 1,
+      "blocked_tag_count": 0,
+      "missing_required_fields": [],
+      "issues": [
+        {
+          "code": "too_many_tags",
+          "severity": "warning",
+          "message": "28 proposed tags; maximum is 25.",
+          "eagle_id": "MI30PG4J83F8P"
+        },
+        {
+          "code": "review_tags_present",
+          "severity": "warning",
+          "message": "Review tags still need a decision: sword.",
+          "eagle_id": "MI30PG4J83F8P"
+        }
+      ],
+      "worst_severity": "warning",
+      "recommended_action": "human_review"
+    }
+  ]
+}

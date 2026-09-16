@@ -1,0 +1,345 @@
+{
+  "generated_at": "2026-05-25T01:13:59.866Z",
+  "baseline": {
+    "generated_at": "2026-05-23T13:17:38.676Z",
+    "row_count": 7973,
+    "source": "supabase:eagle_items"
+  },
+  "current": {
+    "source_row_count": 9550,
+    "row_count": 9550,
+    "complete_source_scan": true,
+    "active_only": false
+  },
+  "summary": {
+    "added_count": 1577,
+    "removed_count": 0,
+    "changed_count": 9,
+    "unchanged_count": 7964,
+    "compared_count": 9550
+  },
+  "added": [
+    {
+      "eagle_id": "LO244OAFBL9C9",
+      "name": "167-photo_apr_19_10_51_47_am_jpg",
+      "tags": [
+        "Sculptural"
+      ]
+    },
+    {
+      "eagle_id": "LO244OAFCKPNZ",
+      "name": "270-dsc_0029_copy_jpg",
+      "tags": [
+        "Sculptural"
+      ]
+    },
+    {
+      "eagle_id": "LO244OAFLFEBP",
+      "name": "276-amd039_miradmoore_bootleg_in_bad_r_n_g__2_jpg",
+      "tags": [
+        "Sculptural",
+        "Alex Mackin Dolan"
+      ]
+    },
+    {
+      "eagle_id": "LO244OAFOXMU6",
+      "name": "271-dsc_0091_copy_jpg",
+      "tags": [
+        "Sculptural"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EY1LV9T",
+      "name": "184-labellehollandaiseoverall_kingelez_pinupmagazine_1000x729_q60_930x678_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EY8BTAS",
+      "name": "193-1995_u_n_detail_e1536685155614_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EY9CHHO",
+      "name": "192-xff6nxfv_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYBKEPP",
+      "name": "179-f9_bodys_isek_kingelez_city_dreams_new_york_s_museum_of_modern_art_kinshasa_la_belle_detail_1991_yatzer_1_930x605_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYE4OPV",
+      "name": "185-1995_u_n_detail_e1536685155614_930x621_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYFLR23",
+      "name": "187-1e693b46fff3c65e5a584144a98c7f98_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYFSG0X",
+      "name": "177-f1_bodys_isek_kingelez_city_dreams_new_york_s_museum_of_modern_art_paris_nouvel_1989_yatzer_1_930x955_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYGEIZD",
+      "name": "189-ezgif_com_webp_to_jpg_77_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYH5RZQ",
+      "name": "176-bodys_isek_kingelez_making_africa_930x872_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYU1898",
+      "name": "191-bodys_isek_kingelez_making_africa_930x872_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYXV6L6",
+      "name": "183-ezgif_com_webp_to_jpg_78_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EYYKB1W",
+      "name": "188-ezgif_com_webp_to_jpg_75_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZ1R8ZB",
+      "name": "300-dsc_0029_copy_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZ86WBF",
+      "name": "307-bonsai_tree_house_by_takanori_aiba",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZF8YYT",
+      "name": "301-dsc_0091_copy_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZHA1QU",
+      "name": "288-123432322_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZHE4BL",
+      "name": "208-tumblr_p9xl8nprvj1ucq12lo5_1280_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZPR9Q3",
+      "name": "239-photo_apr_19_10_43_39_am_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZRB4PG",
+      "name": "295-odon_lechner_cemetery_budapest_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZRSHC7",
+      "name": "249-photo_apr_19_10_44_35_am_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "eagle_id": "LO2470EZV1Y6Q",
+      "name": "294-88a5743_1375x1980_jpg",
+      "tags": [
+        "Architecture"
+      ]
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "eagle_id": "MD7BW5RI1K9UQ",
+      "name": "Rabbits - David Lynch",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "eagle_id": "MD7BW69VGNGNB",
+      "name": "Rabbits - David Lynch",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "eagle_id": "MD7BWEIY9E7MV",
+      "name": "Rabbits - David Lynch",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "eagle_id": "MD7BWG5H6OXY8",
+      "name": "Rabbits - David Lynch",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "eagle_id": "MP3GFD8PMVINC",
+      "name": "Jim Shaw A–Z",
+      "changed_fields": [
+        "annotation"
+      ],
+      "changes": {
+        "annotation": {
+          "before": "",
+          "after": "Jim Shaw, The Alexander Romances, 2024 (detail), mural commissioned by Palazzo Diedo – Berggruen Arts & Culture"
+        }
+      }
+    },
+    {
+      "eagle_id": "MP6I8QDHC7MMV",
+      "name": "jcartuqwen-bench Hub for ongoing Qwen inference benchmarks on NVIDIA B",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "eagle_id": "MP6VJD7X7ZH0S",
+      "name": "crayon-dreamfortress-qwen-vision-ltx23_full_sequence",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "eagle_id": "MPCLK900522TH",
+      "name": "Dream 24, scene A1.1. Small tilted childhood bathroom held inside a wa",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "eagle_id": "MPGJ1QIBOFL2S",
+      "name": "@nostalgicfile",
+      "changed_fields": [
+        "is_deleted"
+      ],
+      "changes": {
+        "is_deleted": {
+          "before": false,
+          "after": true
+        }
+      }
+    }
+  ],
+  "omitted": {
+    "added": 1552,
+    "removed": 0,
+    "changed": 0
+  },
+  "source": {
+    "type": "library-files",
+    "ready": true,
+    "detail": {
+      "reason": null,
+      "library_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library",
+      "total_metadata_files": 9550,
+      "total_items": null,
+      "skipped": [],
+      "api_attempts": [],
+      "api_reason": null
+    }
+  },
+  "options": {
+    "source": "files",
+    "limit": 1000000,
+    "offset": 0,
+    "preview_limit": 25,
+    "active_only": false,
+    "snapshot_path": "reports/eagle-baseline-snapshot-2026-05-23T13-17-36-534Z.json"
+  }
+}

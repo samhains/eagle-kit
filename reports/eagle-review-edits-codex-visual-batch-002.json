@@ -1,0 +1,82 @@
+{
+  "edits": [
+    {
+      "eagle_id": "LO2401K90EJ0U",
+      "status": "approved",
+      "safe_auto_tags": [
+        "render",
+        "abstract",
+        "blue",
+        "green",
+        "symmetrical",
+        "centered",
+        "glossy",
+        "transparent",
+        "glass",
+        "cool palette",
+        "texture reference",
+        "material reference",
+        "composition reference",
+        "sculptural",
+        "futuristic"
+      ],
+      "review_tags": [],
+      "blocked_tags": [],
+      "description": "A glossy blue and green abstract 3D render with radial kaleidoscopic symmetry, transparent tube-like forms, and a centered circular core.",
+      "note": "Approved Codex visual safe-tag subset for no-write calibration batch 002."
+    },
+    {
+      "eagle_id": "LO2401K91TM2F",
+      "status": "approved",
+      "safe_auto_tags": [
+        "interior",
+        "photo",
+        "fashion",
+        "commercial interior",
+        "wide shot",
+        "symmetrical",
+        "neon lighting",
+        "reflective",
+        "glossy",
+        "futuristic",
+        "immersive",
+        "cyan",
+        "blue",
+        "green",
+        "high contrast",
+        "environment reference",
+        "lighting reference",
+        "composition reference"
+      ],
+      "review_tags": ["runway"],
+      "blocked_tags": [],
+      "description": "A photo of a fashion runway inside a reflective tunnel-like interior, with an audience seated along both sides and saturated city-light graphics wrapping the walls and floor.",
+      "note": "Approve controlled safe tags only; keep runway as review-only/internal metadata."
+    },
+    {
+      "eagle_id": "LO2401K9BHO4N",
+      "status": "approved",
+      "safe_auto_tags": [
+        "object",
+        "robot",
+        "photo",
+        "transparent",
+        "plastic",
+        "glossy",
+        "front view",
+        "centered",
+        "full body",
+        "armor",
+        "sci-fi",
+        "product design",
+        "material reference",
+        "character reference",
+        "bright lighting"
+      ],
+      "review_tags": [],
+      "blocked_tags": [],
+      "description": "A studio product photo of a transparent plastic robot action figure with visible internal parts, colored armor panels, and a centered full-body front view.",
+      "note": "Approved Codex visual safe-tag subset for no-write calibration batch 002."
+    }
+  ]
+}

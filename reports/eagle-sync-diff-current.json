@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-05-24T22:29:47.870Z",
+  "baseline": {
+    "generated_at": "2026-05-23T13:17:38.676Z",
+    "row_count": 7973,
+    "source": "supabase:eagle_items"
+  },
+  "current": {
+    "source_row_count": 9550,
+    "row_count": 7965,
+    "complete_source_scan": true,
+    "active_only": true
+  },
+  "summary": {
+    "added_count": 0,
+    "removed_count": 8,
+    "changed_count": 1,
+    "unchanged_count": 7964,
+    "compared_count": 7965
+  },
+  "added": [],
+  "removed": [
+    {
+      "eagle_id": "MD7BW5RI1K9UQ",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "film_still",
+        "pale glow",
+        "bright yellow",
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "face",
+        "mouth",
+        "teeth",
+        "lips",
+        "eyes",
+        "nose"
+      ]
+    },
+    {
+      "eagle_id": "MD7BW69VGNGNB",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "film_still",
+        "stage",
+        "dimly lit",
+        "red",
+        "dark",
+        "spotlight",
+        "curtain",
+        "foliage",
+        "trees",
+        "ground",
+        "depression"
+      ]
+    },
+    {
+      "eagle_id": "MD7BWEIY9E7MV",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "photo",
+        "indoor",
+        "direct",
+        "dark",
+        "red",
+        "bright",
+        "person",
+        "top",
+        "skirt",
+        "room",
+        "wall",
+        "shadow"
+      ]
+    },
+    {
+      "eagle_id": "MD7BWG5H6OXY8",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "indoor",
+        "dimly lit",
+        "man",
+        "folding chair",
+        "landline phone",
+        "books",
+        "cardboard boxes",
+        "sketches",
+        "white",
+        "warm"
+      ]
+    },
+    {
+      "eagle_id": "MP6I8QDHC7MMV",
+      "name": "jcartuqwen-bench Hub for ongoing Qwen inference benchmarks on NVIDIA B",
+      "tags": []
+    },
+    {
+      "eagle_id": "MP6VJD7X7ZH0S",
+      "name": "crayon-dreamfortress-qwen-vision-ltx23_full_sequence",
+      "tags": []
+    },
+    {
+      "eagle_id": "MPCLK900522TH",
+      "name": "Dream 24, scene A1.1. Small tilted childhood bathroom held inside a wa",
+      "tags": []
+    },
+    {
+      "eagle_id": "MPGJ1QIBOFL2S",
+      "name": "@nostalgicfile",
+      "tags": []
+    }
+  ],
+  "changed": [
+    {
+      "eagle_id": "MP3GFD8PMVINC",
+      "name": "Jim Shaw A–Z",
+      "changed_fields": [
+        "annotation"
+      ],
+      "changes": {
+        "annotation": {
+          "before": "",
+          "after": "Jim Shaw, The Alexander Romances, 2024 (detail), mural commissioned by Palazzo Diedo – Berggruen Arts & Culture"
+        }
+      }
+    }
+  ],
+  "omitted": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+  },
+  "source": {
+    "type": "library-files",
+    "ready": true,
+    "detail": {
+      "reason": null,
+      "library_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library",
+      "total_metadata_files": 9550,
+      "total_items": null,
+      "skipped": [],
+      "api_attempts": [
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=0&orderBy=CREATEDATE",
+          "ok": false,
+          "status": 0,
+          "item_count": 0,
+          "page": {
+            "total": null,
+            "offset": null,
+            "limit": null
+          },
+          "error": "fetch failed"
+        },
+        {
+          "endpoint": "/api/v2/item/list?limit=1000&offset=0&orderBy=CREATEDATE",
+          "ok": false,
+          "status": 0,
+          "item_count": 0,
+          "page": {
+            "total": null,
+            "offset": null,
+            "limit": null
+          },
+          "error": "fetch failed"
+        },
+        {
+          "endpoint": "/api/item/list?limit=1000&offset=0&orderBy=CREATEDATE",
+          "ok": false,
+          "status": 0,
+          "item_count": 0,
+          "page": {
+            "total": null,
+            "offset": null,
+            "limit": null
+          },
+          "error": "fetch failed"
+        },
+        {
+          "endpoint": "/api/item/listAll?limit=1000&offset=0&orderBy=CREATEDATE",
+          "ok": false,
+          "status": 0,
+          "item_count": 0,
+          "page": {
+            "total": null,
+            "offset": null,
+            "limit": null
+          },
+          "error": "fetch failed"
+        }
+      ],
+      "api_reason": "Eagle item API returned no item rows."
+    }
+  },
+  "options": {
+    "source": "auto",
+    "limit": 1000000,
+    "offset": 0,
+    "preview_limit": 25,
+    "active_only": true,
+    "snapshot_path": "reports/eagle-baseline-snapshot-2026-05-23T13-17-36-534Z.json"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "generated_at": "2026-05-25T10:47:20.272Z",
+  "dry_run": true,
+  "writes_to_eagle": false,
+  "writes_to_supabase": false,
+  "baseline": {
+    "generated_at": "2026-05-25T10:47:15.942Z",
+    "row_count": 7973,
+    "source": "supabase:eagle_items"
+  },
+  "current": {
+    "source_row_count": 7965,
+    "row_count": 7965,
+    "complete_source_scan": true,
+    "active_only": true
+  },
+  "summary": {
+    "added_count": 0,
+    "removed_count": 8,
+    "changed_count": 1,
+    "unchanged_count": 7964,
+    "compared_count": 7965
+  },
+  "added": [],
+  "removed": [
+    {
+      "eagle_id": "MD7BW5RI1K9UQ",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "film_still",
+        "pale glow",
+        "bright yellow",
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "face",
+        "mouth",
+        "teeth",
+        "lips",
+        "eyes",
+        "nose"
+      ]
+    },
+    {
+      "eagle_id": "MD7BW69VGNGNB",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "film_still",
+        "stage",
+        "dimly lit",
+        "red",
+        "dark",
+        "spotlight",
+        "curtain",
+        "foliage",
+        "trees",
+        "ground",
+        "depression"
+      ]
+    },
+    {
+      "eagle_id": "MD7BWEIY9E7MV",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "photo",
+        "indoor",
+        "direct",
+        "dark",
+        "red",
+        "bright",
+        "person",
+        "top",
+        "skirt",
+        "room",
+        "wall",
+        "shadow"
+      ]
+    },
+    {
+      "eagle_id": "MD7BWG5H6OXY8",
+      "name": "Rabbits - David Lynch",
+      "tags": [
+        "indoor",
+        "dimly lit",
+        "man",
+        "folding chair",
+        "landline phone",
+        "books",
+        "cardboard boxes",
+        "sketches",
+        "white",
+        "warm"
+      ]
+    },
+    {
+      "eagle_id": "MP6I8QDHC7MMV",
+      "name": "jcartuqwen-bench Hub for ongoing Qwen inference benchmarks on NVIDIA B",
+      "tags": []
+    },
+    {
+      "eagle_id": "MP6VJD7X7ZH0S",
+      "name": "crayon-dreamfortress-qwen-vision-ltx23_full_sequence",
+      "tags": []
+    },
+    {
+      "eagle_id": "MPCLK900522TH",
+      "name": "Dream 24, scene A1.1. Small tilted childhood bathroom held inside a wa",
+      "tags": []
+    },
+    {
+      "eagle_id": "MPGJ1QIBOFL2S",
+      "name": "@nostalgicfile",
+      "tags": []
+    }
+  ],
+  "changed": [
+    {
+      "eagle_id": "MP3GFD8PMVINC",
+      "name": "Jim Shaw A–Z",
+      "changed_fields": [
+        "annotation"
+      ],
+      "changes": {
+        "annotation": {
+          "before": "",
+          "after": "Jim Shaw, The Alexander Romances, 2024 (detail), mural commissioned by Palazzo Diedo – Berggruen Arts & Culture"
+        }
+      }
+    }
+  ],
+  "omitted": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+  },
+  "source": {
+    "type": "eagle-api",
+    "ready": true,
+    "detail": {
+      "reason": null,
+      "library_path": null,
+      "total_metadata_files": null,
+      "total_items": 7965,
+      "skipped": [],
+      "api_attempts": [
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=0&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 1000,
+          "page": {
+            "total": 7965,
+            "offset": 0,
+            "limit": 1000
+          },
+          "error": null
+        },
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=1000&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 1000,
+          "page": {
+            "total": 7965,
+            "offset": 1000,
+            "limit": 1000
+          },
+          "error": null
+        },
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=2000&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 1000,
+          "page": {
+            "total": 7965,
+            "offset": 2000,
+            "limit": 1000
+          },
+          "error": null
+        },
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=3000&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 1000,
+          "page": {
+            "total": 7965,
+            "offset": 3000,
+            "limit": 1000
+          },
+          "error": null
+        },
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=4000&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 1000,
+          "page": {
+            "total": 7965,
+            "offset": 4000,
+            "limit": 1000
+          },
+          "error": null
+        },
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=5000&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 1000,
+          "page": {
+            "total": 7965,
+            "offset": 5000,
+            "limit": 1000
+          },
+          "error": null
+        },
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=6000&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 1000,
+          "page": {
+            "total": 7965,
+            "offset": 6000,
+            "limit": 1000
+          },
+          "error": null
+        },
+        {
+          "endpoint": "/api/v2/item/get?limit=1000&offset=7000&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 965,
+          "page": {
+            "total": 7965,
+            "offset": 7000,
+            "limit": 1000
+          },
+          "error": null
+        }
+      ],
+      "api_reason": null
+    }
+  },
+  "options": {
+    "source": "auto",
+    "limit": 1000000,
+    "offset": 0,
+    "preview_limit": 25,
+    "active_only": true,
+    "snapshot_path": "reports/eagle-baseline-snapshot-2026-05-25T10-47-09-176Z.json"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "edits": [
+    {
+      "eagle_id": "MPGJ1R1KTQXC0",
+      "status": "approved",
+      "safe_auto_tags": [
+        "illustration",
+        "graphic",
+        "blue",
+        "cyan",
+        "outdoor",
+        "urban",
+        "natural light",
+        "wide shot",
+        "playful",
+        "pattern",
+        "color reference"
+      ],
+      "review_tags": [
+        "mural",
+        "duck",
+        "liquid",
+        "construction wall"
+      ],
+      "blocked_tags": [],
+      "note": "Approve broad searchable visual tags; keep mural/duck/construction wall specifics review-only until taxonomy curation decides whether they belong."
+    },
+    {
+      "eagle_id": "MMAJI5HSB6X10",
+      "status": "approved",
+      "safe_auto_tags": [
+        "photo",
+        "collage",
+        "architecture",
+        "metal",
+        "pattern",
+        "white",
+        "black",
+        "urban",
+        "close up",
+        "material reference",
+        "texture reference"
+      ],
+      "review_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "blocked_tags": [],
+      "note": "Approve clear broad tags for the railing photo collage; keep object/style specifics review-only."
+    },
+    {
+      "eagle_id": "MMAJI5HQ3ELJG",
+      "status": "approved",
+      "safe_auto_tags": [
+        "graphic",
+        "graphic design",
+        "pattern",
+        "metal",
+        "black",
+        "white",
+        "monochrome",
+        "high contrast",
+        "line",
+        "close up",
+        "texture reference"
+      ],
+      "review_tags": [
+        "railing",
+        "gate",
+        "ornamental"
+      ],
+      "blocked_tags": [],
+      "note": "Approve safe graphic/pattern tags; retain railing/gate/ornamental as review-only terms."
+    }
+  ]
+}

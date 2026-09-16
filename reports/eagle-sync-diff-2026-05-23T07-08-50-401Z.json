@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-05-23T07:08:51.435Z",
+  "baseline": {
+    "generated_at": "2026-05-23T07:08:43.127Z",
+    "row_count": 7973,
+    "source": "supabase:eagle_items"
+  },
+  "current": {
+    "source_row_count": 9550,
+    "row_count": 7973,
+    "complete_source_scan": true,
+    "active_only": true
+  },
+  "summary": {
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "unchanged_count": 7973,
+    "compared_count": 7973
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "omitted": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+  },
+  "source": {
+    "type": "library-files",
+    "ready": true,
+    "detail": {
+      "reason": null,
+      "library_path": "/Users/samhains/Library/CloudStorage/OneDrive-RMITUniversity/References/References.library",
+      "total_metadata_files": 9550,
+      "skipped": [],
+      "api_attempts": [
+        {
+          "endpoint": "/api/v2/item/list?limit=1000000&offset=0&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 0,
+          "error": null
+        },
+        {
+          "endpoint": "/api/item/list?limit=1000000&offset=0&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 0,
+          "error": null
+        },
+        {
+          "endpoint": "/api/item/listAll?limit=1000000&offset=0&orderBy=CREATEDATE",
+          "ok": true,
+          "status": 200,
+          "item_count": 0,
+          "error": null
+        }
+      ],
+      "api_reason": "Eagle item API returned no item rows."
+    }
+  },
+  "options": {
+    "source": "auto",
+    "limit": 1000000,
+    "offset": 0,
+    "preview_limit": 25,
+    "active_only": true,
+    "snapshot_path": "reports/eagle-baseline-snapshot-2026-05-23T07-08-41-251Z.json"
+  }
+}
